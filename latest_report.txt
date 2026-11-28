@@ -1,8 +1,8 @@
-=== Paper copy report Nov 28 03:12 PM ET ===
+=== Paper copy report Nov 28 03:43 PM ET ===
 equity: $968.28  peak: $1,152.66  drawdown: 16.0%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 45  open: 0 ($0.00 at risk)  realized pnl: $-31.72  fees: $23.06
 day cap used (rolling 24h): $58.96 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 60  open: 11  pnl: $-54.22
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 61  open: 9  pnl: $-91.23
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,8 +14,8 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     probation     $12     22     17   58.8    +49.78  +14.5% +0.009  Nov 28 12:28 PM ET
   mooncat                  probation     $12     10     10   80.0    +30.45  +13.0% +0.015  Nov 27 04:05 PM ET
+  DTWD                     bench      shadow     23     20   50.0    +12.77   +3.4% +0.009  Nov 28 03:30 PM ET
   PrettyFlacko42           bench      shadow     34     34   61.8    -63.64  -10.4% +0.004  Nov 25 11:41 PM ET
   Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 27 07:35 PM ET
   Tradesman187             bench      shadow      3      2  100.0     +6.08  +12.8% +0.010  Nov 28 11:33 AM ET
@@ -27,6 +27,7 @@ roster:
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
 
 roster changes (newest first, last 12):
+  Nov 28 03:35 PM ET  DTWD                     probation -> bench: 8 copies at -29.6% after fees
   Nov 27 04:57 PM ET  mooncat                  bench -> probation: 10 shadow copies at +13.0% after fees
   Nov 27 03:45 PM ET  DTWD                     bench -> probation: 11 shadow copies at +7.5% after fees
   Nov 25 02:39 PM ET  PrettyFlacko42           probation -> bench: last 30 copies negative after fees
@@ -38,14 +39,13 @@ roster changes (newest first, last 12):
   Nov 23 10:13 PM ET  manimal2017              bench -> removed: Nov 23 plan (John gave Claude full authority): no trade in the feed in 12 days
   Nov 23 10:13 PM ET  MIKEemPEEZY              bench -> removed: Nov 23 plan (John gave Claude full authority): no trade in the feed in 12 days
   Nov 23 10:13 PM ET  thebigdon                probation -> bench: Nov 23 plan (John gave Claude full authority): no copyable trade since Nov 11
-  Nov 23 10:13 PM ET  Unitdor                  probation -> bench: Nov 23 plan (John gave Claude full authority): 8 copies at -$38.55, fills 1.6c worse; back to shadow only
 
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  DTWD                     n=22  over_limit=17  closed=17  win%= 58.8  pnl=$  +49.78  slip=+0.009  delay=37s
   mooncat                  n=10  over_limit=10  closed=10  win%= 80.0  pnl=$  +30.45  slip=+0.015  delay=38s
   mohak69                  n=4   over_limit=4   closed=4   win%= 75.0  pnl=$  +24.80  slip=+0.012  delay=42s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
+  DTWD                     n=23  over_limit=18  closed=20  win%= 50.0  pnl=$  +12.77  slip=+0.009  delay=37s
   Tradesman187             n=3   over_limit=3   closed=2   win%=100.0  pnl=$   +6.08  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
@@ -54,13 +54,14 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  105  Nov 28 12:28 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28MICHOSU-43           NO      23  0.52  0.51   11.96  0.41    57s  OPEN  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
-  104  Nov 28 11:51 AM ET  DTWD                   KXNCAAFTOTAL-26NOV28ILLNW-48             NO      23  0.52  0.51   11.96  0.41    46s  OPEN  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
+  106  Nov 28 03:30 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28UABUNT-44            NO      25  0.48  0.47   12.00  0.44    42s  OPEN  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
+  105  Nov 28 12:28 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28MICHOSU-43           NO      23  0.52  0.51   11.96  0.41    57s  settled yes  pnl $-12.37  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
+  104  Nov 28 11:51 AM ET  DTWD                   KXNCAAFTOTAL-26NOV28ILLNW-48             NO      23  0.52  0.51   11.96  0.41    46s  settled yes  pnl $-12.37  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
   103  Nov 28 11:33 AM ET  Tradesman187           KXNCAAFGAME-26NOV28NAVYCHAR-NAVY         YES     27  0.88  0.87   23.76  0.20    66s  settled yes  pnl $+3.04  [SHADOW, not in equity: bench (shadow only)]
   102  Nov 28 11:32 AM ET  Tradesman187           KXLALIGAGAME-26NOV28RMAALA-RMA           YES     27  0.88  0.87   23.76  0.20    14s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   101  Nov 28 10:40 AM ET  DTWD                   KXNCAAFSPREAD-26NOV28ARMYRICE-ARMY5      NO      23  0.52  0.51   11.96  0.41     7s  OPEN  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
   100  Nov 28 10:35 AM ET  DTWD                   KXNCAAFTOTAL-26NOV28USMODU-49            NO      23  0.51  0.50   11.73  0.41    45s  OPEN  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
-   99  Nov 28 10:34 AM ET  DTWD                   KXNCAAFTOTAL-26NOV28MICHOSU-38           NO      22  0.54  0.53   11.88  0.39    10s  OPEN  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
+   99  Nov 28 10:34 AM ET  DTWD                   KXNCAAFTOTAL-26NOV28MICHOSU-38           NO      22  0.54  0.53   11.88  0.39    10s  settled yes  pnl $-12.27  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
    98  Nov 27 10:58 PM ET  DTWD                   KXNCAAFTOTAL-26NOV27WVUUTAH-74           NO      23  0.51  0.50   11.73  0.41    51s  settled yes  pnl $-12.14
    97  Nov 27 07:19 PM ET  DTWD                   KXNCAAFSPREAD-26NOV27TEXTXAM-TEX11       YES     25  0.48  0.47   12.00  0.44    55s  settled no  pnl $-12.44
    96  Nov 27 07:15 PM ET  DTWD                   KXNCAAFSPREAD-26NOV27MINNWIS-WIS10       YES     24  0.50  0.49   12.00  0.43    43s  settled yes  pnl $+11.57
@@ -103,14 +104,12 @@ trades (newest first, last 50):
    59  Nov 18 10:08 PM ET  Unitdor                KXNCAAFGAME-26NOV18AKRMASS-MASS          NO      13  0.87  0.86   11.31  0.11     8s  settled no  pnl $+1.58
    58  Nov 18 10:03 PM ET  Unitdor                KXNCAAFGAME-26NOV18AKRMASS-AKR           YES     12  0.97  0.94   11.64  0.03    48s  settled yes  pnl $+0.33
    57  Nov 18 07:12 PM ET  mooncat                KXNCAAWBGAME-26NOV18SJUOKST-OKST         YES     30  0.77  0.75   23.10  0.38    59s  settled yes  pnl $+6.52  [SHADOW, not in equity: bench (shadow only)]
-   56  Nov 18 08:38 AM ET  Scottaholic            KXFRENCHPRES-27-DLIS                     NO      27  0.88  0.86   23.76  0.20    51s  OPEN  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
      5  price 0.92 outside band
      2  price 0.93 outside band
      2  already copied this bet (leader adding to position)
      1  price 0.90 outside band
-     1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
@@ -124,4 +123,3 @@ skips (24h, newest first, last 50):
   Nov 27 07:34 PM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.93      30s  price 0.93 outside band
   Nov 27 04:05 PM ET  mooncat                KXNCAAWBGAME-26NOV27DELCAL-CAL           buy:yes @0.88     33s  already copied this bet (leader adding to position)
   Nov 27 04:05 PM ET  mooncat                KXNCAAWBGAME-26NOV27DELCAL-CAL           buy:yes @0.90     33s  price 0.90 outside band
-  Nov 27 03:39 PM ET  DTWD                   KXMVECROSSCATEGORY-S2026GTREPRX2DBRGAOFU-CLWUKM2F6 buy:yes @0.17     31s  no liquidity
