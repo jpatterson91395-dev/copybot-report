@@ -1,8 +1,8 @@
-=== Paper copy report Nov 29 04:42 PM ET ===
+=== Paper copy report Nov 29 05:13 PM ET ===
 equity: $968.28  peak: $1,152.66  drawdown: 16.0%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 45  open: 0 ($0.00 at risk)  realized pnl: $-31.72  fees: $23.06
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 68  open: 7  pnl: $-94.77
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 69  open: 8  pnl: $-94.77
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   mooncat                  probation     $12     10     10   80.0    +30.45  +13.0% +0.015  Nov 27 04:05 PM ET
   DTWD                     bench      shadow     29     27   55.6    +57.72  +11.3% +0.010  Nov 29 04:27 PM ET
-  PrettyFlacko42           bench      shadow     34     34   61.8    -63.64  -10.4% +0.004  Nov 29 06:56 AM ET
+  PrettyFlacko42           bench      shadow     35     34   61.8    -63.64  -10.4% +0.005  Nov 29 04:47 PM ET
   Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 27 07:35 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
@@ -49,11 +49,12 @@ per leader (all copies, including shadow):
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
-  PrettyFlacko42           n=34  over_limit=18  closed=34  win%= 61.8  pnl=$  -63.64  slip=+0.004  delay=33s
+  PrettyFlacko42           n=35  over_limit=19  closed=34  win%= 61.8  pnl=$  -63.64  slip=+0.005  delay=34s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  114  Nov 29 04:47 PM ET  PrettyFlacko42         KXNFLGAME-26NOV29WASARI-WAS              YES     34  0.70  0.69   23.80  0.50    61s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   113  Nov 29 04:10 PM ET  DTWD                   KXNFLSPREAD-26NOV29WASARI-WAS8           NO      40  0.60  0.59   24.00  0.68    53s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   112  Nov 29 04:07 PM ET  DTWD                   KXNFLTOTAL-26NOV29SEASF-41               NO      46  0.52  0.51   23.92  0.81     4s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   111  Nov 29 01:30 PM ET  DTWD                   KXNFLSPREAD-26NOV29NOCIN-CIN11           NO      47  0.51  0.50   23.97  0.83    30s  settled no  pnl $+22.20  [SHADOW, not in equity: bench (shadow only)]
@@ -103,7 +104,6 @@ trades (newest first, last 50):
    67  Nov 21 07:47 PM ET  mooncat                KXNCAAFGAME-26NOV21SMUND-ND              YES     25  0.93  0.92   23.25  0.12    16s  settled yes  pnl $+1.63  [SHADOW, not in equity: bench (shadow only)]
    66  Nov 21 04:50 PM ET  mooncat                KXNCAAWBGAME-26NOV21UNCALA-UNC           YES     32  0.73  0.71   23.36  0.45    43s  settled yes  pnl $+8.19  [SHADOW, not in equity: bench (shadow only)]
    65  Nov 21 01:51 PM ET  mooncat                KXNCAAFGAME-26NOV21BYUKU-BYU             YES     39  0.61  0.60   23.79  0.65    14s  sold (exit 0.63)  pnl $-0.51  [SHADOW, not in equity: bench (shadow only)]
-   64  Nov 20 10:58 PM ET  mooncat                KXNCAAWBGAME-26NOV20BAYUSC-USC           YES     26  0.89  0.87   23.14  0.18    13s  settled yes  pnl $+2.68  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
      1  price 0.89 outside band
