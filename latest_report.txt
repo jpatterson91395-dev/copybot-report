@@ -1,8 +1,8 @@
-=== Paper copy report Nov 28 08:19 PM ET ===
+=== Paper copy report Nov 28 08:50 PM ET ===
 equity: $968.28  peak: $1,152.66  drawdown: 16.0%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 45  open: 0 ($0.00 at risk)  realized pnl: $-31.72  fees: $23.06
 day cap used (rolling 24h): $11.73 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 63  open: 6  pnl: $-128.78
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 64  open: 7  pnl: $-128.78
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -22,7 +22,7 @@ roster:
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   loud.ride                bench      shadow      8      8   12.5   -164.68  -77.9% +0.014  Nov 15 12:09 AM ET
-  mohak69                  bench      shadow      4      4   75.0    +24.80  +26.2% +0.012  Nov 26 08:30 AM ET
+  mohak69                  bench      shadow      5      4   75.0    +24.80  +26.2% +0.006  Nov 28 08:20 PM ET
   thebigdon                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
 
@@ -43,7 +43,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   mooncat                  n=10  over_limit=10  closed=10  win%= 80.0  pnl=$  +30.45  slip=+0.015  delay=38s
-  mohak69                  n=4   over_limit=4   closed=4   win%= 75.0  pnl=$  +24.80  slip=+0.012  delay=42s
+  mohak69                  n=5   over_limit=5   closed=4   win%= 75.0  pnl=$  +24.80  slip=+0.006  delay=41s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   DTWD                     n=25  over_limit=20  closed=24  win%= 50.0  pnl=$   -0.82  slip=+0.009  delay=36s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
@@ -54,6 +54,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  109  Nov 28 08:20 PM ET  mohak69                KXATPCHALLENGERMATCH-26NOV28SWESCH-SCH   YES     44  0.54  0.56   23.76  0.77    36s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   108  Nov 28 07:37 PM ET  DTWD                   KXNCAAMBSPREAD-26NOV28CALMINN-MINN8      NO      43  0.56  0.55   24.08  0.75     3s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   107  Nov 28 03:58 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28USCUCLA-51           NO      45  0.53  0.52   23.85  0.79    44s  settled yes  pnl $-24.64  [SHADOW, not in equity: bench (shadow only)]
   106  Nov 28 03:30 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28UABUNT-44            NO      25  0.48  0.47   12.00  0.44    42s  settled no  pnl $+12.56  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
@@ -103,7 +104,6 @@ trades (newest first, last 50):
    62  Nov 19 04:41 PM ET  Unitdor                KXEUROLEAGUEGAME-26NOV191445HTAPAR-PAR   YES     17  0.66  0.62   11.22  0.27    36s  settled yes  pnl $+5.51
    61  Nov 18 10:51 PM ET  PrettyFlacko42         KXMVECROSSCATEGORY-S2026YVMBLVPEAYDCEF3A-HSHJIPCC2 YES      8  0.67  0.66    5.32  0.13     5s  settled no  pnl $-5.45
    60  Nov 18 10:46 PM ET  Unitdor                KXNCAAWBGAME-26NOV18UTUCSB-UTU           YES     19  0.60  0.58   11.40  0.32     7s  sold (exit 0.67)  pnl $+0.71
-   59  Nov 18 10:08 PM ET  Unitdor                KXNCAAFGAME-26NOV18AKRMASS-MASS          NO      13  0.87  0.86   11.31  0.11     8s  settled no  pnl $+1.58
 
 skips (24h) by reason:
      1  no liquidity
