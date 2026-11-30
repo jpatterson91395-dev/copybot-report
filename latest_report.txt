@@ -1,4 +1,4 @@
-=== Paper copy report Nov 30 12:52 AM ET ===
+=== Paper copy report Nov 30 01:22 AM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 46  open: 0 ($0.00 at risk)  realized pnl: $-21.09  fees: $23.47
 day cap used (rolling 24h): $11.96 of $300.00
@@ -17,7 +17,7 @@ roster:
   mooncat                  probation     $12     11     11   81.8    +41.08  +16.7% +0.015  Nov 29 08:30 PM ET
   DTWD                     bench      shadow     30     30   56.7    +96.10  +16.5% +0.009  Nov 29 10:17 PM ET
   PrettyFlacko42           bench      shadow     36     36   61.1    -78.77  -11.9% +0.005  Nov 30 12:40 AM ET
-  Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 30 12:30 AM ET
+  Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 30 01:02 AM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -106,13 +106,14 @@ trades (newest first, last 50):
    68  Nov 22 02:01 PM ET  mooncat                KXNCAAWBGAME-26NOV22TTUUSF-TTU           YES     39  0.60  0.58   23.40  0.66    42s  settled yes  pnl $+14.94  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     4  price 0.95 outside band
+     5  price 0.95 outside band
      1  price 0.93 outside band
      1  price 0.89 outside band
      1  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Nov 30 01:02 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95       8s  price 0.95 outside band
   Nov 30 12:40 AM ET  PrettyFlacko42         KXITFWMATCH-26NOV29KAPNAG-KAP            buy:yes @0.93     20s  price 0.93 outside band
   Nov 30 12:30 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      23s  price 0.95 outside band
   Nov 30 12:30 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      23s  price 0.95 outside band
