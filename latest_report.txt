@@ -1,4 +1,4 @@
-=== Paper copy report Nov 30 06:28 AM ET ===
+=== Paper copy report Nov 30 06:58 AM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 46  open: 0 ($0.00 at risk)  realized pnl: $-21.09  fees: $23.47
 day cap used (rolling 24h): $11.96 of $300.00
@@ -108,7 +108,6 @@ trades (newest first, last 50):
 skips (24h) by reason:
      5  price 0.95 outside band
      1  price 0.93 outside band
-     1  price 0.89 outside band
      1  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
@@ -120,4 +119,3 @@ skips (24h, newest first, last 50):
   Nov 29 11:09 PM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      33s  price 0.95 outside band
   Nov 29 11:09 PM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      33s  price 0.95 outside band
   Nov 29 06:54 PM ET  PrettyFlacko42         KXNFLGAME-26NOV29SEASF-SEA               buy:yes @0.61     24s  already copied this bet (leader adding to position)
-  Nov 29 06:56 AM ET  PrettyFlacko42         KXNFLGAME-26NOV29TENJAC-JAC              buy:yes @0.89      8s  price 0.89 outside band
