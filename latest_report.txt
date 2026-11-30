@@ -1,7 +1,7 @@
-=== Paper copy report Nov 29 08:16 PM ET ===
+=== Paper copy report Nov 29 08:47 PM ET ===
 equity: $968.28  peak: $1,152.66  drawdown: 16.0%  ok  (bankroll $1,000, core copy $48, day cap $300)
-orders: 45  open: 0 ($0.00 at risk)  realized pnl: $-31.72  fees: $23.06
-day cap used (rolling 24h): $0.00 of $300.00
+orders: 46  open: 1 ($11.96 at risk)  realized pnl: $-31.72  fees: $23.47
+day cap used (rolling 24h): $11.96 of $300.00
 shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 70  open: 5  pnl: $-113.31
 
 live settings:
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  mooncat                  probation     $12     10     10   80.0    +30.45  +13.0% +0.015  Nov 27 04:05 PM ET
+  mooncat                  probation     $12     11     10   80.0    +30.45  +13.0% +0.015  Nov 29 08:30 PM ET
   DTWD                     bench      shadow     29     29   55.2    +54.31   +9.7% +0.010  Nov 29 07:49 PM ET
   PrettyFlacko42           bench      shadow     36     36   61.1    -78.77  -11.9% +0.005  Nov 29 06:54 PM ET
   Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 27 07:35 PM ET
@@ -43,7 +43,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   DTWD                     n=29  over_limit=24  closed=29  win%= 55.2  pnl=$  +54.31  slip=+0.010  delay=36s
-  mooncat                  n=10  over_limit=10  closed=10  win%= 80.0  pnl=$  +30.45  slip=+0.015  delay=38s
+  mooncat                  n=11  over_limit=10  closed=10  win%= 80.0  pnl=$  +30.45  slip=+0.015  delay=38s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
@@ -54,6 +54,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  116  Nov 29 08:30 PM ET  mooncat                KXNFLSPREAD-26NOV29LVCLE-CLE7            NO      23  0.52  0.51   11.96  0.41    34s  OPEN
   115  Nov 29 06:54 PM ET  PrettyFlacko42         KXNFLGAME-26NOV29SEASF-SEA               YES     39  0.62  0.61   24.18  0.65     2s  settled no  pnl $-24.83  [SHADOW, not in equity: bench (shadow only)]
   114  Nov 29 04:47 PM ET  PrettyFlacko42         KXNFLGAME-26NOV29WASARI-WAS              YES     34  0.70  0.69   23.80  0.50    61s  settled yes  pnl $+9.70  [SHADOW, not in equity: bench (shadow only)]
   113  Nov 29 04:10 PM ET  DTWD                   KXNFLSPREAD-26NOV29WASARI-WAS8           NO      40  0.60  0.59   24.00  0.68    53s  settled yes  pnl $-24.68  [SHADOW, not in equity: bench (shadow only)]
@@ -103,7 +104,6 @@ trades (newest first, last 50):
    69  Nov 23 06:37 PM ET  mooncat                KXNCAAWBGAME-26NOV23CANDUQ-DUQ           YES     26  0.91  0.90   23.66  0.15    46s  settled yes  pnl $+2.19  [SHADOW, not in equity: bench (shadow only)]
    68  Nov 22 02:01 PM ET  mooncat                KXNCAAWBGAME-26NOV22TTUUSF-TTU           YES     39  0.60  0.58   23.40  0.66    42s  settled yes  pnl $+14.94  [SHADOW, not in equity: bench (shadow only)]
    67  Nov 21 07:47 PM ET  mooncat                KXNCAAFGAME-26NOV21SMUND-ND              YES     25  0.93  0.92   23.25  0.12    16s  settled yes  pnl $+1.63  [SHADOW, not in equity: bench (shadow only)]
-   66  Nov 21 04:50 PM ET  mooncat                KXNCAAWBGAME-26NOV21UNCALA-UNC           YES     32  0.73  0.71   23.36  0.45    43s  settled yes  pnl $+8.19  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
      1  price 0.89 outside band
