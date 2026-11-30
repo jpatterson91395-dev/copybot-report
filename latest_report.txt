@@ -1,4 +1,4 @@
-=== Paper copy report Nov 29 10:49 PM ET ===
+=== Paper copy report Nov 29 11:20 PM ET ===
 equity: $968.28  peak: $1,152.66  drawdown: 16.0%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 46  open: 1 ($11.96 at risk)  realized pnl: $-31.72  fees: $23.47
 day cap used (rolling 24h): $11.96 of $300.00
@@ -17,7 +17,7 @@ roster:
   mooncat                  probation     $12     11     10   80.0    +30.45  +13.0% +0.015  Nov 29 08:30 PM ET
   DTWD                     bench      shadow     30     29   55.2    +54.31   +9.7% +0.009  Nov 29 10:17 PM ET
   PrettyFlacko42           bench      shadow     36     36   61.1    -78.77  -11.9% +0.005  Nov 29 06:54 PM ET
-  Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 27 07:35 PM ET
+  Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 29 11:09 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -106,10 +106,13 @@ trades (newest first, last 50):
    68  Nov 22 02:01 PM ET  mooncat                KXNCAAWBGAME-26NOV22TTUUSF-TTU           YES     39  0.60  0.58   23.40  0.66    42s  settled yes  pnl $+14.94  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
+     2  price 0.95 outside band
      1  price 0.89 outside band
      1  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Nov 29 11:09 PM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      33s  price 0.95 outside band
+  Nov 29 11:09 PM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      33s  price 0.95 outside band
   Nov 29 06:54 PM ET  PrettyFlacko42         KXNFLGAME-26NOV29SEASF-SEA               buy:yes @0.61     24s  already copied this bet (leader adding to position)
   Nov 29 06:56 AM ET  PrettyFlacko42         KXNFLGAME-26NOV29TENJAC-JAC              buy:yes @0.89      8s  price 0.89 outside band
