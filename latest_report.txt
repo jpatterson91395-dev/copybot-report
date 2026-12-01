@@ -1,8 +1,8 @@
-=== Paper copy report Dec 01 03:19 PM ET ===
+=== Paper copy report Dec 01 03:50 PM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 49  open: 3 ($72.73 at risk)  realized pnl: $-21.09  fees: $25.92
 day cap used (rolling 24h): $72.73 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 75  open: 5  pnl: $-62.64
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 76  open: 6  pnl: $-62.64
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     core          $24     33     30   56.7    +96.10  +16.5% +0.009  Dec 01 12:25 PM ET
   mooncat                  probation     $12     11     11   81.8    +41.08  +16.7% +0.015  Nov 29 08:30 PM ET
-  PrettyFlacko42           bench      shadow     38     38   63.2    -67.82   -9.6% +0.005  Nov 30 11:00 PM ET
+  PrettyFlacko42           bench      shadow     39     38   63.2    -67.82   -9.6% +0.005  Dec 01 03:29 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -50,11 +50,12 @@ per leader (all copies, including shadow):
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   truewonder               n=1   over_limit=1   closed=1   win%=  0.0  pnl=$  -25.22  slip=+0.000  delay=18s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
-  PrettyFlacko42           n=38  over_limit=22  closed=38  win%= 63.2  pnl=$  -67.82  slip=+0.005  delay=32s
+  PrettyFlacko42           n=39  over_limit=23  closed=38  win%= 63.2  pnl=$  -67.82  slip=+0.005  delay=32s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  125  Dec 01 03:29 PM ET  PrettyFlacko42         KXNBAGAME-26DEC01TORHOU-HOU              YES     35  0.69  0.68   24.15  0.53    35s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   124  Dec 01 12:25 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC01PITTMIZZ-MIZZ8     YES     47  0.51  0.50   23.97  0.83    44s  OPEN
   123  Dec 01 12:14 PM ET  DTWD                   KXNCAAMBGAME-26DEC01ARKUNC-ARK           YES     46  0.53  0.52   24.38  0.81    54s  OPEN
   122  Dec 01 12:13 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC01FSUTENN-TENN6      NO      46  0.53  0.52   24.38  0.81    27s  OPEN
@@ -104,7 +105,6 @@ trades (newest first, last 50):
    78  Nov 25 07:58 PM ET  PrettyFlacko42         KXNFLGAME-26NOV25GBLAR-LAR               YES     42  0.57  0.56   23.94  0.73    11s  settled yes  pnl $+17.33  [SHADOW, not in equity: bench (shadow only)]
    77  Nov 25 03:16 PM ET  PrettyFlacko42         KXNBAGAME-26NOV25MIAPHI-MIA              YES     44  0.54  0.54   23.76  0.77    55s  settled no  pnl $-24.53  [SHADOW, not in equity: bench (shadow only)]
    76  Nov 25 01:05 PM ET  PrettyFlacko42         KXNCAAMBGAME-26NOV25YALEWRST-YALE        YES      8  0.69  0.66    5.52  0.12    17s  settled yes  pnl $+2.36
-   75  Nov 25 03:28 AM ET  mohak69                KXATPCHALLENGERMATCH-26NOV25SELWIS-WIS   YES     34  0.69  0.68   23.46  0.51    33s  sold (exit 0.82)  pnl $+3.55  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
      4  already copied this bet (leader adding to position)
