@@ -1,8 +1,8 @@
-=== Paper copy report Dec 01 12:22 AM ET ===
+=== Paper copy report Dec 01 12:53 AM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 46  open: 0 ($0.00 at risk)  realized pnl: $-21.09  fees: $23.47
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 75  open: 6  pnl: $-69.91
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 75  open: 5  pnl: $-62.64
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     core          $24     30     30   56.7    +96.10  +16.5% +0.009  Nov 29 10:17 PM ET
   mooncat                  probation     $12     11     11   81.8    +41.08  +16.7% +0.015  Nov 29 08:30 PM ET
-  PrettyFlacko42           bench      shadow     38     37   62.2    -75.09  -11.0% +0.005  Nov 30 11:00 PM ET
+  PrettyFlacko42           bench      shadow     38     38   63.2    -67.82   -9.6% +0.005  Nov 30 11:00 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -50,12 +50,12 @@ per leader (all copies, including shadow):
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   truewonder               n=1   over_limit=1   closed=1   win%=  0.0  pnl=$  -25.22  slip=+0.000  delay=18s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
-  PrettyFlacko42           n=38  over_limit=22  closed=37  win%= 62.2  pnl=$  -75.09  slip=+0.005  delay=32s
+  PrettyFlacko42           n=38  over_limit=22  closed=38  win%= 63.2  pnl=$  -67.82  slip=+0.005  delay=32s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  121  Nov 30 10:59 PM ET  PrettyFlacko42         KXNBAGAME-26NOV30NOPSAC-NOP              YES     32  0.76  0.75   24.32  0.41    29s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  121  Nov 30 10:59 PM ET  PrettyFlacko42         KXNBAGAME-26NOV30NOPSAC-NOP              YES     32  0.76  0.75   24.32  0.41    29s  settled yes  pnl $+7.27  [SHADOW, not in equity: bench (shadow only)]
   120  Nov 30 10:40 PM ET  PrettyFlacko42         KXNFLGAME-26NOV30CARTB-CAR               YES     28  0.86  0.85   24.08  0.24    11s  settled yes  pnl $+3.68  [SHADOW, not in equity: bench (shadow only)]
   119  Nov 30 10:01 PM ET  jspana99               KXNFLSPREAD-26NOV30CARTB-CAR3            YES     48  0.50  0.49   24.00  0.85    46s  settled yes  pnl $+23.15  [SHADOW, not in equity: bench (shadow only)]
   118  Nov 30 08:55 PM ET  truewonder             KXNFLGAME-26NOV30CARTB-TB                YES     62  0.39  0.39   24.18  1.04    18s  settled no  pnl $-25.22  [SHADOW, not in equity: bench (shadow only)]
@@ -108,9 +108,8 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
      4  already copied this bet (leader adding to position)
-     3  price 0.95 outside band
      1  stale 1065s (window 600s)
-     1  price 0.93 outside band
+     1  price 0.95 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
@@ -120,6 +119,3 @@ skips (24h, newest first, last 50):
   Nov 30 08:55 PM ET  truewonder             KXNFLGAME-26NOV30CARTB-TB                buy:yes @0.39     18s  already copied this bet (leader adding to position)
   Nov 30 08:22 PM ET  jspana99               KXNFLSPREAD-26NOV30CARTB-TB4             buy:no @0.52    1065s  stale 1065s (window 600s)
   Nov 30 01:02 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95       8s  price 0.95 outside band
-  Nov 30 12:40 AM ET  PrettyFlacko42         KXITFWMATCH-26NOV29KAPNAG-KAP            buy:yes @0.93     20s  price 0.93 outside band
-  Nov 30 12:30 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      23s  price 0.95 outside band
-  Nov 30 12:30 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      23s  price 0.95 outside band
