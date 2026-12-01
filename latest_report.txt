@@ -1,7 +1,7 @@
-=== Paper copy report Dec 01 12:15 PM ET ===
+=== Paper copy report Dec 01 12:46 PM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
-orders: 48  open: 2 ($48.76 at risk)  realized pnl: $-21.09  fees: $25.09
-day cap used (rolling 24h): $48.76 of $300.00
+orders: 49  open: 3 ($72.73 at risk)  realized pnl: $-21.09  fees: $25.92
+day cap used (rolling 24h): $72.73 of $300.00
 shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 75  open: 5  pnl: $-62.64
 
 live settings:
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     core          $24     32     30   56.7    +96.10  +16.5% +0.009  Dec 01 12:14 PM ET
+  DTWD                     core          $24     33     30   56.7    +96.10  +16.5% +0.009  Dec 01 12:25 PM ET
   mooncat                  probation     $12     11     11   81.8    +41.08  +16.7% +0.015  Nov 29 08:30 PM ET
   PrettyFlacko42           bench      shadow     38     38   63.2    -67.82   -9.6% +0.005  Nov 30 11:00 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
@@ -40,7 +40,7 @@ roster changes (newest first, last 12):
   Nov 25 02:32 PM ET  call.road                core -> bench: no copyable trade in 14 days
 
 per leader (all copies, including shadow):
-  DTWD                     n=32  over_limit=25  closed=30  win%= 56.7  pnl=$  +96.10  slip=+0.009  delay=37s
+  DTWD                     n=33  over_limit=25  closed=30  win%= 56.7  pnl=$  +96.10  slip=+0.009  delay=37s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   mooncat                  n=11  over_limit=10  closed=11  win%= 81.8  pnl=$  +41.08  slip=+0.015  delay=38s
   jspana99                 n=1   over_limit=1   closed=1   win%=100.0  pnl=$  +23.15  slip=+0.010  delay=46s
@@ -55,6 +55,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  124  Dec 01 12:25 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC01PITTMIZZ-MIZZ8     YES     47  0.51  0.50   23.97  0.83    44s  OPEN
   123  Dec 01 12:14 PM ET  DTWD                   KXNCAAMBGAME-26DEC01ARKUNC-ARK           YES     46  0.53  0.52   24.38  0.81    54s  OPEN
   122  Dec 01 12:13 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC01FSUTENN-TENN6      NO      46  0.53  0.52   24.38  0.81    27s  OPEN
   121  Nov 30 10:59 PM ET  PrettyFlacko42         KXNBAGAME-26NOV30NOPSAC-NOP              YES     32  0.76  0.75   24.32  0.41    29s  settled yes  pnl $+7.27  [SHADOW, not in equity: bench (shadow only)]
@@ -104,7 +105,6 @@ trades (newest first, last 50):
    77  Nov 25 03:16 PM ET  PrettyFlacko42         KXNBAGAME-26NOV25MIAPHI-MIA              YES     44  0.54  0.54   23.76  0.77    55s  settled no  pnl $-24.53  [SHADOW, not in equity: bench (shadow only)]
    76  Nov 25 01:05 PM ET  PrettyFlacko42         KXNCAAMBGAME-26NOV25YALEWRST-YALE        YES      8  0.69  0.66    5.52  0.12    17s  settled yes  pnl $+2.36
    75  Nov 25 03:28 AM ET  mohak69                KXATPCHALLENGERMATCH-26NOV25SELWIS-WIS   YES     34  0.69  0.68   23.46  0.51    33s  sold (exit 0.82)  pnl $+3.55  [SHADOW, not in equity: bench (shadow only)]
-   74  Nov 25 03:19 AM ET  PrettyFlacko42         KXITFMATCH-26NOV25AYTVAI-VAI             YES      7  0.82  0.81    5.74  0.08    26s  settled yes  pnl $+1.18
 
 skips (24h) by reason:
      4  already copied this bet (leader adding to position)
