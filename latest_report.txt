@@ -1,7 +1,7 @@
-=== Paper copy report Nov 30 08:18 PM ET ===
+=== Paper copy report Nov 30 08:49 PM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 46  open: 0 ($0.00 at risk)  realized pnl: $-21.09  fees: $23.47
-day cap used (rolling 24h): $11.96 of $300.00
+day cap used (rolling 24h): $0.00 of $300.00
 shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 71  open: 5  pnl: $-71.52
 
 live settings:
@@ -10,7 +10,7 @@ live settings:
   caps: open exposure 40% of equity; per leader 20/50/60% of day cap by tier; per category 60% of day cap; same market 1.5x core stake; leader loss limit 8% of bankroll in 7 days
   day_cap=$300.00/24h  bankroll=$1,000.00  drawdown_stop=25%
   copy_window=600s  15m_min_to_close=180s  price_band=0.10-0.88  max_move=0.05  slippage=1c
-  leaders: thebigdon, Unitdor, call.road, loud.ride, PrettyFlacko42, mooncat, ustrader, mohak69, Tradesman187, DTWD
+  leaders: Unitdor, call.road, PrettyFlacko42, mooncat, ustrader, mohak69, Tradesman187, DTWD, truewonder, jspana99
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
@@ -20,12 +20,16 @@ roster:
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  loud.ride                bench      shadow      8      8   12.5   -164.68  -77.9% +0.014  Nov 15 12:09 AM ET
+  jspana99                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Nov 30 08:22 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
-  thebigdon                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
+  truewonder               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
 
 roster changes (newest first, last 12):
+  Nov 30 08:22 PM ET  jspana99                 - -> bench: discover: replay +13.7% at $50 flat on 69 bets; 29 feed bets in 14 days at about 50c; shadow only
+  Nov 30 08:22 PM ET  truewonder               - -> bench: discover: replay +18.3% at $50 flat on 69 bets; 15 feed bets in 14 days at about 61c; shadow only
+  Nov 30 08:18 PM ET  loud.ride                bench -> removed: discover: no trade seen in 14 days
+  Nov 30 08:18 PM ET  thebigdon                bench -> removed: discover: no trade seen in 14 days
   Nov 30 08:18 PM ET  DTWD                     probation -> core: 30 copies at +16.5% after fees
   Nov 30 08:18 PM ET  Scottaholic              bench -> removed: Nov 30 review: his bets sit above the 88c price cap, so none can be copied
   Nov 30 08:18 PM ET  DTWD                     bench -> probation: Nov 30 review: the Nov 28 benching was a rule misfire (8 near-even bets); his 30 copies with us are +16.5% after fees
@@ -34,10 +38,6 @@ roster changes (newest first, last 12):
   Nov 27 03:45 PM ET  DTWD                     bench -> probation: 11 shadow copies at +7.5% after fees
   Nov 25 02:39 PM ET  PrettyFlacko42           probation -> bench: last 30 copies negative after fees
   Nov 25 02:32 PM ET  call.road                core -> bench: no copyable trade in 14 days
-  Nov 23 10:19 PM ET  DTWD                     - -> bench: discover Nov 23: replay +15.0% at $50 flat on 481 bets; 36 feed bets in 14 days at about 46c; shadow only
-  Nov 23 10:19 PM ET  Tradesman187             - -> bench: discover Nov 23: replay +17.2% at $50 flat on 34 bets; 8 feed bets in 14 days at about 83c; shadow only
-  Nov 23 10:19 PM ET  mohak69                  - -> bench: discover Nov 23: replay +25.8% at $50 flat on 33 bets; 18 feed bets in 14 days at about 59c; shadow only
-  Nov 23 10:19 PM ET  ustrader                 - -> bench: discover Nov 23: replay +31.2% at $50 flat on 185 bets; 14 feed bets in 14 days at about 40c; shadow only
 
 per leader (all copies, including shadow):
   DTWD                     n=30  over_limit=25  closed=30  win%= 56.7  pnl=$  +96.10  slip=+0.009  delay=37s
@@ -106,10 +106,12 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
      5  price 0.95 outside band
+     1  stale 1065s (window 600s)
      1  price 0.93 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Nov 30 08:22 PM ET  jspana99               KXNFLSPREAD-26NOV30CARTB-TB4             buy:no @0.52    1065s  stale 1065s (window 600s)
   Nov 30 01:02 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95       8s  price 0.95 outside band
   Nov 30 12:40 AM ET  PrettyFlacko42         KXITFWMATCH-26NOV29KAPNAG-KAP            buy:yes @0.93     20s  price 0.93 outside band
   Nov 30 12:30 AM ET  Scottaholic            KXTIME-26-DT                             buy:no @0.95      23s  price 0.95 outside band
