@@ -1,4 +1,4 @@
-=== Paper copy report Nov 30 07:43 PM ET ===
+=== Paper copy report Nov 30 08:18 PM ET ===
 equity: $978.91  peak: $1,152.66  drawdown: 15.1%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 46  open: 0 ($0.00 at risk)  realized pnl: $-21.09  fees: $23.47
 day cap used (rolling 24h): $11.96 of $300.00
@@ -10,14 +10,13 @@ live settings:
   caps: open exposure 40% of equity; per leader 20/50/60% of day cap by tier; per category 60% of day cap; same market 1.5x core stake; leader loss limit 8% of bankroll in 7 days
   day_cap=$300.00/24h  bankroll=$1,000.00  drawdown_stop=25%
   copy_window=600s  15m_min_to_close=180s  price_band=0.10-0.88  max_move=0.05  slippage=1c
-  leaders: thebigdon, Unitdor, call.road, loud.ride, Scottaholic, PrettyFlacko42, mooncat, ustrader, mohak69, Tradesman187, DTWD
+  leaders: thebigdon, Unitdor, call.road, loud.ride, PrettyFlacko42, mooncat, ustrader, mohak69, Tradesman187, DTWD
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
+  DTWD                     core          $24     30     30   56.7    +96.10  +16.5% +0.009  Nov 29 10:17 PM ET
   mooncat                  probation     $12     11     11   81.8    +41.08  +16.7% +0.015  Nov 29 08:30 PM ET
-  DTWD                     bench      shadow     30     30   56.7    +96.10  +16.5% +0.009  Nov 29 10:17 PM ET
   PrettyFlacko42           bench      shadow     36     36   61.1    -78.77  -11.9% +0.005  Nov 30 12:40 AM ET
-  Scottaholic              bench      shadow      6      1    0.0    -24.22 -100.8% +0.025  Nov 30 01:02 AM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   Unitdor                  bench      shadow      8      8   62.5    -38.55  -32.0% +0.016  Nov 19 04:41 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -27,6 +26,9 @@ roster:
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
 
 roster changes (newest first, last 12):
+  Nov 30 08:18 PM ET  DTWD                     probation -> core: 30 copies at +16.5% after fees
+  Nov 30 08:18 PM ET  Scottaholic              bench -> removed: Nov 30 review: his bets sit above the 88c price cap, so none can be copied
+  Nov 30 08:18 PM ET  DTWD                     bench -> probation: Nov 30 review: the Nov 28 benching was a rule misfire (8 near-even bets); his 30 copies with us are +16.5% after fees
   Nov 28 03:35 PM ET  DTWD                     probation -> bench: 8 copies at -29.6% after fees
   Nov 27 04:57 PM ET  mooncat                  bench -> probation: 10 shadow copies at +13.0% after fees
   Nov 27 03:45 PM ET  DTWD                     bench -> probation: 11 shadow copies at +7.5% after fees
@@ -36,9 +38,6 @@ roster changes (newest first, last 12):
   Nov 23 10:19 PM ET  Tradesman187             - -> bench: discover Nov 23: replay +17.2% at $50 flat on 34 bets; 8 feed bets in 14 days at about 83c; shadow only
   Nov 23 10:19 PM ET  mohak69                  - -> bench: discover Nov 23: replay +25.8% at $50 flat on 33 bets; 18 feed bets in 14 days at about 59c; shadow only
   Nov 23 10:19 PM ET  ustrader                 - -> bench: discover Nov 23: replay +31.2% at $50 flat on 185 bets; 14 feed bets in 14 days at about 40c; shadow only
-  Nov 23 10:13 PM ET  manimal2017              bench -> removed: Nov 23 plan (John gave Claude full authority): no trade in the feed in 12 days
-  Nov 23 10:13 PM ET  MIKEemPEEZY              bench -> removed: Nov 23 plan (John gave Claude full authority): no trade in the feed in 12 days
-  Nov 23 10:13 PM ET  thebigdon                probation -> bench: Nov 23 plan (John gave Claude full authority): no copyable trade since Nov 11
 
 per leader (all copies, including shadow):
   DTWD                     n=30  over_limit=25  closed=30  win%= 56.7  pnl=$  +96.10  slip=+0.009  delay=37s
