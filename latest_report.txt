@@ -1,8 +1,8 @@
-=== Paper copy report Dec 05 02:05 PM ET ===
+=== Paper copy report Dec 05 02:36 PM ET ===
 equity: $977.73  peak: $1,152.66  drawdown: 15.2%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 56  open: 1 ($24.36 at risk)  realized pnl: $-22.27  fees: $30.37
 day cap used (rolling 24h): $95.82 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 96  open: 9  pnl: $-6.22
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 97  open: 10  pnl: $-6.22
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -18,7 +18,7 @@ roster:
   mooncat                  probation     $12     13     13   69.2    +16.83   +6.2% +0.014  Dec 04 11:40 PM ET
   PrettyFlacko42           bench      shadow     45     45   60.0   -129.53  -14.8% +0.006  Dec 04 09:34 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
-  ayaxy                    bench      shadow      1      1  100.0     +8.77  +36.9% -0.010  Dec 04 01:08 AM ET
+  ayaxy                    bench      shadow      2      1  100.0     +8.77  +36.9% +0.000  Dec 05 02:28 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   jspana99                 bench      shadow      4      2   50.0     -1.18   -2.5% +0.010  Dec 05 11:58 AM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
@@ -48,7 +48,7 @@ per leader (all copies, including shadow):
   truewonder               n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  +17.24  slip=-0.010  delay=30s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
-  ayaxy                    n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.77  slip=-0.010  delay=3s
+  ayaxy                    n=2   over_limit=2   closed=1   win%=100.0  pnl=$   +8.77  slip=+0.000  delay=13s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   jspana99                 n=4   over_limit=4   closed=2   win%= 50.0  pnl=$   -1.18  slip=+0.010  delay=27s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
@@ -59,6 +59,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  153  Dec 05 02:28 PM ET  ayaxy                  KXLOLGAME-26DEC051400MKOIT1-T1           YES     46  0.53  0.52   24.38  0.81    23s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   152  Dec 05 11:58 AM ET  jspana99               KXNCAAFGAME-26DEC05WAKEMIA-WAKE          YES     58  0.42  0.41   24.36  0.99    30s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   151  Dec 05 11:39 AM ET  DTWD                   KXNCAAFSPREAD-26DEC05TOLBUFF-TOL7        YES     42  0.58  0.57   24.36  0.72     9s  OPEN
   150  Dec 05 08:20 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC05TEXUGA-UGA7         YES     41  0.59  0.58   24.19  0.70     4s  OPEN  [SHADOW, not in equity: bench (shadow only)]
@@ -108,7 +109,6 @@ trades (newest first, last 50):
   106  Nov 28 03:30 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28UABUNT-44            NO      25  0.48  0.47   12.00  0.44    42s  settled no  pnl $+12.56  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
   105  Nov 28 12:28 PM ET  DTWD                   KXNCAAFTOTAL-26NOV28MICHOSU-43           NO      23  0.52  0.51   11.96  0.41    57s  settled yes  pnl $-12.37  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
   104  Nov 28 11:51 AM ET  DTWD                   KXNCAAFTOTAL-26NOV28ILLNW-48             NO      23  0.52  0.51   11.96  0.41    46s  settled yes  pnl $-12.37  [SHADOW, not in equity: leader cap (probation: $59 of $60 in 24h)]
-  103  Nov 28 11:33 AM ET  Tradesman187           KXNCAAFGAME-26NOV28NAVYCHAR-NAVY         YES     27  0.88  0.87   23.76  0.20    66s  settled yes  pnl $+3.04  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
     18  already copied this bet (leader adding to position)
