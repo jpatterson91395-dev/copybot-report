@@ -1,4 +1,4 @@
-=== Paper copy report Dec 04 11:16 PM ET ===
+=== Paper copy report Dec 04 11:47 PM ET ===
 equity: $979.30  peak: $1,152.66  drawdown: 15.0%  ok  (bankroll $1,000, core copy $49, day cap $300)
 orders: 54  open: 1 ($23.52 at risk)  realized pnl: $-20.70  fees: $28.81
 day cap used (rolling 24h): $46.98 of $300.00
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     core          $24     36     35   57.1   +120.74  +17.2% +0.009  Dec 04 09:00 PM ET
-  mooncat                  probation     $12     13     13   69.2    +16.83   +6.2% +0.014  Dec 04 09:10 PM ET
+  mooncat                  probation     $12     13     13   69.2    +16.83   +6.2% +0.014  Dec 04 11:40 PM ET
   PrettyFlacko42           bench      shadow     45     44   61.4   -104.34  -12.3% +0.006  Dec 04 09:34 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   ayaxy                    bench      shadow      1      1  100.0     +8.77  +36.9% -0.010  Dec 04 01:08 AM ET
