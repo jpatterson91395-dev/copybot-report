@@ -1,4 +1,4 @@
-=== Paper copy report Dec 04 06:08 PM ET ===
+=== Paper copy report Dec 04 06:39 PM ET ===
 equity: $957.57  peak: $1,152.66  drawdown: 16.9%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 53  open: 1 ($23.46 at risk)  realized pnl: $-42.43  fees: $28.08
 day cap used (rolling 24h): $23.46 of $300.00
