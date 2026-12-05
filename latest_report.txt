@@ -1,8 +1,8 @@
-=== Paper copy report Dec 04 08:11 PM ET ===
+=== Paper copy report Dec 04 08:42 PM ET ===
 equity: $957.57  peak: $1,152.66  drawdown: 16.9%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 53  open: 1 ($23.46 at risk)  realized pnl: $-42.43  fees: $28.08
 day cap used (rolling 24h): $23.46 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 87  open: 10  pnl: $-79.74
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 88  open: 11  pnl: $-79.74
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -22,7 +22,7 @@ roster:
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   jspana99                 bench      shadow      3      1  100.0    +23.15  +96.5% +0.010  Dec 04 07:26 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
-  truewonder               bench      shadow      2      2   50.0     -2.55   -5.3% +0.005  Dec 03 08:49 PM ET
+  truewonder               bench      shadow      3      2   50.0     -2.55   -5.3% -0.010  Dec 04 08:22 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 04 01:35 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   worthwhile.platypus1457  bench      shadow      2      0    0.0     +0.00   +0.0% +0.010  Dec 04 04:50 PM ET
@@ -50,7 +50,7 @@ per leader (all copies, including shadow):
   ayaxy                    n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.77  slip=-0.010  delay=3s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   worthwhile.platypus1457  n=2   over_limit=2   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=50s
-  truewonder               n=2   over_limit=2   closed=2   win%= 50.0  pnl=$   -2.55  slip=+0.005  delay=23s
+  truewonder               n=3   over_limit=3   closed=2   win%= 50.0  pnl=$   -2.55  slip=-0.010  delay=30s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
@@ -59,6 +59,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  141  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          YES     46  0.52  0.56   23.92  0.81    43s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   140  Dec 04 07:26 PM ET  jspana99               KXNCAAFGAME-26DEC04UTAHTTU-TTU           YES     47  0.50  0.49   23.50  0.83    18s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   139  Dec 04 05:14 PM ET  DTWD                   KXNCAAFSPREAD-26DEC04JVSTLIB-LIB12       NO      46  0.51  0.50   23.46  0.81    12s  OPEN
   138  Dec 04 04:50 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC04NDSUUNM-UNM11       NO      42  0.56  0.55   23.52  0.73    45s  OPEN  [SHADOW, not in equity: bench (shadow only)]
@@ -108,15 +109,23 @@ trades (newest first, last 50):
    94  Nov 27 04:55 PM ET  DTWD                   KXNFLTOTAL-26NOV27DENPIT-44              NO      23  0.50  0.50   11.50  0.41    49s  settled no  pnl $+11.09
    93  Nov 27 03:56 PM ET  mooncat                KXNCAAWBGAME-26NOV27DELCAL-CAL           YES     28  0.85  0.83   23.80  0.25    59s  settled yes  pnl $+3.95  [SHADOW, not in equity: bench (shadow only)]
    92  Nov 27 03:28 PM ET  DTWD                   KXNFLTOTAL-26NOV27DENPIT-38              NO      46  0.52  0.51   23.92  0.81    27s  settled no  pnl $+21.27  [SHADOW, not in equity: bench (shadow only)]
-   91  Nov 27 03:05 PM ET  mooncat                KXNCAAWBGAME-26NOV27TCUGT-TCU            YES     39  0.60  0.59   23.40  0.66    45s  settled yes  pnl $+14.94  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-    10  already copied this bet (leader adding to position)
+    19  already copied this bet (leader adding to position)
      2  market moved +0.39 vs leader price
      1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.55     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.57     43s  already copied this bet (leader adding to position)
+  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          buy:yes @0.56     43s  already copied this bet (leader adding to position)
   Dec 04 01:35 AM ET  unknown.address        KXITFMATCH-26DEC04DJOKAR-KAR             buy:yes @0.60      9s  market moved +0.39 vs leader price
   Dec 04 01:35 AM ET  unknown.address        KXITFMATCH-26DEC04DJOKAR-KAR             buy:yes @0.60      8s  market moved +0.39 vs leader price
   Dec 04 01:08 AM ET  ayaxy                  KXITFWMATCH-26DEC03LARYOD-YOD            buy:yes @0.72      3s  already copied this bet (leader adding to position)
