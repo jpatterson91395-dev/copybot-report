@@ -1,4 +1,4 @@
-=== Paper copy report Dec 06 03:54 AM ET ===
+=== Paper copy report Dec 06 04:25 AM ET ===
 equity: $961.02  peak: $1,152.66  drawdown: 16.6%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 59  open: 0 ($0.00 at risk)  realized pnl: $-38.98  fees: $32.54
 day cap used (rolling 24h): $95.82 of $300.00
@@ -23,7 +23,7 @@ roster:
   jspana99                 bench      shadow      7      7   57.1    -21.73  -11.3% +0.010  Dec 05 08:03 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   truewonder               bench      shadow      5      5   60.0     -0.17   -0.1% -0.002  Dec 05 11:26 PM ET
-  unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 04 01:35 AM ET
+  unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   worthwhile.platypus1457  bench      shadow     12      9   77.8   +101.05  +47.0% +0.009  Dec 05 11:57 PM ET
 
