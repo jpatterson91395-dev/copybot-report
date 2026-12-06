@@ -1,7 +1,7 @@
-=== Paper copy report Dec 05 08:45 PM ET ===
+=== Paper copy report Dec 05 09:15 PM ET ===
 equity: $966.08  peak: $1,152.66  drawdown: 16.2%  ok  (bankroll $1,000, core copy $48, day cap $300)
 orders: 59  open: 2 ($47.52 at risk)  realized pnl: $-33.92  fees: $32.54
-day cap used (rolling 24h): $143.82 of $300.00
+day cap used (rolling 24h): $120.30 of $300.00
 shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 102  open: 7  pnl: $-11.68
 
 live settings:
@@ -112,7 +112,6 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
     11  already copied this bet (leader adding to position)
-     1  market moved +0.20 vs leader price
      1  market moved +0.06 vs leader price
 
 skips (24h, newest first, last 50):
@@ -129,4 +128,3 @@ skips (24h, newest first, last 50):
   Dec 05 12:33 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC04NDSUUNM-UNM11       buy:no @0.78      24s  already copied this bet (leader adding to position)
   Dec 05 12:33 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC04NDSUUNM-UNM11       buy:no @0.78      24s  already copied this bet (leader adding to position)
   Dec 05 12:33 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC04NDSUUNM-UNM11       buy:no @0.77      24s  already copied this bet (leader adding to position)
-  Dec 04 09:10 PM ET  mooncat                KXNCAAFGAME-26DEC04UTAHTTU-TTU           buy:yes @0.48     36s  market moved +0.20 vs leader price
