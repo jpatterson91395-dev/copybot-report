@@ -1,4 +1,4 @@
-=== Paper copy report Dec 07 03:49 PM ET ===
+=== Paper copy report Dec 07 04:20 PM ET ===
 equity: $908.09  peak: $1,152.66  drawdown: 21.2%  ok  (bankroll $1,000, core copy $45, day cap $300)
 orders: 64  open: 0 ($0.00 at risk)  realized pnl: $-91.91  fees: $37.49
 day cap used (rolling 24h): $45.30 of $300.00
@@ -26,7 +26,7 @@ roster:
   jspana99                 bench      shadow      9      9   66.7    +23.12   +9.7% +0.010  Dec 06 09:17 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 03:04 PM ET
+  spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 04:13 PM ET
   truewonder               bench      shadow      6      6   50.0    -23.14  -16.3% +0.000  Dec 06 04:37 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -117,12 +117,14 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
      7  stale 1855s (window 600s)
-     3  already copied this bet (leader adding to position)
+     5  already copied this bet (leader adding to position)
      1  stale 3542s (window 600s)
      1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 07 04:13 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.46     16s  already copied this bet (leader adding to position)
+  Dec 07 04:13 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.47      5s  already copied this bet (leader adding to position)
   Dec 07 03:04 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.47     26s  already copied this bet (leader adding to position)
   Dec 07 02:28 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.45     18s  already copied this bet (leader adding to position)
   Dec 07 02:23 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.45      7s  no liquidity
