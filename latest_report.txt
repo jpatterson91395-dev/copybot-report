@@ -1,8 +1,8 @@
-=== Paper copy report Dec 06 06:14 PM ET ===
+=== Paper copy report Dec 06 06:45 PM ET ===
 equity: $916.60  peak: $1,152.66  drawdown: 20.5%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 62  open: 0 ($0.00 at risk)  realized pnl: $-83.40  fees: $35.97
 day cap used (rolling 24h): $154.51 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 111  open: 9  pnl: $+12.28
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 111  open: 8  pnl: $-24.26
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     lead          $34     47     45   53.3    +21.11   +2.1% +0.009  Dec 06 04:14 PM ET
+  DTWD                     lead          $34     47     46   52.2    -15.43   -1.5% +0.009  Dec 06 04:14 PM ET
   mooncat                  probation     $11     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   worthwhile.platypus1457  probation     $11     12     11   81.8   +141.61  +54.1% +0.009  Dec 05 11:57 PM ET
   PrettyFlacko42           bench      shadow     45     45   60.0   -129.53  -14.8% +0.006  Dec 04 09:34 PM ET
@@ -45,12 +45,12 @@ per leader (all copies, including shadow):
   worthwhile.platypus1457  n=12  over_limit=12  closed=11  win%= 81.8  pnl=$ +141.61  slip=+0.009  delay=27s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   ayaxy                    n=2   over_limit=2   closed=2   win%=100.0  pnl=$  +29.58  slip=+0.000  delay=13s
-  DTWD                     n=47  over_limit=28  closed=45  win%= 53.3  pnl=$  +21.11  slip=+0.009  delay=36s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   jspana99                 n=8   over_limit=8   closed=8   win%= 62.5  pnl=$   +0.47  slip=+0.010  delay=29s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   truewonder               n=6   over_limit=6   closed=5   win%= 60.0  pnl=$   -0.17  slip=+0.000  delay=24s
+  DTWD                     n=47  over_limit=28  closed=46  win%= 52.2  pnl=$  -15.43  slip=+0.009  delay=36s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
@@ -60,7 +60,7 @@ per leader (all copies, including shadow):
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
   173  Dec 06 04:37 PM ET  truewonder             KXNFLGAME-26DEC06BUFNE-BUF               YES     35  0.64  0.63   22.40  0.57    15s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  172  Dec 06 04:14 PM ET  DTWD                   KXNFL1HTOTAL-26DEC06BUFNE-23             NO      72  0.49  0.47   35.28  1.26    56s  OPEN  [SHADOW, not in equity: leader cap (lead: $155 of $180 in 24h)]
+  172  Dec 06 04:14 PM ET  DTWD                   KXNFL1HTOTAL-26DEC06BUFNE-23             NO      72  0.49  0.47   35.28  1.26    56s  settled yes  pnl $-36.54  [SHADOW, not in equity: leader cap (lead: $155 of $180 in 24h)]
   171  Dec 06 04:14 PM ET  DTWD                   KXNFLTOTAL-26DEC06BUFNE-46               NO      67  0.53  0.52   35.51  1.17    35s  OPEN  [SHADOW, not in equity: leader cap (lead: $155 of $180 in 24h)]
   170  Dec 06 04:13 PM ET  DTWD                   KXNFL1QTOTAL-26DEC06BUFNE-8              NO      70  0.51  0.50   35.70  1.23    10s  settled yes  pnl $-36.93  [SHADOW, not in equity: leader cap (lead: $155 of $180 in 24h)]
   169  Dec 06 01:32 PM ET  jspana99               KXNFLGAME-26DEC06JACCHI-CHI              YES     47  0.51  0.50   23.97  0.83    44s  settled yes  pnl $+22.20  [SHADOW, not in equity: bench (shadow only)]
