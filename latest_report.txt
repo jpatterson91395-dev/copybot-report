@@ -1,4 +1,4 @@
-=== Paper copy report Dec 07 04:51 PM ET ===
+=== Paper copy report Dec 07 05:22 PM ET ===
 equity: $908.09  peak: $1,152.66  drawdown: 21.2%  ok  (bankroll $1,000, core copy $45, day cap $300)
 orders: 65  open: 1 ($10.72 at risk)  realized pnl: $-91.91  fees: $37.74
 day cap used (rolling 24h): $56.02 of $300.00
@@ -26,7 +26,7 @@ roster:
   jspana99                 bench      shadow      9      9   66.7    +23.12   +9.7% +0.010  Dec 06 09:17 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 04:44 PM ET
+  spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 05:15 PM ET
   truewonder               bench      shadow      6      6   50.0    -23.14  -16.3% +0.000  Dec 06 04:37 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -116,13 +116,19 @@ trades (newest first, last 50):
   130  Dec 02 05:42 PM ET  jspana99               KXUFCFIGHT-26DEC05MGIAMO-AMO             YES     58  0.41  0.40   23.78  0.99    12s  settled no  pnl $-24.77  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-    10  already copied this bet (leader adding to position)
+    16  already copied this bet (leader adding to position)
      7  stale 1855s (window 600s)
      1  stale 3542s (window 600s)
      1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     63s  already copied this bet (leader adding to position)
+  Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     42s  already copied this bet (leader adding to position)
+  Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     36s  already copied this bet (leader adding to position)
+  Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     29s  already copied this bet (leader adding to position)
+  Dec 07 05:14 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     17s  already copied this bet (leader adding to position)
+  Dec 07 05:14 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     10s  already copied this bet (leader adding to position)
   Dec 07 04:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     43s  already copied this bet (leader adding to position)
   Dec 07 04:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     37s  already copied this bet (leader adding to position)
   Dec 07 04:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     31s  already copied this bet (leader adding to position)
