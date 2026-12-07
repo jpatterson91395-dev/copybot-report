@@ -1,4 +1,4 @@
-=== Paper copy report Dec 06 11:22 PM ET ===
+=== Paper copy report Dec 06 11:53 PM ET ===
 equity: $908.09  peak: $1,152.66  drawdown: 21.2%  ok  (bankroll $1,000, core copy $45, day cap $300)
 orders: 64  open: 0 ($0.00 at risk)  realized pnl: $-91.91  fees: $37.49
 day cap used (rolling 24h): $152.29 of $300.00
@@ -115,8 +115,8 @@ trades (newest first, last 50):
   128  Dec 01 10:36 PM ET  mooncat                KXNCAAMBGAME-26DEC01MISSVT-VT            YES     15  0.79  0.78   11.85  0.18    18s  settled no  pnl $-12.03
 
 skips (24h) by reason:
-     8  already copied this bet (leader adding to position)
      7  stale 1855s (window 600s)
+     2  already copied this bet (leader adding to position)
      1  stale 3542s (window 600s)
      1  price 0.94 outside band
 
@@ -133,9 +133,3 @@ skips (24h, newest first, last 50):
   Dec 06 04:37 PM ET  truewonder             KXNFLGAME-26DEC06BUFNE-BUF               buy:yes @0.63     15s  already copied this bet (leader adding to position)
   Dec 06 01:32 PM ET  jspana99               KXNFLGAME-26DEC06JACCHI-CHI              buy:yes @0.50     44s  already copied this bet (leader adding to position)
   Dec 06 12:27 AM ET  mooncat                KXNCAAFGAME-26DEC05NAUSDAK-SDAK          buy:yes @0.94     42s  price 0.94 outside band
-  Dec 05 11:26 PM ET  truewonder             KXNCAAFGAME-26DEC05UNTUTSA-UNT           buy:yes @0.59      4s  already copied this bet (leader adding to position)
-  Dec 05 11:26 PM ET  truewonder             KXNCAAFGAME-26DEC05UNTUTSA-UNT           buy:yes @0.59      4s  already copied this bet (leader adding to position)
-  Dec 05 11:26 PM ET  truewonder             KXNCAAFGAME-26DEC05UNTUTSA-UNT           buy:yes @0.59      4s  already copied this bet (leader adding to position)
-  Dec 05 11:26 PM ET  truewonder             KXNCAAFGAME-26DEC05UNTUTSA-UNT           buy:yes @0.59      4s  already copied this bet (leader adding to position)
-  Dec 05 11:26 PM ET  truewonder             KXNCAAFGAME-26DEC05UNTUTSA-UNT           buy:yes @0.59      4s  already copied this bet (leader adding to position)
-  Dec 05 11:26 PM ET  truewonder             KXNCAAFGAME-26DEC05UNTUTSA-UNT           buy:yes @0.59      4s  already copied this bet (leader adding to position)
