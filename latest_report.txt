@@ -1,7 +1,7 @@
-=== Paper copy report Dec 07 04:20 PM ET ===
+=== Paper copy report Dec 07 04:51 PM ET ===
 equity: $908.09  peak: $1,152.66  drawdown: 21.2%  ok  (bankroll $1,000, core copy $45, day cap $300)
-orders: 64  open: 0 ($0.00 at risk)  realized pnl: $-91.91  fees: $37.49
-day cap used (rolling 24h): $45.30 of $300.00
+orders: 65  open: 1 ($10.72 at risk)  realized pnl: $-91.91  fees: $37.74
+day cap used (rolling 24h): $56.02 of $300.00
 shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 114  open: 6  pnl: $-47.68
 
 live settings:
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   mooncat                  probation     $11     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
-  worthwhile.platypus1457  probation     $11     13     13   76.9   +130.08  +43.9% +0.009  Dec 06 07:32 PM ET
+  worthwhile.platypus1457  probation     $11     14     13   76.9   +130.08  +43.9% +0.009  Dec 07 04:23 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   DTWD                     bench      shadow     49     49   51.0    -35.51   -3.1% +0.009  Dec 06 10:56 PM ET
   PrettyFlacko42           bench      shadow     45     45   60.0   -129.53  -14.8% +0.006  Dec 04 09:34 PM ET
@@ -26,7 +26,7 @@ roster:
   jspana99                 bench      shadow      9      9   66.7    +23.12   +9.7% +0.010  Dec 06 09:17 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 04:13 PM ET
+  spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 04:44 PM ET
   truewonder               bench      shadow      6      6   50.0    -23.14  -16.3% +0.000  Dec 06 04:37 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -46,7 +46,7 @@ roster changes (newest first, last 12):
   Nov 30 08:22 PM ET  jspana99                 - -> bench: discover: replay +13.7% at $50 flat on 69 bets; 29 feed bets in 14 days at about 50c; shadow only
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=13  over_limit=12  closed=13  win%= 76.9  pnl=$ +130.08  slip=+0.009  delay=28s
+  worthwhile.platypus1457  n=14  over_limit=12  closed=13  win%= 76.9  pnl=$ +130.08  slip=+0.009  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   ayaxy                    n=2   over_limit=2   closed=2   win%=100.0  pnl=$  +29.58  slip=+0.000  delay=13s
   jspana99                 n=9   over_limit=9   closed=9   win%= 66.7  pnl=$  +23.12  slip=+0.010  delay=26s
@@ -64,6 +64,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  179  Dec 07 04:23 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC07DALSEA-SEA3           YES     16  0.67  0.66   10.72  0.25    42s  OPEN
   178  Dec 07 02:25 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU YES     50  0.45  0.47   22.60  0.87     9s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   177  Dec 06 09:55 PM ET  DTWD                   KXNFLTOTAL-26DEC06HOUPIT-30              YES     63  0.54  0.53   34.02  1.10    48s  sold (exit 0.24)  pnl $-20.81
   176  Dec 06 09:17 PM ET  jspana99               KXNFLGAME-26DEC06HOUPIT-PIT              YES     46  0.49  0.48   22.54  0.81     6s  settled yes  pnl $+22.65  [SHADOW, not in equity: bench (shadow only)]
@@ -113,16 +114,21 @@ trades (newest first, last 50):
   132  Dec 03 12:44 AM ET  PrettyFlacko42         KXNBAGAME-26DEC02MINLAC-LAC              YES     31  0.77  0.76   23.87  0.39    39s  settled no  pnl $-24.26  [SHADOW, not in equity: bench (shadow only)]
   131  Dec 02 10:32 PM ET  PrettyFlacko42         KXNBAGAME-26DEC02MINLAC-MIN              YES     37  0.63  0.62   23.31  0.61    63s  settled yes  pnl $+13.08  [SHADOW, not in equity: bench (shadow only)]
   130  Dec 02 05:42 PM ET  jspana99               KXUFCFIGHT-26DEC05MGIAMO-AMO             YES     58  0.41  0.40   23.78  0.99    12s  settled no  pnl $-24.77  [SHADOW, not in equity: bench (shadow only)]
-  129  Dec 01 11:09 PM ET  PrettyFlacko42         KXNBAGAME-26DEC01UTAGSW-GSW              YES     26  0.89  0.88   23.14  0.18    51s  settled no  pnl $-23.32  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
+    10  already copied this bet (leader adding to position)
      7  stale 1855s (window 600s)
-     5  already copied this bet (leader adding to position)
      1  stale 3542s (window 600s)
      1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 07 04:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     43s  already copied this bet (leader adding to position)
+  Dec 07 04:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     37s  already copied this bet (leader adding to position)
+  Dec 07 04:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     31s  already copied this bet (leader adding to position)
+  Dec 07 04:43 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     40s  already copied this bet (leader adding to position)
+  Dec 07 04:43 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.43     33s  already copied this bet (leader adding to position)
+  Dec 07 04:23 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC07DALSEA-SEA3           buy:yes @0.66     42s  already copied this bet (leader adding to position)
   Dec 07 04:13 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.46     16s  already copied this bet (leader adding to position)
   Dec 07 04:13 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.47      5s  already copied this bet (leader adding to position)
   Dec 07 03:04 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.47     26s  already copied this bet (leader adding to position)
@@ -136,4 +142,3 @@ skips (24h, newest first, last 50):
   Dec 06 08:52 PM ET  spot.ship              KXNFLGAME-26DEC06HOUPIT-HOU              buy:yes @0.55   1855s  stale 1855s (window 600s)
   Dec 06 08:52 PM ET  spot.ship              KXNFLGAME-26DEC06HOUPIT-HOU              buy:yes @0.55   1855s  stale 1855s (window 600s)
   Dec 06 08:52 PM ET  spot.ship              KXNFLGAME-26DEC06HOUPIT-HOU              buy:yes @0.55   1855s  stale 1855s (window 600s)
-  Dec 06 04:37 PM ET  truewonder             KXNFLGAME-26DEC06BUFNE-BUF               buy:yes @0.63     15s  already copied this bet (leader adding to position)
