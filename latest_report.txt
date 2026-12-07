@@ -1,4 +1,4 @@
-=== Paper copy report Dec 07 12:24 AM ET ===
+=== Paper copy report Dec 07 12:55 AM ET ===
 equity: $908.09  peak: $1,152.66  drawdown: 21.2%  ok  (bankroll $1,000, core copy $45, day cap $300)
 orders: 64  open: 0 ($0.00 at risk)  realized pnl: $-91.91  fees: $37.49
 day cap used (rolling 24h): $152.29 of $300.00
@@ -118,7 +118,6 @@ skips (24h) by reason:
      7  stale 1855s (window 600s)
      2  already copied this bet (leader adding to position)
      1  stale 3542s (window 600s)
-     1  price 0.94 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
@@ -132,4 +131,3 @@ skips (24h, newest first, last 50):
   Dec 06 08:52 PM ET  spot.ship              KXNFLGAME-26DEC06HOUPIT-HOU              buy:yes @0.55   1855s  stale 1855s (window 600s)
   Dec 06 04:37 PM ET  truewonder             KXNFLGAME-26DEC06BUFNE-BUF               buy:yes @0.63     15s  already copied this bet (leader adding to position)
   Dec 06 01:32 PM ET  jspana99               KXNFLGAME-26DEC06JACCHI-CHI              buy:yes @0.50     44s  already copied this bet (leader adding to position)
-  Dec 06 12:27 AM ET  mooncat                KXNCAAFGAME-26DEC05NAUSDAK-SDAK          buy:yes @0.94     42s  price 0.94 outside band
