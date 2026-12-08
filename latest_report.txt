@@ -1,8 +1,8 @@
-=== Paper copy report Dec 08 05:29 PM ET ===
+=== Paper copy report Dec 08 06:00 PM ET ===
 equity: $913.12  peak: $1,152.66  drawdown: 20.8%  ok  (bankroll $1,000, core copy $46, day cap $300)
-orders: 65  open: 0 ($0.00 at risk)  realized pnl: $-86.88  fees: $37.74
-day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 123  open: 6  pnl: $-31.53
+orders: 66  open: 1 ($10.98 at risk)  realized pnl: $-86.88  fees: $38.04
+day cap used (rolling 24h): $10.98 of $300.00
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 125  open: 8  pnl: $-31.53
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,9 +14,9 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  probation     $11     14     14   78.6   +135.11  +44.0% +0.009  Dec 07 04:23 PM ET
+  worthwhile.platypus1457  probation     $11     15     14   78.6   +135.11  +44.0% +0.010  Dec 08 05:32 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  DTWD                     bench      shadow     50     50   52.0    -13.80   -1.2% +0.009  Dec 07 05:42 PM ET
+  DTWD                     bench      shadow     52     50   52.0    -13.80   -1.2% +0.009  Dec 08 05:56 PM ET
   PrettyFlacko42           bench      shadow     45     45   60.0   -129.53  -14.8% +0.006  Dec 04 09:34 PM ET
   RyanDaRaider             bench      shadow      2      2    0.0    -46.70 -103.6% +0.010  Dec 07 09:10 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
@@ -46,7 +46,7 @@ roster changes (newest first, last 12):
   Dec 03 08:25 PM ET  Unitdor                  bench -> removed: discover: no trade seen in 14 days
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=14  over_limit=12  closed=14  win%= 78.6  pnl=$ +135.11  slip=+0.009  delay=29s
+  worthwhile.platypus1457  n=15  over_limit=12  closed=14  win%= 78.6  pnl=$ +135.11  slip=+0.010  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   spot.ship                n=4   over_limit=4   closed=3   win%=100.0  pnl=$  +73.75  slip=-0.011  delay=11s
   ayaxy                    n=2   over_limit=2   closed=2   win%=100.0  pnl=$  +29.58  slip=+0.000  delay=13s
@@ -54,7 +54,7 @@ per leader (all copies, including shadow):
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   truewonder               n=7   over_limit=7   closed=7   win%= 57.1  pnl=$   -9.33  slip=+0.001  delay=28s
-  DTWD                     n=50  over_limit=30  closed=50  win%= 52.0  pnl=$  -13.80  slip=+0.009  delay=37s
+  DTWD                     n=52  over_limit=32  closed=50  win%= 52.0  pnl=$  -13.80  slip=+0.009  delay=36s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   jspana99                 n=11  over_limit=11  closed=11  win%= 54.5  pnl=$  -23.30  slip=+0.010  delay=26s
   Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
@@ -65,6 +65,9 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  191  Dec 08 05:56 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC08HOUALA-HOU12       NO      43  0.53  0.52   22.79  0.75    55s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  190  Dec 08 05:56 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC08BINGDSU-BING2      NO      40  0.57  0.57   22.80  0.69     9s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  189  Dec 08 05:32 PM ET  worthwhile.platypus1457 KXNBA1H-26DEC08BOSATL-BOS                YES     18  0.61  0.59   10.98  0.30    28s  OPEN
   188  Dec 08 11:47 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH YES     67  0.34  0.37   22.65  1.05    21s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   187  Dec 07 09:31 PM ET  jspana99               KXNFLSPREAD-26DEC07DALSEA-SEA21          NO      44  0.51  0.50   22.44  0.77    31s  settled yes  pnl $-23.21  [SHADOW, not in equity: bench (shadow only)]
   186  Dec 07 09:12 PM ET  jspana99               KXNFLSPREAD-26DEC07DALSEA-SEA18          NO      44  0.51  0.50   22.44  0.77    12s  settled yes  pnl $-23.21  [SHADOW, not in equity: bench (shadow only)]
@@ -112,9 +115,6 @@ trades (newest first, last 50):
   144  Dec 04 09:12 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC04UTAHTTU-UTAH          YES     66  0.36  0.35   23.76  1.07     9s  settled yes  pnl $+41.17  [SHADOW, not in equity: bench (shadow only)]
   143  Dec 04 09:04 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC04UTAHTTU-TTU           NO      49  0.48  0.47   23.52  0.86    23s  settled no  pnl $+24.62  [SHADOW, not in equity: bench (shadow only)]
   142  Dec 04 09:00 PM ET  DTWD                   KXNCAAFTOTAL-26DEC04NDSUUNM-39           NO      42  0.56  0.55   23.52  0.73    20s  settled yes  pnl $-24.25
-  141  Dec 04 08:22 PM ET  truewonder             KXNCAAFGAME-26DEC04UTAHTTU-UTAH          YES     46  0.52  0.56   23.92  0.81    43s  sold (exit 0.97)  pnl $+19.79  [SHADOW, not in equity: bench (shadow only)]
-  140  Dec 04 07:26 PM ET  jspana99               KXNCAAFGAME-26DEC04UTAHTTU-TTU           YES     47  0.50  0.49   23.50  0.83    18s  settled no  pnl $-24.33  [SHADOW, not in equity: bench (shadow only)]
-  139  Dec 04 05:14 PM ET  DTWD                   KXNCAAFSPREAD-26DEC04JVSTLIB-LIB12       NO      46  0.51  0.50   23.46  0.81    12s  settled no  pnl $+21.73
 
 skips (24h) by reason:
     53  already copied this bet (leader adding to position)
