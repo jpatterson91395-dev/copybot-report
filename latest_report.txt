@@ -1,4 +1,4 @@
-=== Paper copy report Dec 07 07:56 PM ET ===
+=== Paper copy report Dec 07 08:17 PM ET ===
 equity: $908.09  peak: $1,152.66  drawdown: 21.2%  ok  (bankroll $1,000, core copy $45, day cap $300)
 orders: 65  open: 1 ($10.72 at risk)  realized pnl: $-91.91  fees: $37.74
 day cap used (rolling 24h): $44.74 of $300.00
@@ -14,7 +14,6 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  mooncat                  probation     $11     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   worthwhile.platypus1457  probation     $11     14     13   76.9   +130.08  +43.9% +0.009  Dec 07 04:23 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   DTWD                     bench      shadow     50     49   51.0    -35.51   -3.1% +0.009  Dec 07 05:42 PM ET
@@ -25,6 +24,7 @@ roster:
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   jspana99                 bench      shadow      9      9   66.7    +23.12   +9.7% +0.010  Dec 06 09:17 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
+  mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   spot.ship                bench      shadow      1      0    0.0     +0.00   +0.0% -0.019  Dec 07 06:09 PM ET
   truewonder               bench      shadow      6      6   50.0    -23.14  -16.3% +0.000  Dec 06 04:37 PM ET
@@ -32,6 +32,7 @@ roster:
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
 
 roster changes (newest first, last 12):
+  Dec 07 08:17 PM ET  mooncat                  probation -> bench: Dec 7 review: promoted on 10 copies under the old bar; 13 copies at +6.2% is not enough evidence. Re-test under the 20-copy bar
   Dec 06 11:15 PM ET  DTWD                     lead -> bench: 8 copies at -49.0% after fees
   Dec 06 08:51 PM ET  pentasir                 - -> bench: discover: replay +11.0% at $50 flat on 171 bets; 10 feed bets in 14 days at about 43c; shadow only
   Dec 06 08:51 PM ET  RyanDaRaider             - -> bench: discover: replay +14.0% at $50 flat on 148 bets; 8 feed bets in 14 days at about 46c; shadow only
@@ -43,7 +44,6 @@ roster changes (newest first, last 12):
   Dec 03 08:28 PM ET  worthwhile.platypus1457  - -> bench: discover: replay +19.2% at $50 flat on 269 bets; 44 feed bets in 14 days at about 57c; shadow only
   Dec 03 08:28 PM ET  unknown.address          - -> bench: discover: replay +177.9% at $50 flat on 62 bets; 8 feed bets in 14 days at about 85c; shadow only
   Dec 03 08:25 PM ET  Unitdor                  bench -> removed: discover: no trade seen in 14 days
-  Nov 30 08:22 PM ET  jspana99                 - -> bench: discover: replay +13.7% at $50 flat on 69 bets; 29 feed bets in 14 days at about 50c; shadow only
 
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=14  over_limit=12  closed=13  win%= 76.9  pnl=$ +130.08  slip=+0.009  delay=29s
