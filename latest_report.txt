@@ -1,4 +1,4 @@
-=== Paper copy report Dec 08 04:27 PM ET ===
+=== Paper copy report Dec 08 04:58 PM ET ===
 equity: $913.12  peak: $1,152.66  drawdown: 20.8%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 65  open: 0 ($0.00 at risk)  realized pnl: $-86.88  fees: $37.74
 day cap used (rolling 24h): $0.00 of $300.00
@@ -117,7 +117,7 @@ trades (newest first, last 50):
   139  Dec 04 05:14 PM ET  DTWD                   KXNCAAFSPREAD-26DEC04JVSTLIB-LIB12       NO      46  0.51  0.50   23.46  0.81    12s  settled no  pnl $+21.73
 
 skips (24h) by reason:
-    63  already copied this bet (leader adding to position)
+    58  already copied this bet (leader adding to position)
      3  market moved +0.13 vs leader price
      1  no liquidity
 
