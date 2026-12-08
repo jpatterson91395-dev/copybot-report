@@ -1,4 +1,4 @@
-=== Paper copy report Dec 08 10:17 AM ET ===
+=== Paper copy report Dec 08 10:48 AM ET ===
 equity: $913.12  peak: $1,152.66  drawdown: 20.8%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 65  open: 0 ($0.00 at risk)  realized pnl: $-86.88  fees: $37.74
 day cap used (rolling 24h): $10.72 of $300.00
@@ -26,7 +26,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      3      3  100.0    +73.75 +108.9% -0.003  Dec 07 08:51 PM ET
+  spot.ship                bench      shadow      3      3  100.0    +73.75 +108.9% -0.003  Dec 08 10:41 AM ET
   truewonder               bench      shadow      7      7   57.1     -9.33   -5.7% +0.001  Dec 07 08:21 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -118,10 +118,14 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
     60  already copied this bet (leader adding to position)
+     3  market moved +0.13 vs leader price
      1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 08 10:41 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.33     17s  market moved +0.13 vs leader price
+  Dec 08 10:41 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.33     11s  market moved +0.13 vs leader price
+  Dec 08 10:41 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.32      5s  market moved +0.13 vs leader price
   Dec 07 08:51 PM ET  spot.ship              KXNFLTOTAL-26DEC07DALSEA-64              buy:no @0.47       2s  already copied this bet (leader adding to position)
   Dec 07 08:51 PM ET  spot.ship              KXNFLTOTAL-26DEC07DALSEA-64              buy:no @0.47       2s  already copied this bet (leader adding to position)
   Dec 07 08:51 PM ET  spot.ship              KXNFLTOTAL-26DEC07DALSEA-64              buy:no @0.47       2s  already copied this bet (leader adding to position)
@@ -169,6 +173,3 @@ skips (24h, newest first, last 50):
   Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     63s  already copied this bet (leader adding to position)
   Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     42s  already copied this bet (leader adding to position)
   Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     36s  already copied this bet (leader adding to position)
-  Dec 07 05:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     29s  already copied this bet (leader adding to position)
-  Dec 07 05:14 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     17s  already copied this bet (leader adding to position)
-  Dec 07 05:14 PM ET  spot.ship              KXMVECROSSCATEGORY-S202665FELVP5P2ACPPAG-T7N3UU7TU buy:yes @0.44     10s  already copied this bet (leader adding to position)
