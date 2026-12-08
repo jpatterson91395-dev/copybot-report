@@ -1,4 +1,4 @@
-=== Paper copy report Dec 08 01:54 PM ET ===
+=== Paper copy report Dec 08 02:25 PM ET ===
 equity: $913.12  peak: $1,152.66  drawdown: 20.8%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 65  open: 0 ($0.00 at risk)  realized pnl: $-86.88  fees: $37.74
 day cap used (rolling 24h): $10.72 of $300.00
@@ -119,7 +119,7 @@ trades (newest first, last 50):
 skips (24h) by reason:
     64  already copied this bet (leader adding to position)
      3  market moved +0.13 vs leader price
-     2  no liquidity
+     1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
