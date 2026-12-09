@@ -1,4 +1,4 @@
-=== Paper copy report Dec 09 03:54 PM ET ===
+=== Paper copy report Dec 09 04:25 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $22.19 of $300.00
@@ -117,7 +117,7 @@ trades (newest first, last 50):
   146  Dec 05 12:12 AM ET  DTWD                   KXNCAAFTOTAL-26DEC04NDSUUNM-60           NO      48  0.51  0.50   24.48  0.84    57s  settled no  pnl $+22.68
 
 skips (24h) by reason:
-    48  already copied this bet (leader adding to position)
+    45  already copied this bet (leader adding to position)
      1  no liquidity
 
 skips (24h, newest first, last 50):
@@ -168,6 +168,3 @@ skips (24h, newest first, last 50):
   Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     29s  already copied this bet (leader adding to position)
   Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     23s  already copied this bet (leader adding to position)
   Dec 08 05:27 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     31s  already copied this bet (leader adding to position)
-  Dec 08 04:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     32s  already copied this bet (leader adding to position)
-  Dec 08 04:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     25s  already copied this bet (leader adding to position)
-  Dec 08 04:15 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     15s  already copied this bet (leader adding to position)
