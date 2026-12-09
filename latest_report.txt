@@ -1,8 +1,8 @@
-=== Paper copy report Dec 09 12:41 AM ET ===
+=== Paper copy report Dec 09 01:12 AM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 66  open: 0 ($0.00 at risk)  realized pnl: $-80.16  fees: $38.04
 day cap used (rolling 24h): $10.98 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 125  open: 6  pnl: $+4.44
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 125  open: 5  pnl: $-19.26
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -26,7 +26,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      4      3  100.0    +73.75 +108.9% -0.011  Dec 08 06:12 PM ET
+  spot.ship                bench      shadow      4      4   75.0    +50.05  +55.4% -0.011  Dec 08 06:12 PM ET
   truewonder               bench      shadow      7      7   57.1     -9.33   -5.7% +0.001  Dec 07 08:21 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -48,7 +48,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=15  over_limit=12  closed=15  win%= 80.0  pnl=$ +141.83  slip=+0.010  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  spot.ship                n=4   over_limit=4   closed=3   win%=100.0  pnl=$  +73.75  slip=-0.011  delay=11s
+  spot.ship                n=4   over_limit=4   closed=4   win%= 75.0  pnl=$  +50.05  slip=-0.011  delay=11s
   ayaxy                    n=2   over_limit=2   closed=2   win%=100.0  pnl=$  +29.58  slip=+0.000  delay=13s
   DTWD                     n=52  over_limit=32  closed=52  win%= 53.8  pnl=$  +22.17  slip=+0.009  delay=36s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
@@ -68,7 +68,7 @@ trades (newest first, last 50):
   191  Dec 08 05:56 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC08HOUALA-HOU12       NO      43  0.53  0.52   22.79  0.75    55s  settled no  pnl $+19.46  [SHADOW, not in equity: bench (shadow only)]
   190  Dec 08 05:56 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC08BINGDSU-BING2      NO      40  0.57  0.57   22.80  0.69     9s  settled no  pnl $+16.51  [SHADOW, not in equity: bench (shadow only)]
   189  Dec 08 05:32 PM ET  worthwhile.platypus1457 KXNBA1H-26DEC08BOSATL-BOS                YES     18  0.61  0.59   10.98  0.30    28s  settled yes  pnl $+6.72
-  188  Dec 08 11:47 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH YES     67  0.34  0.37   22.65  1.05    21s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  188  Dec 08 11:47 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH YES     67  0.34  0.37   22.65  1.05    21s  settled no  pnl $-23.70  [SHADOW, not in equity: bench (shadow only)]
   187  Dec 07 09:31 PM ET  jspana99               KXNFLSPREAD-26DEC07DALSEA-SEA21          NO      44  0.51  0.50   22.44  0.77    31s  settled yes  pnl $-23.21  [SHADOW, not in equity: bench (shadow only)]
   186  Dec 07 09:12 PM ET  jspana99               KXNFLSPREAD-26DEC07DALSEA-SEA18          NO      44  0.51  0.50   22.44  0.77    12s  settled yes  pnl $-23.21  [SHADOW, not in equity: bench (shadow only)]
   185  Dec 07 09:10 PM ET  RyanDaRaider           KXNBASPREAD-26DEC07BKNCHI-BKN7           NO      46  0.49  0.48   22.54  0.81    10s  settled yes  pnl $-23.35  [SHADOW, not in equity: bench (shadow only)]
