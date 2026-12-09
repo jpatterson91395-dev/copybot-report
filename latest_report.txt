@@ -1,4 +1,4 @@
-=== Paper copy report Dec 09 05:58 PM ET ===
+=== Paper copy report Dec 09 06:29 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $11.21 of $300.00
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  probation     $11     16     15   80.0   +141.83  +44.6% +0.011  Dec 09 07:32 AM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 08 06:42 PM ET
-  DTWD                     bench      shadow     52     52   53.8    +22.17   +1.9% +0.009  Dec 08 05:56 PM ET
+  DTWD                     bench      shadow     52     52   53.8    +22.17   +1.9% +0.009  Dec 09 06:29 PM ET
   PrettyFlacko42           bench      shadow     45     45   60.0   -129.53  -14.8% +0.006  Dec 04 09:34 PM ET
   RyanDaRaider             bench      shadow      2      2    0.0    -46.70 -103.6% +0.010  Dec 07 09:10 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
@@ -117,7 +117,7 @@ trades (newest first, last 50):
   146  Dec 05 12:12 AM ET  DTWD                   KXNCAAFTOTAL-26DEC04NDSUUNM-60           NO      48  0.51  0.50   24.48  0.84    57s  settled no  pnl $+22.68
 
 skips (24h) by reason:
-    44  already copied this bet (leader adding to position)
+    39  already copied this bet (leader adding to position)
      1  no liquidity
 
 skips (24h, newest first, last 50):
@@ -162,8 +162,3 @@ skips (24h, newest first, last 50):
   Dec 09 12:07 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     10s  already copied this bet (leader adding to position)
   Dec 09 12:07 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54      3s  already copied this bet (leader adding to position)
   Dec 08 06:42 PM ET  Brycem1476             KXMVECROSSCATEGORY-S2026OZLYKOGE54YNZYG3-ZGUZBJCKU buy:yes @0.57     11s  no liquidity
-  Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     48s  already copied this bet (leader adding to position)
-  Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     42s  already copied this bet (leader adding to position)
-  Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     36s  already copied this bet (leader adding to position)
-  Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     29s  already copied this bet (leader adding to position)
-  Dec 08 06:12 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026GNCG734M5S35FM2E-FHFTOGXWH buy:yes @0.34     23s  already copied this bet (leader adding to position)
