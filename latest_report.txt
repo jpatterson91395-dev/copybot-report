@@ -1,4 +1,4 @@
-=== Paper copy report Dec 09 12:20 PM ET ===
+=== Paper copy report Dec 09 12:50 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $22.19 of $300.00
@@ -26,7 +26,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      5      4   75.0    +50.05  +55.4% -0.006  Dec 09 12:08 PM ET
+  spot.ship                bench      shadow      5      4   75.0    +50.05  +55.4% -0.006  Dec 09 12:44 PM ET
   truewonder               bench      shadow      7      7   57.1     -9.33   -5.7% +0.001  Dec 07 08:21 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 06 03:59 AM ET
   ustrader                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -117,11 +117,23 @@ trades (newest first, last 50):
   144  Dec 04 09:12 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC04UTAHTTU-UTAH          YES     66  0.36  0.35   23.76  1.07     9s  settled yes  pnl $+41.17  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-    21  already copied this bet (leader adding to position)
+    33  already copied this bet (leader adding to position)
      1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 09 12:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     51s  already copied this bet (leader adding to position)
+  Dec 09 12:44 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     18s  already copied this bet (leader adding to position)
+  Dec 09 12:43 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     19s  already copied this bet (leader adding to position)
+  Dec 09 12:43 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55      5s  already copied this bet (leader adding to position)
+  Dec 09 12:25 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     37s  already copied this bet (leader adding to position)
+  Dec 09 12:25 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     23s  already copied this bet (leader adding to position)
+  Dec 09 12:25 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     14s  already copied this bet (leader adding to position)
+  Dec 09 12:25 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54      7s  already copied this bet (leader adding to position)
+  Dec 09 12:24 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.56     33s  already copied this bet (leader adding to position)
+  Dec 09 12:21 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     19s  already copied this bet (leader adding to position)
+  Dec 09 12:21 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55     12s  already copied this bet (leader adding to position)
+  Dec 09 12:21 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55      5s  already copied this bet (leader adding to position)
   Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     58s  already copied this bet (leader adding to position)
   Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     51s  already copied this bet (leader adding to position)
   Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     45s  already copied this bet (leader adding to position)
