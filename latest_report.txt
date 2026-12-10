@@ -1,8 +1,8 @@
-=== Paper copy report Dec 10 05:07 PM ET ===
+=== Paper copy report Dec 10 05:37 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 130  open: 4  pnl: $-14.07
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 131  open: 5  pnl: $-14.07
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -18,7 +18,7 @@ roster:
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 08 06:42 PM ET
   DTWD                     bench      shadow     52     52   53.8    +22.17   +1.9% +0.009  Dec 09 06:29 PM ET
   PrettyFlacko42           bench      shadow     45     45   60.0   -129.53  -14.8% +0.006  Dec 04 09:34 PM ET
-  RyanDaRaider             bench      shadow      2      2    0.0    -46.70 -103.6% +0.010  Dec 07 09:10 PM ET
+  RyanDaRaider             bench      shadow      3      2    0.0    -46.70 -103.6% +0.010  Dec 10 05:18 PM ET
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   ayaxy                    bench      shadow      3      3  100.0    +38.70  +54.9% +0.003  Dec 10 12:30 AM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -58,12 +58,13 @@ per leader (all copies, including shadow):
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
   jspana99                 n=11  over_limit=11  closed=11  win%= 54.5  pnl=$  -23.30  slip=+0.010  delay=26s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
-  RyanDaRaider             n=2   over_limit=2   closed=2   win%=  0.0  pnl=$  -46.70  slip=+0.010  delay=6s
+  RyanDaRaider             n=3   over_limit=3   closed=2   win%=  0.0  pnl=$  -46.70  slip=+0.010  delay=13s
   PrettyFlacko42           n=45  over_limit=29  closed=45  win%= 60.0  pnl=$ -129.53  slip=+0.006  delay=32s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  198  Dec 10 05:18 PM ET  RyanDaRaider           KXNFLGAME-26DEC10MINNE-MIN               YES     33  0.69  0.68   22.77  0.50    29s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   197  Dec 10 10:19 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX YES     51  0.45  0.46   22.95  0.89    45s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   196  Dec 10 12:30 AM ET  ayaxy                  KXITFMATCH-26DEC09MUKOHX-OHX             YES     32  0.70  0.69   22.40  0.48    28s  settled yes  pnl $+9.12  [SHADOW, not in equity: bench (shadow only)]
   195  Dec 09 02:11 PM ET  spot.ship              KXUCLGAME-26DEC09ARSRMA-RMA              YES     65  0.35  0.34   22.75  1.04    19s  settled yes  pnl $+41.21  [SHADOW, not in equity: bench (shadow only)]
@@ -113,7 +114,6 @@ trades (newest first, last 50):
   151  Dec 05 11:39 AM ET  DTWD                   KXNCAAFSPREAD-26DEC05TOLBUFF-TOL7        YES     42  0.58  0.57   24.36  0.72     9s  settled no  pnl $-25.08
   150  Dec 05 08:20 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC05TEXUGA-UGA7         YES     41  0.59  0.58   24.19  0.70     4s  settled yes  pnl $+16.11  [SHADOW, not in equity: bench (shadow only)]
   149  Dec 05 08:02 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC05WAKEMIA-WAKE          NO      41  0.59  0.58   24.19  0.70     6s  settled yes  pnl $-24.89  [SHADOW, not in equity: bench (shadow only)]
-  148  Dec 05 12:47 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC04NDSUUNM-UNM           YES     43  0.56  0.56   24.08  0.75    17s  settled yes  pnl $+18.17  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
     10  already copied this bet (leader adding to position)
