@@ -1,4 +1,4 @@
-=== Paper copy report Dec 10 11:28 AM ET ===
+=== Paper copy report Dec 10 11:58 AM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $0.00 of $300.00
@@ -26,7 +26,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      8      7   57.1    +44.26  +27.9% -0.002  Dec 10 10:26 AM ET
+  spot.ship                bench      shadow      8      7   57.1    +44.26  +27.9% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow      7      7   57.1     -9.33   -5.7% +0.001  Dec 07 08:21 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 09 09:08 PM ET
 
@@ -116,12 +116,14 @@ trades (newest first, last 50):
   148  Dec 05 12:47 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC04NDSUUNM-UNM           YES     43  0.56  0.56   24.08  0.75    17s  settled yes  pnl $+18.17  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-    47  already copied this bet (leader adding to position)
+    49  already copied this bet (leader adding to position)
      4  no liquidity
      3  price 0.91 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 10 11:47 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.48     44s  already copied this bet (leader adding to position)
+  Dec 10 11:30 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.47     29s  already copied this bet (leader adding to position)
   Dec 10 10:26 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026MBTQCBDICJWZMH3G-PQNIMMSEV buy:yes @0.34     26s  no liquidity
   Dec 10 10:23 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.46     43s  already copied this bet (leader adding to position)
   Dec 10 10:21 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026RBCRDWEVIAURKO2C-2XE2W3L7Z buy:yes @0.48     27s  no liquidity
@@ -170,5 +172,3 @@ skips (24h, newest first, last 50):
   Dec 09 12:21 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.55      5s  already copied this bet (leader adding to position)
   Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     58s  already copied this bet (leader adding to position)
   Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     51s  already copied this bet (leader adding to position)
-  Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     45s  already copied this bet (leader adding to position)
-  Dec 09 12:08 PM ET  spot.ship              KXMVECROSSCATEGORY-S2026UN7GGUDZ77JJK5XQ-PBPBVZB63 buy:yes @0.54     39s  already copied this bet (leader adding to position)
