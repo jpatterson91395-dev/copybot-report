@@ -1,8 +1,8 @@
-=== Paper copy report Dec 10 08:53 AM ET ===
+=== Paper copy report Dec 10 09:24 AM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 129  open: 5  pnl: $-15.93
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 129  open: 3  pnl: $-14.07
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -55,8 +55,8 @@ per leader (all copies, including shadow):
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   truewonder               n=7   over_limit=7   closed=7   win%= 57.1  pnl=$   -9.33  slip=+0.001  delay=28s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
+  Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
   jspana99                 n=11  over_limit=11  closed=11  win%= 54.5  pnl=$  -23.30  slip=+0.010  delay=26s
-  Scottaholic              n=6   over_limit=6   closed=1   win%=  0.0  pnl=$  -24.22  slip=+0.025  delay=39s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
   RyanDaRaider             n=2   over_limit=2   closed=2   win%=  0.0  pnl=$  -46.70  slip=+0.010  delay=6s
   PrettyFlacko42           n=45  over_limit=29  closed=45  win%= 60.0  pnl=$ -129.53  slip=+0.006  delay=32s
