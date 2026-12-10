@@ -1,4 +1,4 @@
-=== Paper copy report Dec 10 03:04 PM ET ===
+=== Paper copy report Dec 10 03:35 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $0.00 of $300.00
@@ -28,7 +28,7 @@ roster:
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   spot.ship                bench      shadow      8      7   57.1    +44.26  +27.9% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow      7      7   57.1     -9.33   -5.7% +0.001  Dec 07 08:21 PM ET
-  unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 09 09:08 PM ET
+  unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 10 03:18 PM ET
 
 roster changes (newest first, last 12):
   Dec 09 09:03 PM ET  ustrader                 bench -> removed: discover: no trade seen in 14 days
@@ -117,11 +117,12 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
     10  already copied this bet (leader adding to position)
-     4  no liquidity
+     5  no liquidity
      3  price 0.91 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 10 03:18 PM ET  unknown.address        KXITFWMATCH-26DEC10LIZROD-ROD            buy:yes @0.88     48s  no liquidity
   Dec 10 11:47 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.48     44s  already copied this bet (leader adding to position)
   Dec 10 11:30 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.47     29s  already copied this bet (leader adding to position)
   Dec 10 10:26 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026MBTQCBDICJWZMH3G-PQNIMMSEV buy:yes @0.34     26s  no liquidity
