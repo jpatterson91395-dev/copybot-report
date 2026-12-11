@@ -1,8 +1,8 @@
-=== Paper copy report Dec 11 12:44 AM ET ===
+=== Paper copy report Dec 11 01:14 AM ET ===
 equity: $884.79  peak: $1,152.66  drawdown: 23.2%  ok  (bankroll $1,000, core copy $44, day cap $300)
 orders: 69  open: 0 ($0.00 at risk)  realized pnl: $-115.21  fees: $39.24
 day cap used (rolling 24h): $22.64 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 137  open: 4  pnl: $-68.72
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 137  open: 3  pnl: $-92.56
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -26,7 +26,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  spot.ship                bench      shadow      8      7   57.1    +44.26  +27.9% -0.002  Dec 10 11:47 AM ET
+  spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow      8      8   50.0    -33.17  -17.7% +0.003  Dec 10 07:08 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 10 03:18 PM ET
 
@@ -48,8 +48,8 @@ per leader (all copies, including shadow):
   worthwhile.platypus1457  n=18  over_limit=12  closed=18  win%= 66.7  pnl=$ +106.78  slip=+0.011  delay=30s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   DTWD                     n=54  over_limit=34  closed=54  win%= 55.6  pnl=$  +51.29  slip=+0.009  delay=36s
-  spot.ship                n=8   over_limit=8   closed=7   win%= 57.1  pnl=$  +44.26  slip=-0.002  delay=15s
   ayaxy                    n=3   over_limit=3   closed=3   win%=100.0  pnl=$  +38.70  slip=+0.003  delay=18s
+  spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
@@ -73,7 +73,7 @@ trades (newest first, last 50):
   200  Dec 10 07:20 PM ET  jspana99               KXNFLSPREAD-26DEC10MINNE-MIN5            YES     43  0.53  0.52   22.79  0.75    58s  settled no  pnl $-23.54  [SHADOW, not in equity: bench (shadow only)]
   199  Dec 10 07:08 PM ET  truewonder             KXNFLGAME-26DEC10MINNE-NE                YES     69  0.33  0.32   22.77  1.07     8s  settled no  pnl $-23.84  [SHADOW, not in equity: bench (shadow only)]
   198  Dec 10 05:18 PM ET  RyanDaRaider           KXNFLGAME-26DEC10MINNE-MIN               YES     33  0.69  0.68   22.77  0.50    29s  settled yes  pnl $+9.73  [SHADOW, not in equity: bench (shadow only)]
-  197  Dec 10 10:19 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX YES     51  0.45  0.46   22.95  0.89    45s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  197  Dec 10 10:19 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX YES     51  0.45  0.46   22.95  0.89    45s  settled scalar  pnl $-23.84  [SHADOW, not in equity: bench (shadow only)]
   196  Dec 10 12:30 AM ET  ayaxy                  KXITFMATCH-26DEC09MUKOHX-OHX             YES     32  0.70  0.69   22.40  0.48    28s  settled yes  pnl $+9.12  [SHADOW, not in equity: bench (shadow only)]
   195  Dec 09 02:11 PM ET  spot.ship              KXUCLGAME-26DEC09ARSRMA-RMA              YES     65  0.35  0.34   22.75  1.04    19s  settled yes  pnl $+41.21  [SHADOW, not in equity: bench (shadow only)]
   194  Dec 09 01:34 PM ET  spot.ship              KXUCLTOTAL-26DEC09RBBCOM-2               YES     43  0.53  0.52   22.79  0.75     9s  settled no  pnl $-23.54  [SHADOW, not in equity: bench (shadow only)]
