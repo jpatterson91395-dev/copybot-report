@@ -1,4 +1,4 @@
-=== Paper copy report Dec 11 09:59 AM ET ===
+=== Paper copy report Dec 11 10:30 AM ET ===
 equity: $884.79  peak: $1,152.66  drawdown: 23.2%  ok  (bankroll $1,000, core copy $44, day cap $300)
 orders: 69  open: 0 ($0.00 at risk)  realized pnl: $-115.21  fees: $39.24
 day cap used (rolling 24h): $22.64 of $300.00
@@ -116,9 +116,9 @@ trades (newest first, last 50):
   157  Dec 05 05:15 PM ET  jspana99               KXNCAAFSPREAD-26DEC05TEXUGA-UGA28        NO      43  0.55  0.54   23.65  0.75     9s  settled no  pnl $+18.60  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     6  already copied this bet (leader adding to position)
-     5  no liquidity
+     4  already copied this bet (leader adding to position)
      1  price 0.95 outside band
+     1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
@@ -128,9 +128,3 @@ skips (24h, newest first, last 50):
   Dec 10 03:18 PM ET  unknown.address        KXITFWMATCH-26DEC10LIZROD-ROD            buy:yes @0.88     48s  no liquidity
   Dec 10 11:47 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.48     44s  already copied this bet (leader adding to position)
   Dec 10 11:30 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.47     29s  already copied this bet (leader adding to position)
-  Dec 10 10:26 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026MBTQCBDICJWZMH3G-PQNIMMSEV buy:yes @0.34     26s  no liquidity
-  Dec 10 10:23 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.46     43s  already copied this bet (leader adding to position)
-  Dec 10 10:21 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026RBCRDWEVIAURKO2C-2XE2W3L7Z buy:yes @0.48     27s  no liquidity
-  Dec 10 10:21 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026BZLUSJVRVAVONVCW-DQYPZP23R buy:yes @0.61     27s  no liquidity
-  Dec 10 10:21 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026MBTQCBDICJWZMH3G-PQNIMMSEV buy:yes @0.34     27s  no liquidity
-  Dec 10 10:21 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX buy:yes @0.46     27s  already copied this bet (leader adding to position)
