@@ -1,8 +1,8 @@
-=== Paper copy report Dec 10 06:38 PM ET ===
+=== Paper copy report Dec 10 07:08 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 131  open: 5  pnl: $-14.07
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 132  open: 6  pnl: $-14.07
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -27,7 +27,7 @@ roster:
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   spot.ship                bench      shadow      8      7   57.1    +44.26  +27.9% -0.002  Dec 10 11:47 AM ET
-  truewonder               bench      shadow      7      7   57.1     -9.33   -5.7% +0.001  Dec 07 08:21 PM ET
+  truewonder               bench      shadow      8      7   57.1     -9.33   -5.7% +0.003  Dec 10 07:08 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 10 03:18 PM ET
 
 roster changes (newest first, last 12):
@@ -53,7 +53,7 @@ per leader (all copies, including shadow):
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
-  truewonder               n=7   over_limit=7   closed=7   win%= 57.1  pnl=$   -9.33  slip=+0.001  delay=28s
+  truewonder               n=8   over_limit=8   closed=7   win%= 57.1  pnl=$   -9.33  slip=+0.003  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
   jspana99                 n=11  over_limit=11  closed=11  win%= 54.5  pnl=$  -23.30  slip=+0.010  delay=26s
@@ -64,6 +64,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  199  Dec 10 07:08 PM ET  truewonder             KXNFLGAME-26DEC10MINNE-NE                YES     69  0.33  0.32   22.77  1.07     8s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   198  Dec 10 05:18 PM ET  RyanDaRaider           KXNFLGAME-26DEC10MINNE-MIN               YES     33  0.69  0.68   22.77  0.50    29s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   197  Dec 10 10:19 AM ET  spot.ship              KXMVECROSSCATEGORY-S2026DEORNSELIOBWDBL4-2VJ55HQXX YES     51  0.45  0.46   22.95  0.89    45s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   196  Dec 10 12:30 AM ET  ayaxy                  KXITFMATCH-26DEC09MUKOHX-OHX             YES     32  0.70  0.69   22.40  0.48    28s  settled yes  pnl $+9.12  [SHADOW, not in equity: bench (shadow only)]
@@ -113,7 +114,6 @@ trades (newest first, last 50):
   152  Dec 05 11:58 AM ET  jspana99               KXNCAAFGAME-26DEC05WAKEMIA-WAKE          YES     58  0.42  0.41   24.36  0.99    30s  settled yes  pnl $+32.65  [SHADOW, not in equity: bench (shadow only)]
   151  Dec 05 11:39 AM ET  DTWD                   KXNCAAFSPREAD-26DEC05TOLBUFF-TOL7        YES     42  0.58  0.57   24.36  0.72     9s  settled no  pnl $-25.08
   150  Dec 05 08:20 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC05TEXUGA-UGA7         YES     41  0.59  0.58   24.19  0.70     4s  settled yes  pnl $+16.11  [SHADOW, not in equity: bench (shadow only)]
-  149  Dec 05 08:02 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC05WAKEMIA-WAKE          NO      41  0.59  0.58   24.19  0.70     6s  settled yes  pnl $-24.89  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
     10  already copied this bet (leader adding to position)
