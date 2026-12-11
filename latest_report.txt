@@ -1,8 +1,8 @@
-=== Paper copy report Dec 10 08:09 PM ET ===
+=== Paper copy report Dec 10 08:39 PM ET ===
 equity: $919.84  peak: $1,152.66  drawdown: 20.2%  ok  (bankroll $1,000, core copy $46, day cap $300)
 orders: 67  open: 1 ($11.21 at risk)  realized pnl: $-80.16  fees: $38.37
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 134  open: 8  pnl: $-14.07
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 135  open: 9  pnl: $-14.07
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -22,7 +22,7 @@ roster:
   Tradesman187             bench      shadow      3      3   66.7    -17.88  -25.1% +0.010  Nov 28 11:33 AM ET
   ayaxy                    bench      shadow      3      3  100.0    +38.70  +54.9% +0.003  Dec 10 12:30 AM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  jspana99                 bench      shadow     12     11   54.5    -23.30   -8.2% +0.010  Dec 10 07:20 PM ET
+  jspana99                 bench      shadow     13     11   54.5    -23.30   -8.2% +0.010  Dec 10 08:26 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -56,7 +56,7 @@ per leader (all copies, including shadow):
   truewonder               n=8   over_limit=8   closed=7   win%= 57.1  pnl=$   -9.33  slip=+0.003  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
-  jspana99                 n=12  over_limit=12  closed=11  win%= 54.5  pnl=$  -23.30  slip=+0.010  delay=28s
+  jspana99                 n=13  over_limit=13  closed=11  win%= 54.5  pnl=$  -23.30  slip=+0.010  delay=30s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
   RyanDaRaider             n=3   over_limit=3   closed=2   win%=  0.0  pnl=$  -46.70  slip=+0.010  delay=13s
   PrettyFlacko42           n=45  over_limit=29  closed=45  win%= 60.0  pnl=$ -129.53  slip=+0.006  delay=32s
@@ -64,6 +64,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  202  Dec 10 08:26 PM ET  jspana99               KXNFLTOTAL-26DEC10MINNE-37               YES     45  0.50  0.49   22.50  0.79    49s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   201  Dec 10 08:04 PM ET  DTWD                   KXNFL1QTOTAL-26DEC10MINNE-8              NO      38  0.60  0.59   22.80  0.64    21s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   200  Dec 10 07:20 PM ET  jspana99               KXNFLSPREAD-26DEC10MINNE-MIN5            YES     43  0.53  0.52   22.79  0.75    58s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   199  Dec 10 07:08 PM ET  truewonder             KXNFLGAME-26DEC10MINNE-NE                YES     69  0.33  0.32   22.77  1.07     8s  OPEN  [SHADOW, not in equity: bench (shadow only)]
@@ -113,7 +114,6 @@ trades (newest first, last 50):
   155  Dec 05 03:21 PM ET  truewonder             KXNCAAFGAME-26DEC05TEXUGA-UGA            YES     32  0.76  0.75   24.32  0.41    39s  settled yes  pnl $+7.27  [SHADOW, not in equity: bench (shadow only)]
   154  Dec 05 02:55 PM ET  DTWD                   KXNCAAFGAME-26DEC05WAKEMIA-WAKE          YES     38  0.63  0.65   23.94  0.63    50s  settled yes  pnl $+13.43
   153  Dec 05 02:28 PM ET  ayaxy                  KXLOLGAME-26DEC051400MKOIT1-T1           YES     46  0.53  0.52   24.38  0.81    23s  settled yes  pnl $+20.81  [SHADOW, not in equity: bench (shadow only)]
-  152  Dec 05 11:58 AM ET  jspana99               KXNCAAFGAME-26DEC05WAKEMIA-WAKE          YES     58  0.42  0.41   24.36  0.99    30s  settled yes  pnl $+32.65  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
     10  already copied this bet (leader adding to position)
