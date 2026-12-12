@@ -1,4 +1,4 @@
-=== Paper copy report Dec 11 09:48 PM ET ===
+=== Paper copy report Dec 11 10:19 PM ET ===
 equity: $884.79  peak: $1,152.66  drawdown: 23.2%  ok  (bankroll $1,000, core copy $44, day cap $300)
 orders: 71  open: 2 ($21.41 at risk)  realized pnl: $-115.21  fees: $40.00
 day cap used (rolling 24h): $32.61 of $300.00
@@ -116,7 +116,7 @@ trades (newest first, last 50):
   160  Dec 05 08:03 PM ET  DTWD                   KXNCAAFTOTAL-26DEC05INDUCLA-42           NO      44  0.54  0.53   23.76  0.77    37s  settled yes  pnl $-24.53
 
 skips (24h) by reason:
-     3  already copied this bet (leader adding to position)
+     2  already copied this bet (leader adding to position)
      1  price 0.95 outside band
      1  no liquidity
 
@@ -126,4 +126,3 @@ skips (24h, newest first, last 50):
   Dec 11 06:38 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC11MERMTST-MTST19      buy:no @0.52      27s  already copied this bet (leader adding to position)
   Dec 11 07:16 AM ET  unknown.address        KXITFMATCH-26DEC11TODRIS-TOD             buy:yes @0.95     22s  price 0.95 outside band
   Dec 10 11:02 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC10MINNE-NE                buy:yes @0.39     19s  already copied this bet (leader adding to position)
-  Dec 10 10:15 PM ET  PrettyFlacko42         KXNBAGAME-26DEC10MINSAC-MIN              buy:yes @0.83     43s  already copied this bet (leader adding to position)
