@@ -1,4 +1,4 @@
-=== Paper copy report Dec 12 07:04 AM ET ===
+=== Paper copy report Dec 12 07:34 AM ET ===
 equity: $874.18  peak: $1,152.66  drawdown: 24.2%  ok  (bankroll $1,000, core copy $44, day cap $300)
 orders: 74  open: 2 ($21.09 at risk)  realized pnl: $-125.82  fees: $41.10
 day cap used (rolling 24h): $53.50 of $300.00
@@ -117,7 +117,6 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
      2  already copied this bet (leader adding to position)
-     1  price 0.95 outside band
      1  no liquidity
 
 skips (24h, newest first, last 50):
@@ -125,4 +124,3 @@ skips (24h, newest first, last 50):
   Dec 11 10:55 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC11MERMTST-MTST31      buy:no @0.43      21s  already copied this bet (leader adding to position)
   Dec 11 09:04 PM ET  Brycem1476             KXMVECROSSCATEGORY-S2026ZNWSVA7JNN2DUZ45-4FSIH5M24 buy:yes @0.48     38s  no liquidity
   Dec 11 06:38 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC11MERMTST-MTST19      buy:no @0.52      27s  already copied this bet (leader adding to position)
-  Dec 11 07:16 AM ET  unknown.address        KXITFMATCH-26DEC11TODRIS-TOD             buy:yes @0.95     22s  price 0.95 outside band
