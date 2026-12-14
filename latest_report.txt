@@ -1,4 +1,4 @@
-=== Paper copy report Dec 13 06:01 PM ET ===
+=== Paper copy report Dec 13 06:32 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  probation     $11     32     31   54.8    +74.42  +15.2% +0.010  Dec 13 04:29 PM ET
-  Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 12 10:18 PM ET
+  Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 06:19 PM ET
   DTWD                     bench      shadow     58     58   55.2    +52.34   +3.9% +0.009  Dec 13 04:19 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      4      4  100.0    +41.85  +45.9% +0.005  Dec 12 10:12 PM ET
@@ -116,9 +116,11 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
      9  already copied this bet (leader adding to position)
+     1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 13 06:19 PM ET  Brycem1476             KXMVECROSSCATEGORY-S2026MRI5ZLH6JN4XETLU-T2N56B642 buy:yes @0.66     11s  no liquidity
   Dec 13 04:29 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC13NYGSEA-SEA10          buy:no @0.55      11s  already copied this bet (leader adding to position)
   Dec 13 03:51 PM ET  truewonder             KXNFLGAME-26DEC13KCCIN-KC                buy:yes @0.28     51s  already copied this bet (leader adding to position)
   Dec 13 03:51 PM ET  truewonder             KXNFLGAME-26DEC13KCCIN-KC                buy:yes @0.28     51s  already copied this bet (leader adding to position)
