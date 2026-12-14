@@ -1,8 +1,8 @@
-=== Paper copy report Dec 13 08:05 PM ET ===
+=== Paper copy report Dec 13 08:36 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 154  open: 4  pnl: $-143.15
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 156  open: 6  pnl: $-143.15
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  probation      $5     32     32   53.1    +63.64  +12.8% +0.010  Dec 13 04:29 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 06:19 PM ET
-  DTWD                     bench      shadow     59     58   55.2    +52.34   +3.9% +0.009  Dec 13 07:20 PM ET
+  DTWD                     bench      shadow     60     58   55.2    +52.34   +3.9% +0.009  Dec 13 08:17 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      4      4  100.0    +41.85  +45.9% +0.005  Dec 12 10:12 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -26,7 +26,7 @@ roster:
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
-  truewonder               bench      shadow     10     10   40.0    -77.18  -33.6% +0.002  Dec 13 03:51 PM ET
+  truewonder               bench      shadow     11     10   40.0    -77.18  -33.6% +0.003  Dec 13 08:36 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 11 07:16 AM ET
 
 roster changes (newest first, last 12):
@@ -46,7 +46,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   worthwhile.platypus1457  n=32  over_limit=21  closed=32  win%= 53.1  pnl=$  +63.64  slip=+0.010  delay=28s
-  DTWD                     n=59  over_limit=39  closed=58  win%= 55.2  pnl=$  +52.34  slip=+0.009  delay=36s
+  DTWD                     n=60  over_limit=40  closed=58  win%= 55.2  pnl=$  +52.34  slip=+0.009  delay=36s
   ayaxy                    n=4   over_limit=4   closed=4   win%=100.0  pnl=$  +41.85  slip=+0.005  delay=28s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
@@ -57,12 +57,14 @@ per leader (all copies, including shadow):
   RyanDaRaider             n=3   over_limit=3   closed=3   win%= 33.3  pnl=$  -36.97  slip=+0.010  delay=13s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
   jspana99                 n=13  over_limit=13  closed=13  win%= 46.2  pnl=$  -70.13  slip=+0.010  delay=30s
-  truewonder               n=10  over_limit=10  closed=10  win%= 40.0  pnl=$  -77.18  slip=+0.002  delay=30s
+  truewonder               n=11  over_limit=11  closed=10  win%= 40.0  pnl=$  -77.18  slip=+0.003  delay=31s
   PrettyFlacko42           n=46  over_limit=30  closed=46  win%= 58.7  pnl=$ -152.36  slip=+0.006  delay=32s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  230  Dec 13 08:36 PM ET  truewonder             KXNFLGAME-26DEC13BUFGB-BUF               YES     38  0.55  0.54   20.90  0.66    34s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  229  Dec 13 08:17 PM ET  DTWD                   KXNFL1HTOTAL-26DEC13BUFGB-25             NO      42  0.50  0.49   21.00  0.74    54s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   228  Dec 13 07:20 PM ET  DTWD                   KXNFLTOTAL-26DEC13BUFGB-53               NO      38  0.55  0.54   20.90  0.66    50s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   227  Dec 13 04:29 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC13NYGSEA-SEA10          NO      19  0.55  0.55   10.45  0.33    11s  settled yes  pnl $-10.78  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   226  Dec 13 04:18 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC13TBBAL-TB                YES     20  0.51  0.52   10.20  0.35    26s  settled yes  pnl $+9.45  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -111,8 +113,6 @@ trades (newest first, last 50):
   183  Dec 07 08:31 PM ET  spot.ship              KXNFLTOTAL-26DEC07DALSEA-61              NO      47  0.48  0.48   22.56  0.83    12s  settled no  pnl $+23.61  [SHADOW, not in equity: bench (shadow only)]
   182  Dec 07 08:21 PM ET  truewonder             KXNFLGAME-26DEC07DALSEA-SEA              YES     37  0.61  0.60   22.57  0.62    52s  settled yes  pnl $+13.81  [SHADOW, not in equity: bench (shadow only)]
   181  Dec 07 06:23 PM ET  RyanDaRaider           KXNBASPREAD-26DEC07MIAIND-IND4           NO      46  0.49  0.48   22.54  0.81     2s  settled yes  pnl $-23.35  [SHADOW, not in equity: bench (shadow only)]
-  180  Dec 07 05:42 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC07WMMISS-MISS22      NO      45  0.50  0.49   22.50  0.79    50s  settled no  pnl $+21.71  [SHADOW, not in equity: bench (shadow only)]
-  179  Dec 07 04:23 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC07DALSEA-SEA3           YES     16  0.67  0.66   10.72  0.25    42s  settled yes  pnl $+5.03
 
 skips (24h) by reason:
      9  already copied this bet (leader adding to position)
