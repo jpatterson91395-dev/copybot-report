@@ -1,4 +1,4 @@
-=== Paper copy report Dec 15 06:30 AM ET ===
+=== Paper copy report Dec 15 07:01 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -115,8 +115,6 @@ trades (newest first, last 50):
   185  Dec 07 09:10 PM ET  RyanDaRaider           KXNBASPREAD-26DEC07BKNCHI-BKN7           NO      46  0.49  0.48   22.54  0.81    10s  settled yes  pnl $-23.35  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     1  price 0.95 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
-  Dec 14 06:36 AM ET  unknown.address        KXITFMATCH-26DEC14LESMIL-LES             buy:yes @0.95     55s  price 0.95 outside band
