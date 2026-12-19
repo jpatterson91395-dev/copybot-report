@@ -1,4 +1,4 @@
-=== Paper copy report Dec 19 12:57 PM ET ===
+=== Paper copy report Dec 19 01:28 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -120,7 +120,6 @@ skips (24h) by reason:
      3  already copied this bet (leader adding to position)
      2  price 0.95 outside band
      1  price 0.92 outside band
-     1  price 0.91 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
@@ -130,4 +129,3 @@ skips (24h, newest first, last 50):
   Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         buy:yes @0.65     41s  already copied this bet (leader adding to position)
   Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         buy:yes @0.66     41s  already copied this bet (leader adding to position)
   Dec 18 02:32 PM ET  unknown.address        KXITFWMATCH-26DEC18CINVOG-CIN            buy:yes @0.95     56s  price 0.95 outside band
-  Dec 18 01:03 PM ET  unknown.address        KXITFWMATCH-26DEC18EFRMET-EFR            buy:yes @0.91     33s  price 0.91 outside band
