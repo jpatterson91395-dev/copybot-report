@@ -1,8 +1,8 @@
-=== Paper copy report Dec 19 01:19 AM ET ===
+=== Paper copy report Dec 19 01:49 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 181  open: 4  pnl: $-199.67
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 182  open: 5  pnl: $-199.67
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -26,7 +26,7 @@ roster:
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
-  truewonder               bench      shadow     12     12   41.7    -82.70  -30.4% +0.003  Dec 18 08:25 PM ET
+  truewonder               bench      shadow     13     12   41.7    -82.70  -30.4% +0.004  Dec 19 01:35 AM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 18 02:32 PM ET
   worthwhile.platypus1457  bench      shadow     45     45   55.6    +79.92  +13.4% +0.010  Dec 18 09:44 PM ET
 
@@ -59,12 +59,13 @@ per leader (all copies, including shadow):
   RyanDaRaider             n=3   over_limit=3   closed=3   win%= 33.3  pnl=$  -36.97  slip=+0.010  delay=13s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
   jspana99                 n=13  over_limit=13  closed=13  win%= 46.2  pnl=$  -70.13  slip=+0.010  delay=30s
-  truewonder               n=12  over_limit=12  closed=12  win%= 41.7  pnl=$  -82.70  slip=+0.003  delay=32s
+  truewonder               n=13  over_limit=13  closed=12  win%= 41.7  pnl=$  -82.70  slip=+0.004  delay=33s
   PrettyFlacko42           n=46  over_limit=30  closed=46  win%= 58.7  pnl=$ -152.36  slip=+0.006  delay=32s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  256  Dec 19 01:35 AM ET  truewonder             KXNCAAFGAME-26DEC19IOWATENN-TENN         YES     32  0.65  0.64   20.80  0.51    49s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   255  Dec 18 10:23 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC18SJSUSTAN-STAN15    YES     45  0.47  0.50   21.15  0.79    44s  settled no  pnl $-21.94  [SHADOW, not in equity: bench (shadow only)]
   254  Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         YES     32  0.66  0.65   21.12  0.51    41s  settled yes  pnl $+10.37  [SHADOW, not in equity: bench (shadow only)]
   253  Dec 18 09:33 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC18INDBYU-BYU            YES     26  0.80  0.78   20.80  0.30    50s  sold (exit 0.80)  pnl $-0.60  [SHADOW, not in equity: bench (shadow only)]
@@ -114,7 +115,6 @@ trades (newest first, last 50):
   209  Dec 11 06:38 PM ET  worthwhile.platypus1457 KXNBAGAME-26DEC11SASBOS-BOS              YES     23  0.47  0.46   10.81  0.41    57s  settled yes  pnl $+11.78
   208  Dec 11 06:38 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC11MERMTST-MTST19      NO      20  0.53  0.52   10.60  0.35    26s  settled yes  pnl $-10.95
   207  Dec 11 05:22 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC11ARMYCLMB-CLMB9     NO      52  0.42  0.41   21.84  0.89    53s  settled no  pnl $+29.27  [SHADOW, not in equity: bench (shadow only)]
-  206  Dec 10 11:01 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC10MINNE-NE                YES     28  0.40  0.39   11.20  0.48    63s  settled no  pnl $-11.68
 
 skips (24h) by reason:
      3  already copied this bet (leader adding to position)
