@@ -1,8 +1,8 @@
-=== Paper copy report Dec 18 08:11 PM ET ===
+=== Paper copy report Dec 18 08:42 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 176  open: 7  pnl: $-160.25
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 177  open: 8  pnl: $-160.25
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -26,7 +26,7 @@ roster:
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
-  truewonder               bench      shadow     11     11   45.5    -60.74  -24.2% +0.003  Dec 13 08:36 PM ET
+  truewonder               bench      shadow     12     11   45.5    -60.74  -24.2% +0.003  Dec 18 08:25 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 18 02:32 PM ET
 
 roster changes (newest first, last 12):
@@ -56,13 +56,14 @@ per leader (all copies, including shadow):
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
   RyanDaRaider             n=3   over_limit=3   closed=3   win%= 33.3  pnl=$  -36.97  slip=+0.010  delay=13s
   Unitdor                  n=8   over_limit=0   closed=8   win%= 62.5  pnl=$  -38.55  slip=+0.016  delay=29s
-  truewonder               n=11  over_limit=11  closed=11  win%= 45.5  pnl=$  -60.74  slip=+0.003  delay=31s
+  truewonder               n=12  over_limit=12  closed=11  win%= 45.5  pnl=$  -60.74  slip=+0.003  delay=32s
   jspana99                 n=13  over_limit=13  closed=13  win%= 46.2  pnl=$  -70.13  slip=+0.010  delay=30s
   PrettyFlacko42           n=46  over_limit=30  closed=46  win%= 58.7  pnl=$ -152.36  slip=+0.006  delay=32s
   loud.ride                n=8   over_limit=2   closed=8   win%= 12.5  pnl=$ -164.68  slip=+0.014  delay=36s
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  251  Dec 18 08:25 PM ET  truewonder             KXNCAAFGAME-26DEC18INDBYU-IND            YES     54  0.39  0.38   21.06  0.90    45s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   250  Dec 18 06:23 PM ET  DTWD                   KXNCAAFGAME-26DEC18INDBYU-BYU            YES     39  0.54  0.53   21.06  0.68    40s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   249  Dec 18 06:19 PM ET  worthwhile.platypus1457 KXNBAGAME-26DEC18OKCCHA-OKC              YES      8  0.62  0.61    4.96  0.14    62s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   248  Dec 18 06:10 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC18INDBYU-IND            NO      10  0.53  0.52    5.30  0.18     1s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -112,15 +113,12 @@ trades (newest first, last 50):
   204  Dec 10 10:11 PM ET  DTWD                   KXNFLTOTAL-26DEC10MINNE-25               NO      38  0.60  0.59   22.80  0.64     7s  settled no  pnl $+14.56  [SHADOW, not in equity: bench (shadow only)]
   203  Dec 10 09:08 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC10MINNE-MIN3            YES     22  0.52  0.51   11.44  0.39    34s  settled no  pnl $-11.83
   202  Dec 10 08:26 PM ET  jspana99               KXNFLTOTAL-26DEC10MINNE-37               YES     45  0.50  0.49   22.50  0.79    49s  settled no  pnl $-23.29  [SHADOW, not in equity: bench (shadow only)]
-  201  Dec 10 08:04 PM ET  DTWD                   KXNFL1QTOTAL-26DEC10MINNE-8              NO      38  0.60  0.59   22.80  0.64    21s  settled no  pnl $+14.56  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
      1  price 0.95 outside band
      1  price 0.91 outside band
-     1  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
   Dec 18 02:32 PM ET  unknown.address        KXITFWMATCH-26DEC18CINVOG-CIN            buy:yes @0.95     56s  price 0.95 outside band
   Dec 18 01:03 PM ET  unknown.address        KXITFWMATCH-26DEC18EFRMET-EFR            buy:yes @0.91     33s  price 0.91 outside band
-  Dec 17 08:41 PM ET  DTWD                   KXNFLSPREAD-26DEC17SFLAC-SF11            buy:no @0.55      50s  already copied this bet (leader adding to position)
