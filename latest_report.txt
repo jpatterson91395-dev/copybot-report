@@ -1,8 +1,8 @@
-=== Paper copy report Dec 18 09:43 PM ET ===
+=== Paper copy report Dec 18 10:13 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 179  open: 9  pnl: $-165.35
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 180  open: 8  pnl: $-187.92
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -17,7 +17,7 @@ roster:
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   DTWD                     bench      shadow     69     67   53.7    +11.71   +0.8% +0.009  Dec 18 06:23 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
-  ayaxy                    bench      shadow      5      4  100.0    +41.85  +45.9% +0.000  Dec 18 09:29 PM ET
+  ayaxy                    bench      shadow      5      5   80.0    +19.88  +17.7% +0.000  Dec 18 09:29 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   jspana99                 bench      shadow     13     13   46.2    -70.13  -21.3% +0.010  Dec 10 08:26 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
@@ -27,7 +27,7 @@ roster:
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow     12     11   45.5    -60.74  -24.2% +0.003  Dec 18 08:25 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 18 02:32 PM ET
-  worthwhile.platypus1457  bench      shadow     44     42   54.8    +65.63  +12.0% +0.010  Dec 18 09:33 PM ET
+  worthwhile.platypus1457  bench      shadow     45     43   53.5    +65.03  +11.4% +0.010  Dec 18 09:44 PM ET
 
 roster changes (newest first, last 12):
   Dec 18 09:24 PM ET  worthwhile.platypus1457  probation -> bench: last 30 copies negative after fees
@@ -45,9 +45,9 @@ roster changes (newest first, last 12):
 
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  worthwhile.platypus1457  n=44  over_limit=33  closed=42  win%= 54.8  pnl=$  +65.63  slip=+0.010  delay=29s
-  ayaxy                    n=5   over_limit=5   closed=4   win%=100.0  pnl=$  +41.85  slip=+0.000  delay=29s
+  worthwhile.platypus1457  n=45  over_limit=34  closed=43  win%= 53.5  pnl=$  +65.03  slip=+0.010  delay=29s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
+  ayaxy                    n=5   over_limit=5   closed=5   win%= 80.0  pnl=$  +19.88  slip=+0.000  delay=29s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   DTWD                     n=69  over_limit=49  closed=67  win%= 53.7  pnl=$  +11.71  slip=+0.009  delay=36s
@@ -63,8 +63,9 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  253  Dec 18 09:33 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC18INDBYU-BYU            YES     26  0.80  0.78   20.80  0.30    50s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  252  Dec 18 09:29 PM ET  ayaxy                  KXNBAGAME-26DEC18GSWTOR-GSW              YES     47  0.45  0.47   21.15  0.82    33s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  254  Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         YES     32  0.66  0.65   21.12  0.51    41s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  253  Dec 18 09:33 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC18INDBYU-BYU            YES     26  0.80  0.78   20.80  0.30    50s  sold (exit 0.80)  pnl $-0.60  [SHADOW, not in equity: bench (shadow only)]
+  252  Dec 18 09:29 PM ET  ayaxy                  KXNBAGAME-26DEC18GSWTOR-GSW              YES     47  0.45  0.47   21.15  0.82    33s  settled no  pnl $-21.97  [SHADOW, not in equity: bench (shadow only)]
   251  Dec 18 08:25 PM ET  truewonder             KXNCAAFGAME-26DEC18INDBYU-IND            YES     54  0.39  0.38   21.06  0.90    45s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   250  Dec 18 06:23 PM ET  DTWD                   KXNCAAFGAME-26DEC18INDBYU-BYU            YES     39  0.54  0.53   21.06  0.68    40s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   249  Dec 18 06:19 PM ET  worthwhile.platypus1457 KXNBAGAME-26DEC18OKCCHA-OKC              YES      8  0.62  0.61    4.96  0.14    62s  settled no  pnl $-5.10  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -112,13 +113,15 @@ trades (newest first, last 50):
   207  Dec 11 05:22 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC11ARMYCLMB-CLMB9     NO      52  0.42  0.41   21.84  0.89    53s  settled no  pnl $+29.27  [SHADOW, not in equity: bench (shadow only)]
   206  Dec 10 11:01 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC10MINNE-NE                YES     28  0.40  0.39   11.20  0.48    63s  settled no  pnl $-11.68
   205  Dec 10 10:15 PM ET  PrettyFlacko42         KXNBAGAME-26DEC10MINSAC-MIN              YES     26  0.87  0.86   22.62  0.21    12s  settled no  pnl $-22.83  [SHADOW, not in equity: bench (shadow only)]
-  204  Dec 10 10:11 PM ET  DTWD                   KXNFLTOTAL-26DEC10MINNE-25               NO      38  0.60  0.59   22.80  0.64     7s  settled no  pnl $+14.56  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
+     2  already copied this bet (leader adding to position)
      1  price 0.95 outside band
      1  price 0.91 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         buy:yes @0.65     41s  already copied this bet (leader adding to position)
+  Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         buy:yes @0.66     41s  already copied this bet (leader adding to position)
   Dec 18 02:32 PM ET  unknown.address        KXITFWMATCH-26DEC18CINVOG-CIN            buy:yes @0.95     56s  price 0.95 outside band
   Dec 18 01:03 PM ET  unknown.address        KXITFWMATCH-26DEC18EFRMET-EFR            buy:yes @0.91     33s  price 0.91 outside band
