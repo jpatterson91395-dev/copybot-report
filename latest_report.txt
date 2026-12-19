@@ -1,8 +1,8 @@
-=== Paper copy report Dec 18 10:13 PM ET ===
+=== Paper copy report Dec 18 10:44 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 180  open: 8  pnl: $-187.92
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 181  open: 9  pnl: $-187.92
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -10,12 +10,13 @@ live settings:
   caps: open exposure 40% of equity; per leader 20/50/60% of day cap by tier; per category 60% of day cap; same market 1.5x core stake; leader loss limit 8% of bankroll in 7 days
   day_cap=$300.00/24h  bankroll=$1,000.00  drawdown_stop=25%
   copy_window=600s  15m_min_to_close=180s  price_band=0.10-0.88  max_move=0.05  slippage=1c
-  leaders: call.road, mooncat, mohak69, DTWD, truewonder, jspana99, unknown.address, worthwhile.platypus1457, ayaxy, Brycem1476, spot.ship, RyanDaRaider, pentasir, nitsuj10
+  leaders: call.road, mooncat, mohak69, DTWD, truewonder, jspana99, unknown.address, worthwhile.platypus1457, ayaxy, Brycem1476, spot.ship, RyanDaRaider, pentasir, nitsuj10, IceColdT
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   DTWD                     bench      shadow     69     67   53.7    +11.71   +0.8% +0.009  Dec 18 06:23 PM ET
+  IceColdT                 bench      shadow      1      0    0.0     +0.00   +0.0% -0.030  Dec 18 10:24 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      5      5   80.0    +19.88  +17.7% +0.000  Dec 18 09:29 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -30,6 +31,7 @@ roster:
   worthwhile.platypus1457  bench      shadow     45     43   53.5    +65.03  +11.4% +0.010  Dec 18 09:44 PM ET
 
 roster changes (newest first, last 12):
+  Dec 18 10:18 PM ET  IceColdT                 - -> bench: discover: replay +18.8% at $50 flat on 211 bets; 18 feed bets in 14 days at about 50c; shadow only
   Dec 18 09:24 PM ET  worthwhile.platypus1457  probation -> bench: last 30 copies negative after fees
   Dec 13 07:36 PM ET  worthwhile.platypus1457  probation -> stake x0.5: last 20 copies negative
   Dec 12 09:32 PM ET  nitsuj10                 - -> bench: discover: replay +27.2% at $50 flat on 180 bets; 9 feed bets in 14 days at about 48c; shadow only
@@ -41,7 +43,6 @@ roster changes (newest first, last 12):
   Dec 06 08:51 PM ET  pentasir                 - -> bench: discover: replay +11.0% at $50 flat on 171 bets; 10 feed bets in 14 days at about 43c; shadow only
   Dec 06 08:51 PM ET  RyanDaRaider             - -> bench: discover: replay +14.0% at $50 flat on 148 bets; 8 feed bets in 14 days at about 46c; shadow only
   Dec 06 08:51 PM ET  spot.ship                - -> bench: discover: replay +44.8% at $50 flat on 42 bets; 34 feed bets in 14 days at about 44c; shadow only
-  Dec 06 08:51 PM ET  Brycem1476               - -> bench: discover: replay +319.3% at $50 flat on 236 bets; 8 feed bets in 14 days at about 64c; shadow only
 
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
@@ -52,6 +53,7 @@ per leader (all copies, including shadow):
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   DTWD                     n=69  over_limit=49  closed=67  win%= 53.7  pnl=$  +11.71  slip=+0.009  delay=36s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
+  IceColdT                 n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=-0.030  delay=44s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
   RyanDaRaider             n=3   over_limit=3   closed=3   win%= 33.3  pnl=$  -36.97  slip=+0.010  delay=13s
@@ -63,6 +65,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  255  Dec 18 10:23 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC18SJSUSTAN-STAN15    YES     45  0.47  0.50   21.15  0.79    44s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   254  Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         YES     32  0.66  0.65   21.12  0.51    41s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   253  Dec 18 09:33 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC18INDBYU-BYU            YES     26  0.80  0.78   20.80  0.30    50s  sold (exit 0.80)  pnl $-0.60  [SHADOW, not in equity: bench (shadow only)]
   252  Dec 18 09:29 PM ET  ayaxy                  KXNBAGAME-26DEC18GSWTOR-GSW              YES     47  0.45  0.47   21.15  0.82    33s  settled no  pnl $-21.97  [SHADOW, not in equity: bench (shadow only)]
@@ -112,15 +115,15 @@ trades (newest first, last 50):
   208  Dec 11 06:38 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC11MERMTST-MTST19      NO      20  0.53  0.52   10.60  0.35    26s  settled yes  pnl $-10.95
   207  Dec 11 05:22 PM ET  DTWD                   KXNCAAMBSPREAD-26DEC11ARMYCLMB-CLMB9     NO      52  0.42  0.41   21.84  0.89    53s  settled no  pnl $+29.27  [SHADOW, not in equity: bench (shadow only)]
   206  Dec 10 11:01 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC10MINNE-NE                YES     28  0.40  0.39   11.20  0.48    63s  settled no  pnl $-11.68
-  205  Dec 10 10:15 PM ET  PrettyFlacko42         KXNBAGAME-26DEC10MINSAC-MIN              YES     26  0.87  0.86   22.62  0.21    12s  settled no  pnl $-22.83  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     2  already copied this bet (leader adding to position)
+     3  already copied this bet (leader adding to position)
      1  price 0.95 outside band
      1  price 0.91 outside band
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 18 10:24 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC18SJSUSTAN-STAN15    buy:yes @0.51     44s  already copied this bet (leader adding to position)
   Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         buy:yes @0.65     41s  already copied this bet (leader adding to position)
   Dec 18 09:44 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC18INDBYU-BYU7         buy:yes @0.66     41s  already copied this bet (leader adding to position)
   Dec 18 02:32 PM ET  unknown.address        KXITFWMATCH-26DEC18CINVOG-CIN            buy:yes @0.95     56s  price 0.95 outside band
