@@ -1,8 +1,8 @@
-=== Paper copy report Dec 20 04:19 PM ET ===
+=== Paper copy report Dec 20 04:50 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 219  open: 11  pnl: $-149.38
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 219  open: 9  pnl: $-106.07
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     probation     $11     75     73   54.8    +42.91   +2.6% +0.009  Dec 20 12:26 PM ET
+  DTWD                     probation     $11     75     74   55.4    +68.96   +4.2% +0.009  Dec 20 12:26 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   IceColdT                 bench      shadow     15     12   50.0     -3.84   -1.5% -0.001  Dec 20 04:12 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
@@ -28,7 +28,7 @@ roster:
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow     18     18   44.4    -56.02  -14.1% +0.006  Dec 20 02:03 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 20 10:53 AM ET
-  worthwhile.platypus1457  bench      shadow     56     54   57.4    +71.49   +9.1% +0.010  Dec 20 04:17 PM ET
+  worthwhile.platypus1457  bench      shadow     56     55   58.2    +88.75  +11.0% +0.010  Dec 20 04:17 PM ET
 
 roster changes (newest first, last 12):
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
@@ -45,9 +45,9 @@ roster changes (newest first, last 12):
   Dec 06 08:51 PM ET  RyanDaRaider             - -> bench: discover: replay +14.0% at $50 flat on 148 bets; 8 feed bets in 14 days at about 46c; shadow only
 
 per leader (all copies, including shadow):
+  worthwhile.platypus1457  n=56  over_limit=45  closed=55  win%= 58.2  pnl=$  +88.75  slip=+0.010  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  worthwhile.platypus1457  n=56  over_limit=45  closed=54  win%= 57.4  pnl=$  +71.49  slip=+0.010  delay=29s
-  DTWD                     n=75  over_limit=55  closed=73  win%= 54.8  pnl=$  +42.91  slip=+0.009  delay=36s
+  DTWD                     n=75  over_limit=55  closed=74  win%= 55.4  pnl=$  +68.96  slip=+0.009  delay=36s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
   ayaxy                    n=5   over_limit=5   closed=5   win%= 80.0  pnl=$  +19.88  slip=+0.000  delay=29s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
@@ -74,7 +74,7 @@ trades (newest first, last 50):
   287  Dec 20 02:03 PM ET  truewonder             KXNFLGAME-26DEC20CINCAR-CIN              YES     46  0.46  0.45   21.16  0.80    17s  settled no  pnl $-21.96  [SHADOW, not in equity: bench (shadow only)]
   286  Dec 20 12:26 PM ET  DTWD                   KXMVECROSSCATEGORY0-S2026AREZFF7OT5TRSRVD-PO6IZDNNE YES     64  0.17  0.15   10.62  0.63    45s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   285  Dec 20 09:38 AM ET  worthwhile.platypus1457 KXNFLGAME-26DEC20CLENYG-CLE              NO      35  0.60  0.59   21.00  0.59    20s  settled no  pnl $+13.41  [SHADOW, not in equity: bench (shadow only)]
-  284  Dec 20 09:36 AM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC20JACHOU-HOU5           NO      39  0.54  0.53   21.06  0.68     5s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  284  Dec 20 09:36 AM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC20JACHOU-HOU5           NO      39  0.54  0.53   21.06  0.68     5s  settled no  pnl $+17.26  [SHADOW, not in equity: bench (shadow only)]
   283  Dec 19 11:43 PM ET  truewonder             KXNCAAFGAME-26DEC19TTUMIA-TTU            YES     47  0.45  0.44   21.15  0.82    21s  sold (exit 0.39)  pnl $-4.43  [SHADOW, not in equity: bench (shadow only)]
   282  Dec 19 11:34 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC19TTUMIA-MIA            YES     38  0.55  0.54   20.90  0.66    17s  settled yes  pnl $+16.44  [SHADOW, not in equity: bench (shadow only)]
   281  Dec 19 11:10 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19BYUSDSU-BYU2       YES     40  0.53  0.52   21.20  0.70    18s  settled no  pnl $-21.90  [SHADOW, not in equity: bench (shadow only)]
@@ -117,7 +117,7 @@ trades (newest first, last 50):
   244  Dec 17 11:33 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC18CONNFAU-CONN          NO      10  0.49  0.48    4.90  0.18    40s  settled yes  pnl $-5.08  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-    13  already copied this bet (leader adding to position)
+    12  already copied this bet (leader adding to position)
      3  market moved +0.06 vs leader price
      3  market moved +0.05 vs leader price
      2  market moved +0.07 vs leader price
@@ -150,4 +150,3 @@ skips (24h, newest first, last 50):
   Dec 19 08:04 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19XAVMARQ-MARQ24     buy:yes @0.52     17s  already copied this bet (leader adding to position)
   Dec 19 08:04 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19XAVMARQ-MARQ24     buy:yes @0.52     17s  already copied this bet (leader adding to position)
   Dec 19 06:17 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19SELAETAM-SELA11    buy:yes @0.45     15s  already copied this bet (leader adding to position)
-  Dec 19 04:48 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC19SEAPHI-SEA7           buy:yes @0.68     58s  already copied this bet (leader adding to position)
