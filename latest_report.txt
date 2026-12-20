@@ -1,8 +1,8 @@
-=== Paper copy report Dec 20 12:09 AM ET ===
+=== Paper copy report Dec 20 12:39 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 209  open: 6  pnl: $-113.74
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 209  open: 4  pnl: $-119.20
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     probation     $11     74     73   54.8    +42.91   +2.6% +0.009  Dec 19 06:59 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
-  IceColdT                 bench      shadow     11     10   60.0    +39.69  +18.8% -0.005  Dec 19 11:10 PM ET
+  IceColdT                 bench      shadow     11     11   54.5    +17.79   +7.7% -0.005  Dec 19 11:10 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      5      5   80.0    +19.88  +17.7% +0.000  Dec 18 09:29 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -28,7 +28,7 @@ roster:
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow     17     17   47.1    -34.06   -9.0% +0.005  Dec 20 12:08 AM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 19 11:14 AM ET
-  worthwhile.platypus1457  bench      shadow     53     52   55.8    +41.64   +5.6% +0.010  Dec 19 11:40 PM ET
+  worthwhile.platypus1457  bench      shadow     53     53   56.6    +58.08   +7.6% +0.010  Dec 20 12:20 AM ET
 
 roster changes (newest first, last 12):
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
@@ -46,11 +46,11 @@ roster changes (newest first, last 12):
 
 per leader (all copies, including shadow):
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
+  worthwhile.platypus1457  n=53  over_limit=42  closed=53  win%= 56.6  pnl=$  +58.08  slip=+0.010  delay=30s
   DTWD                     n=74  over_limit=54  closed=73  win%= 54.8  pnl=$  +42.91  slip=+0.009  delay=36s
-  worthwhile.platypus1457  n=53  over_limit=42  closed=52  win%= 55.8  pnl=$  +41.64  slip=+0.010  delay=30s
-  IceColdT                 n=11  over_limit=11  closed=10  win%= 60.0  pnl=$  +39.69  slip=-0.005  delay=26s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
   ayaxy                    n=5   over_limit=5   closed=5   win%= 80.0  pnl=$  +19.88  slip=+0.000  delay=29s
+  IceColdT                 n=11  over_limit=11  closed=11  win%= 54.5  pnl=$  +17.79  slip=-0.005  delay=26s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
@@ -66,8 +66,8 @@ per leader (all copies, including shadow):
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
   283  Dec 19 11:43 PM ET  truewonder             KXNCAAFGAME-26DEC19TTUMIA-TTU            YES     47  0.45  0.44   21.15  0.82    21s  sold (exit 0.39)  pnl $-4.43  [SHADOW, not in equity: bench (shadow only)]
-  282  Dec 19 11:34 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC19TTUMIA-MIA            YES     38  0.55  0.54   20.90  0.66    17s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  281  Dec 19 11:10 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19BYUSDSU-BYU2       YES     40  0.53  0.52   21.20  0.70    18s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  282  Dec 19 11:34 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC19TTUMIA-MIA            YES     38  0.55  0.54   20.90  0.66    17s  settled yes  pnl $+16.44  [SHADOW, not in equity: bench (shadow only)]
+  281  Dec 19 11:10 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19BYUSDSU-BYU2       YES     40  0.53  0.52   21.20  0.70    18s  settled no  pnl $-21.90  [SHADOW, not in equity: bench (shadow only)]
   280  Dec 19 10:55 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC19CHIBUF-CHI              YES    163  0.13  0.12   21.19  1.30    32s  settled no  pnl $-22.49  [SHADOW, not in equity: bench (shadow only)]
   279  Dec 19 09:54 PM ET  truewonder             KXNFLGAME-26DEC19CHIBUF-BUF              YES     43  0.49  0.48   21.07  0.76    65s  sold (exit 0.93)  pnl $+17.96  [SHADOW, not in equity: bench (shadow only)]
   278  Dec 19 09:49 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19CARKORU-CARK3      YES     38  0.56  0.52   21.28  0.66     3s  settled yes  pnl $+16.06  [SHADOW, not in equity: bench (shadow only)]
