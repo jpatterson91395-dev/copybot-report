@@ -1,4 +1,4 @@
-=== Paper copy report Dec 20 06:52 PM ET ===
+=== Paper copy report Dec 20 07:22 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -28,7 +28,7 @@ roster:
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   truewonder               bench      shadow     18     18   44.4    -56.02  -14.1% +0.006  Dec 20 02:03 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 20 10:53 AM ET
-  worthwhile.platypus1457  bench      shadow     57     55   58.2    +88.75  +11.0% +0.010  Dec 20 05:14 PM ET
+  worthwhile.platypus1457  bench      shadow     57     55   58.2    +88.75  +11.0% +0.010  Dec 20 07:21 PM ET
 
 roster changes (newest first, last 12):
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
@@ -124,9 +124,11 @@ skips (24h) by reason:
      1  price 0.93 outside band
      1  price 0.92 outside band
      1  price 0.91 outside band
+     1  market moved -0.07 vs leader price
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 20 07:21 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC20DENLV-LV                buy:yes @0.44     60s  market moved -0.07 vs leader price
   Dec 20 10:53 AM ET  unknown.address        KXITFWMATCH-26DEC20EFRJOH-JOH            buy:yes @0.91     47s  price 0.91 outside band
   Dec 20 10:53 AM ET  unknown.address        KXITFWMATCH-26DEC20EFRJOH-JOH            buy:yes @0.93     47s  price 0.93 outside band
   Dec 20 10:53 AM ET  unknown.address        KXITFWMATCH-26DEC20EFRJOH-JOH            buy:yes @0.92     47s  price 0.92 outside band
