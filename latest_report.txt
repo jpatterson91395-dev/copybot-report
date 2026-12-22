@@ -1,8 +1,8 @@
-=== Paper copy report Dec 22 12:19 AM ET ===
+=== Paper copy report Dec 22 12:49 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 241  open: 4  pnl: $+74.53
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 241  open: 3  pnl: $+89.03
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -26,7 +26,7 @@ roster:
   robbyhess                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 21 10:21 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 20 10:53 AM ET
-  worthwhile.platypus1457  bench      shadow     61     60   61.7   +196.04  +21.5% +0.009  Dec 21 11:31 PM ET
+  worthwhile.platypus1457  bench      shadow     61     61   62.3   +210.54  +22.6% +0.009  Dec 21 11:31 PM ET
 
 roster changes (newest first, last 12):
   Dec 21 10:21 PM ET  deebets                  - -> bench: discover: replay +11.3% at $50 flat on 260 bets; 12 feed bets in 14 days at about 58c; shadow only
@@ -43,7 +43,7 @@ roster changes (newest first, last 12):
   Dec 12 09:29 PM ET  Tradesman187             bench -> removed: discover: no trade seen in 14 days
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=61  over_limit=50  closed=60  win%= 61.7  pnl=$ +196.04  slip=+0.009  delay=29s
+  worthwhile.platypus1457  n=61  over_limit=50  closed=61  win%= 62.3  pnl=$ +210.54  slip=+0.009  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   DTWD                     n=78  over_limit=58  closed=78  win%= 55.1  pnl=$  +60.51  slip=+0.010  delay=36s
   ayaxy                    n=6   over_limit=6   closed=6   win%= 83.3  pnl=$  +34.38  slip=+0.002  delay=30s
@@ -63,7 +63,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  315  Dec 21 11:31 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC21INDLAL-LAL8           NO      36  0.58  0.60   20.88  0.62    38s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  315  Dec 21 11:31 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC21INDLAL-LAL8           NO      36  0.58  0.60   20.88  0.62    38s  settled no  pnl $+14.50  [SHADOW, not in equity: bench (shadow only)]
   314  Dec 21 09:13 PM ET  DTWD                   KXNFLTOTAL-26DEC21NEKC-48                NO      19  0.54  0.53   10.26  0.34     6s  settled no  pnl $+8.40  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   313  Dec 21 09:00 PM ET  jspana99               KXNFLSPREAD-26DEC21NEKC-KC7              NO      46  0.46  0.46   21.16  0.80    31s  settled no  pnl $+24.04  [SHADOW, not in equity: bench (shadow only)]
   312  Dec 21 08:44 PM ET  jspana99               KXNFLTOTAL-26DEC21NEKC-45                NO      40  0.52  0.50   20.80  0.70    22s  settled no  pnl $+18.50  [SHADOW, not in equity: bench (shadow only)]
