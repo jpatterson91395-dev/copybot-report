@@ -1,8 +1,8 @@
-=== Paper copy report Dec 22 11:54 AM ET ===
+=== Paper copy report Dec 22 12:25 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 243  open: 4  pnl: $+97.58
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 245  open: 6  pnl: $+97.58
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,12 +14,12 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     probation     $11     78     78   55.1    +60.51   +3.6% +0.010  Dec 21 09:13 PM ET
+  DTWD                     probation     $11     79     78   55.1    +60.51   +3.6% +0.010  Dec 22 12:23 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      6      6   83.3    +34.38  +25.8% +0.002  Dec 20 09:14 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  deebets                  bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
+  deebets                  bench      shadow      1      0    0.0     +0.00   +0.0% +0.010  Dec 22 12:14 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -45,7 +45,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=62  over_limit=51  closed=61  win%= 62.3  pnl=$ +210.54  slip=+0.009  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  DTWD                     n=78  over_limit=58  closed=78  win%= 55.1  pnl=$  +60.51  slip=+0.010  delay=36s
+  DTWD                     n=79  over_limit=59  closed=78  win%= 55.1  pnl=$  +60.51  slip=+0.010  delay=36s
   ayaxy                    n=6   over_limit=6   closed=6   win%= 83.3  pnl=$  +34.38  slip=+0.002  delay=30s
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
@@ -53,6 +53,7 @@ per leader (all copies, including shadow):
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
+  deebets                  n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=34s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
@@ -64,6 +65,8 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  319  Dec 22 12:23 PM ET  DTWD                   KXNCAAFGAME-26DEC22DELMOH-MOH            YES     25  0.42  0.41   10.50  0.43    41s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  318  Dec 22 12:14 PM ET  deebets                KXNCAAFSPREAD-26DEC22DELMOH-DEL3         YES     36  0.59  0.58   21.24  0.61    34s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   317  Dec 22 08:28 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC22DELMOH-MOH            YES     47  0.45  0.44   21.15  0.82    16s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   316  Dec 22 04:18 AM ET  unknown.address        KXITFWMATCH-26DEC22BIASRI-BIA            YES     30  0.70  0.70   21.00  0.45    58s  settled yes  pnl $+8.55  [SHADOW, not in equity: bench (shadow only)]
   315  Dec 21 11:31 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC21INDLAL-LAL8           NO      36  0.58  0.60   20.88  0.62    38s  settled no  pnl $+14.50  [SHADOW, not in equity: bench (shadow only)]
@@ -112,8 +115,6 @@ trades (newest first, last 50):
   272  Dec 19 08:04 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19XAVMARQ-MARQ24     YES     40  0.53  0.52   21.20  0.70    17s  settled no  pnl $-21.90  [SHADOW, not in equity: bench (shadow only)]
   271  Dec 19 07:13 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19UNFUTA-UNF14       YES     40  0.52  0.51   20.80  0.70    47s  settled yes  pnl $+18.50  [SHADOW, not in equity: bench (shadow only)]
   270  Dec 19 07:11 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC19SELAETAM-SELA21    YES     59  0.36  0.36   21.24  0.96    19s  settled no  pnl $-22.20  [SHADOW, not in equity: bench (shadow only)]
-  269  Dec 19 07:07 PM ET  truewonder             KXNFLGAME-26DEC19SEAPHI-SEA              YES     32  0.66  0.65   21.12  0.51    26s  settled yes  pnl $+10.37  [SHADOW, not in equity: bench (shadow only)]
-  268  Dec 19 06:59 PM ET  DTWD                   KXNFLTOTAL-26DEC19SEAPHI-44              NO      21  0.49  0.48   10.29  0.37    41s  settled no  pnl $+10.34  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
      6  already copied this bet (leader adding to position)
