@@ -1,4 +1,4 @@
-=== Paper copy report Dec 21 10:17 PM ET ===
+=== Paper copy report Dec 21 10:48 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -10,39 +10,37 @@ live settings:
   caps: open exposure 40% of equity; per leader 20/50/60% of day cap by tier; per category 60% of day cap; same market 1.5x core stake; leader loss limit 8% of bankroll in 7 days
   day_cap=$300.00/24h  bankroll=$1,000.00  drawdown_stop=25%
   copy_window=600s  15m_min_to_close=180s  price_band=0.10-0.88  max_move=0.05  slippage=1c
-  leaders: call.road, mooncat, mohak69, DTWD, truewonder, jspana99, unknown.address, worthwhile.platypus1457, ayaxy, Brycem1476, spot.ship, RyanDaRaider, pentasir, nitsuj10, IceColdT
+  leaders: call.road, mooncat, mohak69, DTWD, unknown.address, worthwhile.platypus1457, ayaxy, Brycem1476, spot.ship, RyanDaRaider, nitsuj10, robbyhess, deebets
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     probation     $11     78     77   54.5    +52.11   +3.1% +0.010  Dec 21 09:13 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
-  IceColdT                 bench      shadow     21     21   52.4     -6.79   -1.5% -0.000  Dec 20 10:22 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      6      6   83.3    +34.38  +25.8% +0.002  Dec 20 09:14 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  jspana99                 bench      shadow     19     17   52.9    -18.43   -4.5% +0.010  Dec 21 09:00 PM ET
+  deebets                  bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  pentasir                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
+  robbyhess                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 21 10:21 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
-  truewonder               bench      shadow     20     20   40.0    -80.05  -18.2% +0.007  Dec 21 08:34 PM ET
   unknown.address          bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 20 10:53 AM ET
   worthwhile.platypus1457  bench      shadow     60     58   60.3   +152.51  +17.6% +0.010  Dec 21 08:30 PM ET
 
 roster changes (newest first, last 12):
+  Dec 21 10:21 PM ET  deebets                  - -> bench: discover: replay +11.3% at $50 flat on 260 bets; 12 feed bets in 14 days at about 58c; shadow only
+  Dec 21 10:21 PM ET  robbyhess                - -> bench: discover: replay +11.8% at $50 flat on 213 bets; 16 feed bets in 14 days at about 55c; shadow only
+  Dec 21 10:17 PM ET  IceColdT                 bench -> removed: discover: failed the shadow test (21 copies at -1.5%)
+  Dec 21 10:17 PM ET  pentasir                 bench -> removed: discover: no trade seen in 14 days
+  Dec 21 10:17 PM ET  jspana99                 bench -> removed: discover: failed the shadow test (17 copies at -4.5%)
+  Dec 21 10:17 PM ET  truewonder               bench -> removed: discover: failed the shadow test (20 copies at -18.2%)
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
   Dec 18 10:18 PM ET  IceColdT                 - -> bench: discover: replay +18.8% at $50 flat on 211 bets; 18 feed bets in 14 days at about 50c; shadow only
   Dec 18 09:24 PM ET  worthwhile.platypus1457  probation -> bench: last 30 copies negative after fees
   Dec 13 07:36 PM ET  worthwhile.platypus1457  probation -> stake x0.5: last 20 copies negative
   Dec 12 09:32 PM ET  nitsuj10                 - -> bench: discover: replay +27.2% at $50 flat on 180 bets; 9 feed bets in 14 days at about 48c; shadow only
   Dec 12 09:29 PM ET  Tradesman187             bench -> removed: discover: no trade seen in 14 days
-  Dec 12 09:29 PM ET  PrettyFlacko42           bench -> removed: discover: failed the shadow test (15 copies at -33.8%)
-  Dec 09 09:03 PM ET  ustrader                 bench -> removed: discover: no trade seen in 14 days
-  Dec 07 08:17 PM ET  mooncat                  probation -> bench: Dec 7 review: promoted on 10 copies under the old bar; 13 copies at +6.2% is not enough evidence. Re-test under the 20-copy bar
-  Dec 06 11:15 PM ET  DTWD                     lead -> bench: 8 copies at -49.0% after fees
-  Dec 06 08:51 PM ET  pentasir                 - -> bench: discover: replay +11.0% at $50 flat on 171 bets; 10 feed bets in 14 days at about 43c; shadow only
-  Dec 06 08:51 PM ET  RyanDaRaider             - -> bench: discover: replay +14.0% at $50 flat on 148 bets; 8 feed bets in 14 days at about 46c; shadow only
 
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=60  over_limit=49  closed=58  win%= 60.3  pnl=$ +152.51  slip=+0.010  delay=29s
@@ -117,11 +115,12 @@ trades (newest first, last 50):
   265  Dec 19 05:06 PM ET  truewonder             KXNCAAFGAME-26DEC19TTUMIA-TTU            YES     76  0.28  0.27   21.28  1.08     7s  sold (exit 0.76)  pnl $+34.42  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     4  already copied this bet (leader adding to position)
+     3  already copied this bet (leader adding to position)
+     1  stale 1889s (window 600s)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 21 10:21 PM ET  robbyhess              KXMVECROSSCATEGORY-S20263SFM45GVVRXJRCHD-S3SP66DU7 buy:yes @0.54   1889s  stale 1889s (window 600s)
   Dec 21 09:00 PM ET  jspana99               KXNFLSPREAD-26DEC21NEKC-KC7              buy:no @0.46      31s  already copied this bet (leader adding to position)
   Dec 21 08:33 PM ET  truewonder             KXNFLGAME-26DEC21NEKC-KC                 buy:yes @0.60     60s  already copied this bet (leader adding to position)
   Dec 21 02:15 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC21NEKC-KC11             buy:no @0.50      37s  already copied this bet (leader adding to position)
-  Dec 20 10:37 PM ET  jspana99               KXNFLGAME-26DEC20DETMIN-DET              buy:yes @0.36     17s  already copied this bet (leader adding to position)
