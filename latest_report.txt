@@ -1,4 +1,4 @@
-=== Paper copy report Dec 23 02:11 AM ET ===
+=== Paper copy report Dec 23 02:42 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -121,7 +121,6 @@ skips (24h) by reason:
      3  price 0.95 outside band
      3  price 0.94 outside band
      2  no liquidity
-     1  price 0.91 outside band
      1  price 0.90 outside band
 
 skips (24h, newest first, last 50):
@@ -139,4 +138,3 @@ skips (24h, newest first, last 50):
   Dec 22 03:18 AM ET  unknown.address        KXITFWMATCH-26DEC22TIGZEL-ZEL            buy:yes @0.95     32s  price 0.95 outside band
   Dec 22 02:49 AM ET  unknown.address        KXITFWMATCH-26DEC22PATJAK-JAK            buy:yes @0.94     17s  price 0.94 outside band
   Dec 22 02:42 AM ET  unknown.address        KXITFWMATCH-26DEC22PATJAK-JAK            buy:yes @0.90     23s  price 0.90 outside band
-  Dec 22 02:28 AM ET  unknown.address        KXITFWMATCH-26DEC22PATJAK-JAK            buy:yes @0.91      5s  price 0.91 outside band
