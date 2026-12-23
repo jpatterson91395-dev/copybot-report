@@ -1,4 +1,4 @@
-=== Paper copy report Dec 23 04:25 PM ET ===
+=== Paper copy report Dec 23 04:56 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -24,7 +24,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  robbyhess                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 23 01:32 PM ET
+  robbyhess                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 23 04:38 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
 
@@ -117,11 +117,12 @@ trades (newest first, last 50):
   282  Dec 19 11:34 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC19TTUMIA-MIA            YES     38  0.55  0.54   20.90  0.66    17s  settled yes  pnl $+16.44  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     2  no liquidity
+     3  no liquidity
      2  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 23 04:38 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026H4STU5OLN6Y3JNVY-XUB3XR7PS buy:yes @0.57     48s  no liquidity
   Dec 23 01:32 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026KMLGSVZ7M66ENDCF-RZT4Z3I72 buy:yes @0.55      4s  no liquidity
   Dec 22 11:49 PM ET  ayaxy                  KXNBAGAME-26DEC22DALGSW-DAL              buy:yes @0.77     51s  already copied this bet (leader adding to position)
   Dec 22 11:33 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC22DALGSW-DAL4           buy:yes @0.65     50s  already copied this bet (leader adding to position)
