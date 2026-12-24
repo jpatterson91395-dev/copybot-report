@@ -1,4 +1,4 @@
-=== Paper copy report Dec 24 01:14 PM ET ===
+=== Paper copy report Dec 24 01:45 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -117,8 +117,8 @@ trades (newest first, last 50):
   291  Dec 20 04:01 PM ET  IceColdT               KXNCAAMBSPREAD-26DEC20UVACONN-UVA2       YES     36  0.58  0.57   20.88  0.62    47s  settled yes  pnl $+14.50  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     3  no liquidity
      3  already copied this bet (leader adding to position)
+     2  no liquidity
      1  market moved +0.05 vs leader price
 
 skips (24h, newest first, last 50):
@@ -129,4 +129,3 @@ skips (24h, newest first, last 50):
   Dec 23 11:06 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC23DENLAL-DEN6           buy:yes @0.52     42s  market moved +0.05 vs leader price
   Dec 23 11:04 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25BUFDEN-BUF3           buy:yes @0.57     61s  already copied this bet (leader adding to position)
   Dec 23 04:38 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026H4STU5OLN6Y3JNVY-XUB3XR7PS buy:yes @0.57     48s  no liquidity
-  Dec 23 01:32 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026KMLGSVZ7M66ENDCF-RZT4Z3I72 buy:yes @0.55      4s  no liquidity
