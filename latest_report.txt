@@ -1,4 +1,4 @@
-=== Paper copy report Dec 25 12:53 PM ET ===
+=== Paper copy report Dec 25 01:24 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $21     76     74   60.8   +228.89  +19.0% +0.009  Dec 24 11:33 PM ET
+  worthwhile.platypus1457  core          $21     76     74   60.8   +228.89  +19.0% +0.009  Dec 25 01:00 PM ET
   DTWD                     probation     $11     93     91   52.7    +24.32   +1.3% +0.010  Dec 25 12:46 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
@@ -119,13 +119,12 @@ trades (newest first, last 50):
   304  Dec 20 09:27 PM ET  DTWD                   KXNFLTOTAL-26DEC20DETMIN-47              NO      19  0.55  0.51   10.45  0.33    59s  settled yes  pnl $-10.78  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-     4  already copied this bet (leader adding to position)
-     1  no liquidity
+     5  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 25 01:00 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25GBCHI-CHI3            buy:yes @0.57     64s  already copied this bet (leader adding to position)
   Dec 25 12:32 PM ET  food.stance            KXNBAGAME-26DEC25SASNYK-SAS              buy:yes @0.69     30s  already copied this bet (leader adding to position)
   Dec 24 11:33 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25GBCHI-CHI3            buy:yes @0.58     57s  already copied this bet (leader adding to position)
   Dec 24 08:22 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC24HOUPHI-HOU7           buy:yes @0.61      4s  already copied this bet (leader adding to position)
   Dec 24 08:22 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC24HOUPHI-HOU7           buy:yes @0.61      4s  already copied this bet (leader adding to position)
-  Dec 24 01:11 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026BVT5E5PDP4ACIV3A-555FUFM3H buy:yes @0.54     50s  no liquidity
