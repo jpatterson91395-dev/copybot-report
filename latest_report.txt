@@ -1,4 +1,4 @@
-=== Paper copy report Dec 24 07:50 PM ET ===
+=== Paper copy report Dec 24 08:21 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  core          $21     74     71   62.0   +214.67  +18.8% +0.009  Dec 24 06:15 PM ET
-  DTWD                     probation     $11     90     87   51.7    +16.16   +0.9% +0.010  Dec 24 06:40 PM ET
+  DTWD                     probation     $11     90     87   51.7    +16.16   +0.9% +0.010  Dec 24 08:01 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   RyanDaRaider             bench      shadow      3      3   33.3    -36.97  -54.5% +0.010  Dec 10 05:18 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
