@@ -1,8 +1,8 @@
-=== Paper copy report Dec 25 11:52 AM ET ===
+=== Paper copy report Dec 25 12:23 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 276  open: 7  pnl: $+86.51
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 277  open: 8  pnl: $+86.51
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -24,7 +24,7 @@ roster:
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
-  robbyhess                bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 24 01:11 PM ET
+  robbyhess                bench      shadow      1      0    0.0     +0.00   +0.0% +0.028  Dec 25 12:01 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
 
@@ -54,6 +54,7 @@ per leader (all copies, including shadow):
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
   deebets                  n=3   over_limit=3   closed=3   win%= 66.7  pnl=$   +1.16  slip=+0.013  delay=31s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
+  robbyhess                n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.028  delay=36s
   food.stance              n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=7s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
@@ -66,6 +67,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  351  Dec 25 12:01 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026TH7MPN2DKO77AAJ5-LESSEJ3CF YES     36  0.59  0.56   21.28  0.61    36s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   350  Dec 25 10:02 AM ET  food.stance            KXNBAGAME-26DEC25SASNYK-SAS              YES     31  0.67  0.66   20.77  0.48     7s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   349  Dec 25 07:57 AM ET  DTWD                   KXNFLSPREAD-26DEC25GBCHI-CHI4            NO      19  0.54  0.53   10.26  0.34    51s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   348  Dec 24 11:33 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25GBCHI-CHI3            YES     36  0.59  0.58   21.24  0.61    57s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -115,7 +117,6 @@ trades (newest first, last 50):
   304  Dec 20 09:27 PM ET  DTWD                   KXNFLTOTAL-26DEC20DETMIN-47              NO      19  0.55  0.51   10.45  0.33    59s  settled yes  pnl $-10.78  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   303  Dec 20 09:23 PM ET  IceColdT               KXNFLGAME-26DEC20DETMIN-DET              YES     41  0.51  0.50   20.91  0.72    52s  settled yes  pnl $+19.37  [SHADOW, not in equity: bench (shadow only)]
   302  Dec 20 09:16 PM ET  IceColdT               KXNFLTD-26DEC20DETMIN-DETJGIBBS0-2       YES     43  0.49  0.48   21.07  0.76     6s  settled yes  pnl $+21.17  [SHADOW, not in equity: bench (shadow only)]
-  301  Dec 20 09:14 PM ET  ayaxy                  KXNBAGAME-26DEC20GSWMIL-GSW              YES     36  0.58  0.57   20.88  0.62    34s  settled yes  pnl $+14.50  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
      3  already copied this bet (leader adding to position)
