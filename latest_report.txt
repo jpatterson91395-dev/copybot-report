@@ -1,8 +1,8 @@
-=== Paper copy report Dec 25 09:03 PM ET ===
+=== Paper copy report Dec 25 09:33 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 295  open: 10  pnl: $+135.66
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 295  open: 8  pnl: $+128.52
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,8 +14,8 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $21     79     77   59.7   +199.58  +15.7% +0.009  Dec 25 08:20 PM ET
-  DTWD                     probation      $5    100     96   54.2    +45.73   +2.5% +0.010  Dec 25 08:50 PM ET
+  worthwhile.platypus1457  core          $21     79     78   59.0   +197.38  +15.3% +0.009  Dec 25 09:27 PM ET
+  DTWD                     probation      $5    100     97   53.6    +40.79   +2.2% +0.010  Dec 25 08:50 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -43,9 +43,9 @@ roster changes (newest first, last 12):
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=79  over_limit=68  closed=77  win%= 59.7  pnl=$ +199.58  slip=+0.009  delay=30s
+  worthwhile.platypus1457  n=79  over_limit=68  closed=78  win%= 59.0  pnl=$ +197.38  slip=+0.009  delay=30s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  DTWD                     n=100 over_limit=80  closed=96  win%= 54.2  pnl=$  +45.73  slip=+0.010  delay=36s
+  DTWD                     n=100 over_limit=80  closed=97  win%= 53.6  pnl=$  +40.79  slip=+0.010  delay=36s
   ayaxy                    n=7   over_limit=7   closed=7   win%= 85.7  pnl=$  +39.99  slip=+0.003  delay=33s
   deebets                  n=5   over_limit=5   closed=5   win%= 80.0  pnl=$  +25.91  slip=+0.012  delay=36s
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
@@ -70,8 +70,8 @@ trades (newest first, last 50):
   369  Dec 25 08:47 PM ET  DTWD                   KXNFL1HTOTAL-26DEC25LARSEA-21            NO       9  0.57  0.55    5.13  0.16    15s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   368  Dec 25 08:20 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC25LARSEA-LAR              NO      32  0.65  0.64   20.80  0.51    52s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   367  Dec 25 08:10 PM ET  DTWD                   KXNFLTOTAL-26DEC25LARSEA-39              NO      10  0.51  0.50    5.10  0.18    52s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  366  Dec 25 08:09 PM ET  DTWD                   KXNFL1QTOTAL-26DEC25LARSEA-8             NO       8  0.60  0.59    4.80  0.14    40s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  365  Dec 25 08:05 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25LARSEA-SEA4           YES     40  0.53  0.52   21.20  0.70    56s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  366  Dec 25 08:09 PM ET  DTWD                   KXNFL1QTOTAL-26DEC25LARSEA-8             NO       8  0.60  0.59    4.80  0.14    40s  settled yes  pnl $-4.94  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  365  Dec 25 08:05 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25LARSEA-SEA4           YES     40  0.53  0.52   21.20  0.70    56s  sold (exit 0.51)  pnl $-2.20  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   364  Dec 25 07:54 PM ET  food.stance            KXNFLGAME-26DEC25LARSEA-LAR              YES     59  0.36  0.35   21.24  0.96     9s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   363  Dec 25 07:52 PM ET  DTWD                   KXMVECROSSCATEGORY-S2026IRBMMJSBXOKJTGDD-HWSQNEVUO YES     28  0.19  0.18    5.26  0.30    29s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   362  Dec 25 06:46 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-39              NO       8  0.60  0.63    4.80  0.14    22s  settled yes  pnl $-4.94  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -119,10 +119,11 @@ trades (newest first, last 50):
   320  Dec 22 01:59 PM ET  DTWD                   KXNCAAFTOTAL-26DEC22DELMOH-54            NO      18  0.59  0.57   10.62  0.31    26s  settled no  pnl $+7.07  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-    14  already copied this bet (leader adding to position)
+    15  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 25 09:27 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC25LARSEA-LAR              buy:no @0.71      58s  already copied this bet (leader adding to position)
   Dec 25 08:50 PM ET  DTWD                   KXNFL1HTOTAL-26DEC25LARSEA-21            buy:no @0.58      30s  already copied this bet (leader adding to position)
   Dec 25 08:24 PM ET  food.stance            KXNFLGAME-26DEC25LARSEA-LAR              buy:yes @0.44     24s  already copied this bet (leader adding to position)
   Dec 25 08:20 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC25LARSEA-LAR              buy:no @0.64      52s  already copied this bet (leader adding to position)
