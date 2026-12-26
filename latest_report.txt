@@ -1,8 +1,8 @@
-=== Paper copy report Dec 26 08:45 AM ET ===
+=== Paper copy report Dec 26 09:16 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 298  open: 4  pnl: $+124.26
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 299  open: 5  pnl: $+124.26
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $21     81     80   60.0   +228.33  +17.2% +0.009  Dec 26 01:16 AM ET
+  worthwhile.platypus1457  core          $21     82     80   60.0   +228.33  +17.2% +0.009  Dec 26 08:58 AM ET
   DTWD                     probation      $5    100    100   54.0    +43.65   +2.3% +0.010  Dec 25 08:50 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
@@ -43,7 +43,7 @@ roster changes (newest first, last 12):
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=81  over_limit=70  closed=80  win%= 60.0  pnl=$ +228.33  slip=+0.009  delay=29s
+  worthwhile.platypus1457  n=82  over_limit=71  closed=80  win%= 60.0  pnl=$ +228.33  slip=+0.009  delay=30s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   DTWD                     n=100 over_limit=80  closed=100 win%= 54.0  pnl=$  +43.65  slip=+0.010  delay=36s
   ayaxy                    n=7   over_limit=7   closed=7   win%= 85.7  pnl=$  +39.99  slip=+0.003  delay=33s
@@ -67,6 +67,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  373  Dec 26 08:58 AM ET  worthwhile.platypus1457 KXNFLGAME-26DEC27NENYJ-NE                YES     48  0.44  0.43   21.12  0.83    61s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   372  Dec 26 01:16 AM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26CININD-CIN10          NO      40  0.53  0.52   21.20  0.70     7s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   371  Dec 25 11:26 PM ET  worthwhile.platypus1457 KXNBAGAME-26DEC25DENGSW-DEN              YES     42  0.50  0.49   21.00  0.74    15s  settled yes  pnl $+20.26  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   370  Dec 25 10:56 PM ET  food.stance            KXNBAGAME-26DEC25DENGSW-GSW              YES     46  0.46  0.46   21.16  0.80    24s  settled no  pnl $-21.96  [SHADOW, not in equity: bench (shadow only)]
@@ -116,7 +117,6 @@ trades (newest first, last 50):
   326  Dec 22 11:33 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC22DALGSW-DAL4           YES     31  0.67  0.66   20.77  0.48    50s  settled yes  pnl $+9.75  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   325  Dec 22 10:26 PM ET  DTWD                   KXNCAAFTOTAL-26DEC22ASUWASH-67           NO      22  0.47  0.46   10.34  0.39    15s  sold (exit 0.47)  pnl $-0.78  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   324  Dec 22 08:42 PM ET  DTWD                   KXNCAAFSPREAD-26DEC22ASUWASH-WASH10      NO      21  0.50  0.49   10.50  0.37    57s  settled yes  pnl $-10.87  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  323  Dec 22 08:21 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC22ASUWASH-WASH11      NO      38  0.55  0.54   20.90  0.66    18s  settled yes  pnl $-21.56  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
     19  already copied this bet (leader adding to position)
