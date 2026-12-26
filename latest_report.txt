@@ -1,8 +1,8 @@
-=== Paper copy report Dec 25 07:32 PM ET ===
+=== Paper copy report Dec 25 08:02 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 288  open: 11  pnl: $+130.06
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 290  open: 5  pnl: $+135.66
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,13 +14,13 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $21     77     75   60.0   +207.04  +16.9% +0.009  Dec 25 04:23 PM ET
-  DTWD                     probation      $5     96     93   53.8    +41.97   +2.3% +0.010  Dec 25 06:46 PM ET
+  worthwhile.platypus1457  core          $21     77     77   59.7   +199.58  +15.7% +0.009  Dec 25 04:23 PM ET
+  DTWD                     probation      $5     97     96   54.2    +45.73   +2.5% +0.010  Dec 25 07:52 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  deebets                  bench      shadow      5      4   75.0    +12.50  +14.8% +0.012  Dec 25 04:27 PM ET
-  food.stance              bench      shadow      5      3  100.0    +22.30  +35.7% +0.008  Dec 25 07:06 PM ET
+  deebets                  bench      shadow      5      5   80.0    +25.91  +24.6% +0.012  Dec 25 04:27 PM ET
+  food.stance              bench      shadow      6      5   80.0    +18.19  +17.3% +0.008  Dec 25 07:57 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -43,17 +43,17 @@ roster changes (newest first, last 12):
   Dec 19 04:11 PM ET  DTWD                     bench -> probation: 20 shadow copies at +19.0% after fees
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=77  over_limit=66  closed=75  win%= 60.0  pnl=$ +207.04  slip=+0.009  delay=29s
+  worthwhile.platypus1457  n=77  over_limit=66  closed=77  win%= 59.7  pnl=$ +199.58  slip=+0.009  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  DTWD                     n=96  over_limit=76  closed=93  win%= 53.8  pnl=$  +41.97  slip=+0.010  delay=36s
+  DTWD                     n=97  over_limit=77  closed=96  win%= 54.2  pnl=$  +45.73  slip=+0.010  delay=36s
   ayaxy                    n=7   over_limit=7   closed=7   win%= 85.7  pnl=$  +39.99  slip=+0.003  delay=33s
+  deebets                  n=5   over_limit=5   closed=5   win%= 80.0  pnl=$  +25.91  slip=+0.012  delay=36s
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
-  food.stance              n=5   over_limit=5   closed=3   win%=100.0  pnl=$  +22.30  slip=+0.008  delay=13s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
+  food.stance              n=6   over_limit=6   closed=5   win%= 80.0  pnl=$  +18.19  slip=+0.008  delay=13s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   robbyhess                n=1   over_limit=1   closed=1   win%=100.0  pnl=$  +14.11  slip=+0.028  delay=36s
-  deebets                  n=5   over_limit=5   closed=4   win%= 75.0  pnl=$  +12.50  slip=+0.012  delay=36s
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
@@ -67,13 +67,15 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  362  Dec 25 06:46 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-39              NO       8  0.60  0.63    4.80  0.14    22s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  361  Dec 25 06:32 PM ET  food.stance            KXNBAGAME-26DEC25PHILAL-PHI              YES     40  0.53  0.52   21.20  0.70    15s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  360  Dec 25 05:13 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-49              NO       9  0.54  0.53    4.86  0.16    21s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  359  Dec 25 05:10 PM ET  food.stance            KXNFLGAME-26DEC25BUFDEN-DEN              YES     56  0.38  0.37   21.28  0.93    14s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  358  Dec 25 04:43 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-54              NO      10  0.51  0.51    5.10  0.18    42s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  357  Dec 25 04:27 PM ET  deebets                KXNFLSPREAD-26DEC25BUFDEN-BUF2           YES     35  0.60  0.59   21.00  0.59    36s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  356  Dec 25 04:23 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25BUFDEN-BUF7           YES     54  0.39  0.38   21.06  0.90    29s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  364  Dec 25 07:54 PM ET  food.stance            KXNFLGAME-26DEC25LARSEA-LAR              YES     59  0.36  0.35   21.24  0.96     9s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  363  Dec 25 07:52 PM ET  DTWD                   KXMVECROSSCATEGORY-S2026IRBMMJSBXOKJTGDD-HWSQNEVUO YES     28  0.19  0.18    5.26  0.30    29s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  362  Dec 25 06:46 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-39              NO       8  0.60  0.63    4.80  0.14    22s  settled yes  pnl $-4.94  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  361  Dec 25 06:32 PM ET  food.stance            KXNBAGAME-26DEC25PHILAL-PHI              YES     40  0.53  0.52   21.20  0.70    15s  settled yes  pnl $+18.10  [SHADOW, not in equity: bench (shadow only)]
+  360  Dec 25 05:13 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-49              NO       9  0.54  0.53    4.86  0.16    21s  settled no  pnl $+3.98  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  359  Dec 25 05:10 PM ET  food.stance            KXNFLGAME-26DEC25BUFDEN-DEN              YES     56  0.38  0.37   21.28  0.93    14s  settled no  pnl $-22.21  [SHADOW, not in equity: bench (shadow only)]
+  358  Dec 25 04:43 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-54              NO      10  0.51  0.51    5.10  0.18    42s  settled no  pnl $+4.72  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  357  Dec 25 04:27 PM ET  deebets                KXNFLSPREAD-26DEC25BUFDEN-BUF2           YES     35  0.60  0.59   21.00  0.59    36s  settled yes  pnl $+13.41  [SHADOW, not in equity: bench (shadow only)]
+  356  Dec 25 04:23 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25BUFDEN-BUF7           YES     54  0.39  0.38   21.06  0.90    29s  settled no  pnl $-21.96  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   355  Dec 25 03:32 PM ET  food.stance            KXNBAGAME-26DEC25MIABOS-BOS              YES     25  0.83  0.83   20.75  0.25    29s  settled yes  pnl $+4.00  [SHADOW, not in equity: bench (shadow only)]
   354  Dec 25 03:02 PM ET  food.stance            KXNFLGAME-26DEC25GBCHI-CHI               YES     30  0.70  0.69   21.00  0.45     3s  settled yes  pnl $+8.55  [SHADOW, not in equity: bench (shadow only)]
   353  Dec 25 12:52 PM ET  deebets                KXNFLGAME-26DEC25GBCHI-CHI               YES     33  0.64  0.63   21.12  0.54    55s  settled yes  pnl $+11.34  [SHADOW, not in equity: bench (shadow only)]
@@ -92,7 +94,7 @@ trades (newest first, last 50):
   340  Dec 24 11:32 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC24WYOTULN-TULN          YES     41  0.51  0.50   20.91  0.72    54s  settled no  pnl $-21.63  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   339  Dec 24 09:32 AM ET  DTWD                   KXNFLTOTAL-26DEC24HOUPHI-36              NO      20  0.51  0.50   10.20  0.35    51s  settled no  pnl $+9.45  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   338  Dec 23 11:14 PM ET  DTWD                   KXNCAAFTOTAL-26DEC23LIBUNM-44            NO      19  0.54  0.52   10.26  0.34    23s  settled yes  pnl $-10.60  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  337  Dec 23 11:04 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25BUFDEN-BUF3           YES     36  0.58  0.57   20.88  0.62    61s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  337  Dec 23 11:04 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25BUFDEN-BUF3           YES     36  0.58  0.57   20.88  0.62    61s  settled yes  pnl $+14.50  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   336  Dec 23 11:04 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25GBCHI-CHI3            YES     36  0.59  0.58   21.24  0.61    14s  sold (exit 0.56)  pnl $-2.32  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   335  Dec 23 08:54 PM ET  DTWD                   KXNCAAFTOTAL-26DEC23STANORST-85          NO      19  0.55  0.54   10.45  0.33    34s  settled yes  pnl $-10.78  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   334  Dec 23 08:45 PM ET  DTWD                   KXNCAAFTOTAL-26DEC23STANORST-79          NO      22  0.47  0.47   10.34  0.39    37s  settled yes  pnl $-10.73  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -115,14 +117,13 @@ trades (newest first, last 50):
   317  Dec 22 08:28 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC22DELMOH-MOH            YES     47  0.45  0.44   21.15  0.82    16s  settled yes  pnl $+25.03  [SHADOW, not in equity: bench (shadow only)]
   316  Dec 22 04:18 AM ET  unknown.address        KXITFWMATCH-26DEC22BIASRI-BIA            YES     30  0.70  0.70   21.00  0.45    58s  settled yes  pnl $+8.55  [SHADOW, not in equity: bench (shadow only)]
   315  Dec 21 11:31 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC21INDLAL-LAL8           NO      36  0.58  0.60   20.88  0.62    38s  settled no  pnl $+14.50  [SHADOW, not in equity: bench (shadow only)]
-  314  Dec 21 09:13 PM ET  DTWD                   KXNFLTOTAL-26DEC21NEKC-48                NO      19  0.54  0.53   10.26  0.34     6s  settled no  pnl $+8.40  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  313  Dec 21 09:00 PM ET  jspana99               KXNFLSPREAD-26DEC21NEKC-KC7              NO      46  0.46  0.46   21.16  0.80    31s  settled no  pnl $+24.04  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-    12  already copied this bet (leader adding to position)
+    13  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 25 07:57 PM ET  food.stance            KXNFLGAME-26DEC25LARSEA-LAR              buy:yes @0.35     45s  already copied this bet (leader adding to position)
   Dec 25 07:06 PM ET  food.stance            KXNFLGAME-26DEC25BUFDEN-DEN              buy:yes @0.68     25s  already copied this bet (leader adding to position)
   Dec 25 07:04 PM ET  food.stance            KXNFLGAME-26DEC25BUFDEN-DEN              buy:yes @0.69     59s  already copied this bet (leader adding to position)
   Dec 25 07:04 PM ET  food.stance            KXNBAGAME-26DEC25PHILAL-PHI              buy:yes @0.74     32s  already copied this bet (leader adding to position)
