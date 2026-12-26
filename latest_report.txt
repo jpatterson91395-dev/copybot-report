@@ -1,8 +1,8 @@
-=== Paper copy report Dec 26 02:53 PM ET ===
+=== Paper copy report Dec 26 03:23 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 302  open: 8  pnl: $+124.26
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 304  open: 9  pnl: $+122.06
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  core          $21     83     80   60.0   +228.33  +17.2% +0.009  Dec 26 02:08 PM ET
-  DTWD                     probation      $5    102    100   54.0    +43.65   +2.3% +0.010  Dec 26 02:40 PM ET
+  DTWD                     probation      $5    104    101   53.5    +41.45   +2.2% +0.010  Dec 26 03:21 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -45,7 +45,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=83  over_limit=72  closed=80  win%= 60.0  pnl=$ +228.33  slip=+0.009  delay=29s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  DTWD                     n=102 over_limit=82  closed=100 win%= 54.0  pnl=$  +43.65  slip=+0.010  delay=35s
+  DTWD                     n=104 over_limit=84  closed=101 win%= 53.5  pnl=$  +41.45  slip=+0.010  delay=36s
   ayaxy                    n=7   over_limit=7   closed=7   win%= 85.7  pnl=$  +39.99  slip=+0.003  delay=33s
   deebets                  n=5   over_limit=5   closed=5   win%= 80.0  pnl=$  +25.91  slip=+0.012  delay=36s
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
@@ -67,7 +67,9 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  376  Dec 26 02:40 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26UVANW-39             NO       9  0.58  0.57    5.22  0.16    32s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  378  Dec 26 03:21 PM ET  DTWD                   KXNFLSPREAD-26DEC26CININD-CIN8           NO      11  0.47  0.46    5.17  0.20    50s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  377  Dec 26 02:57 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26JMUPITT-50           NO       9  0.56  0.54    5.04  0.16    48s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  376  Dec 26 02:40 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26UVANW-39             NO       9  0.58  0.57    5.22  0.16    32s  sold (exit 0.37)  pnl $-2.20  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   375  Dec 26 02:08 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC26UVANW-UVA             NO      34  0.61  0.60   20.74  0.57     4s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   374  Dec 26 10:33 AM ET  DTWD                   KXNCAAFGAME-26DEC26UVANW-UVA             YES     10  0.50  0.49    5.00  0.18    13s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   373  Dec 26 08:58 AM ET  worthwhile.platypus1457 KXNFLGAME-26DEC27NENYJ-NE                YES     48  0.44  0.43   21.12  0.83    61s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -115,14 +117,14 @@ trades (newest first, last 50):
   331  Dec 23 01:52 PM ET  worthwhile.platypus1457 KXNCAAWBGAME-26DEC23XAVHALL-XAV          YES     30  0.71  0.72   21.30  0.44    14s  settled yes  pnl $+8.26  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   330  Dec 23 11:17 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC23STANORST-STAN         NO      39  0.54  0.53   21.06  0.68    48s  sold (exit 0.38)  pnl $-7.57  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   329  Dec 23 11:13 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC23UTSAAFA-AFA7        YES     34  0.62  0.61   21.08  0.57    36s  settled yes  pnl $+12.35  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  328  Dec 23 11:12 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC23ULLJVST-JVST          NO      32  0.65  0.64   20.80  0.51    16s  settled no  pnl $+10.69  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  327  Dec 22 11:49 PM ET  ayaxy                  KXNBAGAME-26DEC22DALGSW-DAL              YES     27  0.78  0.77   21.06  0.33    51s  settled yes  pnl $+5.61  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-    17  already copied this bet (leader adding to position)
+    19  already copied this bet (leader adding to position)
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 26 03:21 PM ET  DTWD                   KXNFLSPREAD-26DEC26CININD-CIN8           buy:no @0.46      50s  already copied this bet (leader adding to position)
+  Dec 26 03:06 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26JMUPITT-50           buy:no @0.57      10s  already copied this bet (leader adding to position)
   Dec 26 01:16 AM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26CININD-CIN10          buy:no @0.52       7s  already copied this bet (leader adding to position)
   Dec 26 01:16 AM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26CININD-CIN10          buy:no @0.51       7s  already copied this bet (leader adding to position)
   Dec 25 11:26 PM ET  worthwhile.platypus1457 KXNBAGAME-26DEC25DENGSW-DEN              buy:yes @0.49     15s  already copied this bet (leader adding to position)
