@@ -1,8 +1,8 @@
-=== Paper copy report Dec 26 10:30 PM ET ===
+=== Paper copy report Dec 26 11:00 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 312  open: 7  pnl: $+114.34
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 313  open: 8  pnl: $+114.34
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,13 +14,13 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $21     84     83   59.0   +216.03  +15.5% +0.009  Dec 26 07:49 PM ET
+  worthwhile.platypus1457  core          $21     85     83   59.0   +216.03  +15.5% +0.009  Dec 26 10:39 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   DTWD                     bench      shadow    109    108   52.8    +46.03   +2.3% +0.010  Dec 26 10:22 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   deebets                  bench      shadow      6      5   80.0    +25.91  +24.6% +0.012  Dec 26 08:01 PM ET
-  food.stance              bench      shadow      8      7   57.1    -19.89  -13.5% +0.007  Dec 26 09:12 PM ET
+  food.stance              bench      shadow      8      7   57.1    -19.89  -13.5% +0.007  Dec 26 10:37 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
   nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
@@ -43,7 +43,7 @@ roster changes (newest first, last 12):
   Dec 21 10:17 PM ET  truewonder               bench -> removed: discover: failed the shadow test (20 copies at -18.2%)
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=84  over_limit=73  closed=83  win%= 59.0  pnl=$ +216.03  slip=+0.009  delay=30s
+  worthwhile.platypus1457  n=85  over_limit=74  closed=83  win%= 59.0  pnl=$ +216.03  slip=+0.009  delay=30s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   DTWD                     n=109 over_limit=89  closed=108 win%= 52.8  pnl=$  +46.03  slip=+0.010  delay=35s
   ayaxy                    n=7   over_limit=7   closed=7   win%= 85.7  pnl=$  +39.99  slip=+0.003  delay=33s
@@ -67,6 +67,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  387  Dec 26 10:39 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-WAS3           YES     31  0.68  0.67   21.08  0.48    18s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   386  Dec 26 09:56 PM ET  DTWD                   KXNFLTOTAL-26DEC26WASMIN-38              NO      39  0.54  0.51   21.06  0.68    26s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   385  Dec 26 09:12 PM ET  food.stance            KXNCAAFGAME-26DEC26MINNUCF-UCF           YES     26  0.80  0.79   20.80  0.30    11s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   384  Dec 26 08:24 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26MRSHCMU-67           NO      66  0.32  0.32   21.12  1.01    33s  settled no  pnl $+43.87  [SHADOW, not in equity: bench (shadow only)]
@@ -116,14 +117,17 @@ trades (newest first, last 50):
   340  Dec 24 11:32 AM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC24WYOTULN-TULN          YES     41  0.51  0.50   20.91  0.72    54s  settled no  pnl $-21.63  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   339  Dec 24 09:32 AM ET  DTWD                   KXNFLTOTAL-26DEC24HOUPHI-36              NO      20  0.51  0.50   10.20  0.35    51s  settled no  pnl $+9.45  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   338  Dec 23 11:14 PM ET  DTWD                   KXNCAAFTOTAL-26DEC23LIBUNM-44            NO      19  0.54  0.52   10.26  0.34    23s  settled yes  pnl $-10.60  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  337  Dec 23 11:04 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC25BUFDEN-BUF3           YES     36  0.58  0.57   20.88  0.62    61s  settled yes  pnl $+14.50  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-    11  already copied this bet (leader adding to position)
+    13  already copied this bet (leader adding to position)
      3  no liquidity
+     1  market moved +0.20 vs leader price
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 26 10:39 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-WAS3           buy:yes @0.67     18s  already copied this bet (leader adding to position)
+  Dec 26 10:39 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-WAS3           buy:yes @0.67     18s  already copied this bet (leader adding to position)
+  Dec 26 10:37 PM ET  food.stance            KXNFLGAME-26DEC26WASMIN-WAS              buy:yes @0.53     50s  market moved +0.20 vs leader price
   Dec 26 09:56 PM ET  DTWD                   KXNFLTOTAL-26DEC26WASMIN-38              buy:no @0.51      26s  already copied this bet (leader adding to position)
   Dec 26 07:49 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-MIN7           buy:yes @0.55     62s  already copied this bet (leader adding to position)
   Dec 26 07:20 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26MRSHCMU-61           buy:no @0.51      47s  already copied this bet (leader adding to position)
