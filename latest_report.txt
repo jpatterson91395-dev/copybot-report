@@ -1,4 +1,4 @@
-=== Paper copy report Dec 26 06:28 PM ET ===
+=== Paper copy report Dec 26 06:58 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -16,7 +16,7 @@ roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  core          $21     83     81   60.5   +241.02  +17.8% +0.009  Dec 26 02:08 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
-  DTWD                     bench      shadow    106    103   53.4    +38.73   +2.0% +0.010  Dec 26 06:27 PM ET
+  DTWD                     bench      shadow    106    103   53.4    +38.73   +2.0% +0.010  Dec 26 06:29 PM ET
   ayaxy                    bench      shadow      7      7   85.7    +39.99  +25.9% +0.003  Dec 22 11:49 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   deebets                  bench      shadow      5      5   80.0    +25.91  +24.6% +0.012  Dec 26 04:13 PM ET
@@ -119,11 +119,12 @@ trades (newest first, last 50):
   331  Dec 23 01:52 PM ET  worthwhile.platypus1457 KXNCAAWBGAME-26DEC23XAVHALL-XAV          YES     30  0.71  0.72   21.30  0.44    14s  settled yes  pnl $+8.26  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-    17  already copied this bet (leader adding to position)
+    16  already copied this bet (leader adding to position)
      2  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 26 06:29 PM ET  DTWD                   KXNFLTOTAL-26DEC26CININD-67              buy:no @0.62      28s  already copied this bet (leader adding to position)
   Dec 26 05:43 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026PGO3O4PE6ZTIWBU7-UT6JZ4SOC buy:yes @0.54     49s  no liquidity
   Dec 26 04:13 PM ET  deebets                KXMVECROSSCATEGORY-S2026DJUVZRBQVXOULV5U-2RXO7AJN2 buy:yes @0.44     24s  no liquidity
   Dec 26 03:21 PM ET  DTWD                   KXNFLSPREAD-26DEC26CININD-CIN8           buy:no @0.46      50s  already copied this bet (leader adding to position)
@@ -141,5 +142,3 @@ skips (24h, newest first, last 50):
   Dec 25 07:06 PM ET  food.stance            KXNFLGAME-26DEC25BUFDEN-DEN              buy:yes @0.68     25s  already copied this bet (leader adding to position)
   Dec 25 07:04 PM ET  food.stance            KXNFLGAME-26DEC25BUFDEN-DEN              buy:yes @0.69     59s  already copied this bet (leader adding to position)
   Dec 25 07:04 PM ET  food.stance            KXNBAGAME-26DEC25PHILAL-PHI              buy:yes @0.74     32s  already copied this bet (leader adding to position)
-  Dec 25 06:46 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-39              buy:no @0.63      22s  already copied this bet (leader adding to position)
-  Dec 25 06:46 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-39              buy:no @0.63      22s  already copied this bet (leader adding to position)
