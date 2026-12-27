@@ -1,4 +1,4 @@
-=== Paper copy report Dec 27 05:16 PM ET ===
+=== Paper copy report Dec 27 05:46 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -120,7 +120,7 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
      7  already copied this bet (leader adding to position)
-     2  no liquidity
+     1  no liquidity
      1  market moved +0.22 vs leader price
      1  market moved +0.20 vs leader price
 
@@ -136,4 +136,3 @@ skips (24h, newest first, last 50):
   Dec 26 07:20 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26MRSHCMU-61           buy:no @0.51      47s  already copied this bet (leader adding to position)
   Dec 26 07:03 PM ET  robbyhess              KXMVECROSSCATEGORY-S20262VICIMF2RZNMJKZA-I444VEAPD buy:yes @0.54     54s  no liquidity
   Dec 26 06:29 PM ET  DTWD                   KXNFLTOTAL-26DEC26CININD-67              buy:no @0.62      28s  already copied this bet (leader adding to position)
-  Dec 26 05:43 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026PGO3O4PE6ZTIWBU7-UT6JZ4SOC buy:yes @0.54     49s  no liquidity
