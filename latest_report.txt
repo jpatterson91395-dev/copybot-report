@@ -1,4 +1,4 @@
-=== Paper copy report Dec 27 10:53 PM ET ===
+=== Paper copy report Dec 27 11:24 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -10,12 +10,11 @@ live settings:
   caps: open exposure 40% of equity; per leader 20/50/60% of day cap by tier; per category 60% of day cap; same market 1.5x core stake; leader loss limit 8% of bankroll in 7 days
   day_cap=$300.00/24h  bankroll=$1,000.00  drawdown_stop=25%
   copy_window=600s  15m_min_to_close=180s  price_band=0.10-0.88  max_move=0.05  slippage=1c
-  leaders: call.road, mooncat, mohak69, DTWD, unknown.address, worthwhile.platypus1457, ayaxy, Brycem1476, spot.ship, nitsuj10, robbyhess, deebets, food.stance
+  leaders: call.road, mooncat, mohak69, DTWD, unknown.address, worthwhile.platypus1457, ayaxy, spot.ship, robbyhess, deebets, food.stance
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   worthwhile.platypus1457  core          $11     90     89   57.3   +179.11  +12.1% +0.009  Dec 27 10:33 PM ET
-  Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   DTWD                     bench      shadow    114    112   54.5   +111.85   +5.4% +0.010  Dec 27 09:14 PM ET
   ayaxy                    bench      shadow      8      8   87.5    +44.89  +25.6% +0.004  Dec 26 11:42 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -23,12 +22,13 @@ roster:
   food.stance              bench      shadow      9      9   55.6    -37.09  -19.6% +0.010  Dec 27 06:58 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
-  nitsuj10                 bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  none yet
   robbyhess                bench      shadow      1      1  100.0    +14.11  +66.3% +0.028  Dec 27 07:29 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
 
 roster changes (newest first, last 12):
+  Dec 27 10:53 PM ET  nitsuj10                 bench -> removed: discover: no trade seen in 14 days
+  Dec 27 10:53 PM ET  Brycem1476               bench -> removed: discover: no trade seen in 14 days
   Dec 26 11:10 PM ET  worthwhile.platypus1457  core -> stake x0.5: last 20 copies negative
   Dec 26 03:29 PM ET  DTWD                     probation -> bench: last 30 copies negative after fees
   Dec 25 04:16 PM ET  DTWD                     probation -> stake x0.5: last 20 copies negative
@@ -39,8 +39,6 @@ roster changes (newest first, last 12):
   Dec 21 10:21 PM ET  deebets                  - -> bench: discover: replay +11.3% at $50 flat on 260 bets; 12 feed bets in 14 days at about 58c; shadow only
   Dec 21 10:21 PM ET  robbyhess                - -> bench: discover: replay +11.8% at $50 flat on 213 bets; 16 feed bets in 14 days at about 55c; shadow only
   Dec 21 10:17 PM ET  IceColdT                 bench -> removed: discover: failed the shadow test (21 copies at -1.5%)
-  Dec 21 10:17 PM ET  pentasir                 bench -> removed: discover: no trade seen in 14 days
-  Dec 21 10:17 PM ET  jspana99                 bench -> removed: discover: failed the shadow test (17 copies at -4.5%)
 
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=90  over_limit=79  closed=89  win%= 57.3  pnl=$ +179.11  slip=+0.009  delay=30s
