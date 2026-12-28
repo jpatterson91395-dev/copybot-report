@@ -1,4 +1,4 @@
-=== Paper copy report Dec 27 10:22 PM ET ===
+=== Paper copy report Dec 27 10:53 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $11     90     89   57.3   +179.11  +12.1% +0.009  Dec 27 08:23 PM ET
+  worthwhile.platypus1457  core          $11     90     89   57.3   +179.11  +12.1% +0.009  Dec 27 10:33 PM ET
   Brycem1476               bench      shadow      0      0    0.0     +0.00   +0.0% +0.000  Dec 13 10:20 PM ET
   DTWD                     bench      shadow    114    112   54.5   +111.85   +5.4% +0.010  Dec 27 09:14 PM ET
   ayaxy                    bench      shadow      8      8   87.5    +44.89  +25.6% +0.004  Dec 26 11:42 PM ET
@@ -119,14 +119,15 @@ trades (newest first, last 50):
   354  Dec 25 03:02 PM ET  food.stance            KXNFLGAME-26DEC25GBCHI-CHI               YES     30  0.70  0.69   21.00  0.45     3s  settled yes  pnl $+8.55  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     8  already copied this bet (leader adding to position)
+     6  already copied this bet (leader adding to position)
      1  no liquidity
      1  market moved -0.28 vs leader price
+     1  market moved -0.07 vs leader price
      1  market moved +0.22 vs leader price
-     1  market moved +0.20 vs leader price
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 27 10:33 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC27JACDAL-JAC              buy:yes @0.46     50s  market moved -0.07 vs leader price
   Dec 27 08:23 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC27JACDAL-JAC3           buy:yes @0.56     57s  already copied this bet (leader adding to position)
   Dec 27 07:29 PM ET  robbyhess              KXMVECROSSCATEGORY-S20265JWQPIU2MCEU7T42-5F22YK67N buy:yes @0.52     43s  no liquidity
   Dec 27 06:59 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC27JACDAL-JAC3           buy:yes @0.57     38s  already copied this bet (leader adding to position)
@@ -136,6 +137,3 @@ skips (24h, newest first, last 50):
   Dec 27 06:43 PM ET  deebets                KXNFLTEAMTOTAL-26DEC27SFKC-SF15          buy:yes @0.55      8s  already copied this bet (leader adding to position)
   Dec 27 04:18 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC27CLEBAL-BAL              buy:yes @0.39     38s  market moved +0.22 vs leader price
   Dec 26 11:48 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC27CARPIT-CAR3           buy:yes @0.55     50s  already copied this bet (leader adding to position)
-  Dec 26 10:39 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-WAS3           buy:yes @0.67     18s  already copied this bet (leader adding to position)
-  Dec 26 10:39 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-WAS3           buy:yes @0.67     18s  already copied this bet (leader adding to position)
-  Dec 26 10:37 PM ET  food.stance            KXNFLGAME-26DEC26WASMIN-WAS              buy:yes @0.53     50s  market moved +0.20 vs leader price
