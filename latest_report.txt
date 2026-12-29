@@ -1,4 +1,4 @@
-=== Paper copy report Dec 29 10:38 AM ET ===
+=== Paper copy report Dec 29 11:09 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -117,7 +117,7 @@ trades (newest first, last 50):
   362  Dec 25 06:46 PM ET  DTWD                   KXNFLTOTAL-26DEC25BUFDEN-39              NO       8  0.60  0.63    4.80  0.14    22s  settled yes  pnl $-4.94  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-     3  already copied this bet (leader adding to position)
+     2  already copied this bet (leader adding to position)
      1  no liquidity
 
 skips (24h, newest first, last 50):
@@ -125,4 +125,3 @@ skips (24h, newest first, last 50):
   Dec 28 11:45 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC28MINDEN-MIN13          buy:no @0.58       7s  already copied this bet (leader adding to position)
   Dec 28 08:09 PM ET  deebets                KXMVECROSSCATEGORY-S2026M6KWIMZDGVRP7B55-6P2AMII6I buy:yes @0.58      6s  no liquidity
   Dec 28 06:14 PM ET  worthwhile.platypus1457 KXNFLGAME-26DEC28NYGDET-DET              buy:yes @0.74      8s  already copied this bet (leader adding to position)
-  Dec 28 10:39 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC28ARMYVT-ARMY3        buy:yes @0.59     25s  already copied this bet (leader adding to position)
