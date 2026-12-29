@@ -1,8 +1,8 @@
-=== Paper copy report Dec 29 12:56 AM ET ===
+=== Paper copy report Dec 29 01:27 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 337  open: 4  pnl: $+207.49
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 337  open: 3  pnl: $+214.56
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,7 +14,6 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  worthwhile.platypus1457  core          $11     94     93   59.1   +204.22  +13.4% +0.009  Dec 28 11:45 PM ET
   DTWD                     bench      shadow    117    117   55.6   +155.31   +7.2% +0.010  Dec 28 07:39 PM ET
   ayaxy                    bench      shadow      8      8   87.5    +44.89  +25.6% +0.004  Dec 26 11:42 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -25,8 +24,10 @@ roster:
   robbyhess                bench      shadow      2      2  100.0    +29.27  +68.9% +0.021  Dec 28 08:03 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
+  worthwhile.platypus1457  bench      shadow     94     94   59.6   +211.29  +13.8% +0.009  Dec 28 11:45 PM ET
 
 roster changes (newest first, last 12):
+  Dec 29 01:12 AM ET  worthwhile.platypus1457  core -> bench: last 30 copies negative after fees
   Dec 27 10:53 PM ET  nitsuj10                 bench -> removed: discover: no trade seen in 14 days
   Dec 27 10:53 PM ET  Brycem1476               bench -> removed: discover: no trade seen in 14 days
   Dec 26 11:10 PM ET  worthwhile.platypus1457  core -> stake x0.5: last 20 copies negative
@@ -38,10 +39,9 @@ roster changes (newest first, last 12):
   Dec 22 08:49 PM ET  worthwhile.platypus1457  bench -> probation: 20 shadow copies at +41.9% after fees
   Dec 21 10:21 PM ET  deebets                  - -> bench: discover: replay +11.3% at $50 flat on 260 bets; 12 feed bets in 14 days at about 58c; shadow only
   Dec 21 10:21 PM ET  robbyhess                - -> bench: discover: replay +11.8% at $50 flat on 213 bets; 16 feed bets in 14 days at about 55c; shadow only
-  Dec 21 10:17 PM ET  IceColdT                 bench -> removed: discover: failed the shadow test (21 copies at -1.5%)
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=94  over_limit=83  closed=93  win%= 59.1  pnl=$ +204.22  slip=+0.009  delay=30s
+  worthwhile.platypus1457  n=94  over_limit=83  closed=94  win%= 59.6  pnl=$ +211.29  slip=+0.009  delay=30s
   DTWD                     n=117 over_limit=97  closed=117 win%= 55.6  pnl=$ +155.31  slip=+0.010  delay=35s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   ayaxy                    n=8   over_limit=8   closed=8   win%= 87.5  pnl=$  +44.89  slip=+0.004  delay=31s
@@ -65,7 +65,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  411  Dec 28 11:45 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC28MINDEN-MIN13          NO      18  0.59  0.58   10.62  0.31     7s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
+  411  Dec 28 11:45 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC28MINDEN-MIN13          NO      18  0.59  0.58   10.62  0.31     7s  settled no  pnl $+7.07  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   410  Dec 28 08:03 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026GM2SOB4MHT2MNXFG-PSOPANLJM YES     37  0.57  0.56   21.20  0.64     7s  settled yes  pnl $+15.16  [SHADOW, not in equity: bench (shadow only)]
   409  Dec 28 07:39 PM ET  DTWD                   KXNFLGAME-26DEC28NYGDET-NYG              YES     76  0.28  0.27   21.28  1.08    36s  settled no  pnl $-22.36  [SHADOW, not in equity: bench (shadow only)]
   408  Dec 28 07:39 PM ET  DTWD                   KXNFLSPREAD-26DEC28NYGDET-DET8           NO      39  0.54  0.54   21.06  0.68    21s  settled no  pnl $+17.26  [SHADOW, not in equity: bench (shadow only)]
