@@ -1,4 +1,4 @@
-=== Paper copy report Dec 29 09:24 PM ET ===
+=== Paper copy report Dec 29 09:55 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -17,7 +17,7 @@ roster:
   DTWD                     bench      shadow    123    122   54.1    +83.97   +3.7% +0.010  Dec 29 09:11 PM ET
   ayaxy                    bench      shadow      8      8   87.5    +44.89  +25.6% +0.004  Dec 26 11:42 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  deebets                  bench      shadow     12     11   72.7    +28.49  +12.4% +0.012  Dec 29 08:09 PM ET
+  deebets                  bench      shadow     12     11   72.7    +28.49  +12.4% +0.012  Dec 29 09:25 PM ET
   food.stance              bench      shadow      9      9   55.6    -37.09  -19.6% +0.010  Dec 27 06:58 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
@@ -119,9 +119,11 @@ trades (newest first, last 50):
 skips (24h) by reason:
      5  already copied this bet (leader adding to position)
      2  market moved +0.06 vs leader price
+     1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 29 09:25 PM ET  deebets                KXMVECROSSCATEGORY-S2026PDB4KFN7GAI4TQEO-ZEWFJHKT5 buy:yes @0.47     22s  no liquidity
   Dec 29 09:13 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC29HOUORE-ORE7         buy:yes @0.55     24s  market moved +0.06 vs leader price
   Dec 29 09:11 PM ET  DTWD                   KXNCAAFTOTAL-26DEC29HOUORE-60            buy:no @0.51      49s  already copied this bet (leader adding to position)
   Dec 29 08:48 PM ET  DTWD                   KXNCAAFTOTAL-26DEC29OKSTCLEM-59          buy:no @0.61       9s  already copied this bet (leader adding to position)
