@@ -1,8 +1,8 @@
-=== Paper copy report Dec 30 05:31 PM ET ===
+=== Paper copy report Dec 30 06:02 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 353  open: 3  pnl: $+118.70
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 354  open: 4  pnl: $+118.70
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -24,7 +24,7 @@ roster:
   robbyhess                bench      shadow      3      3  100.0    +44.69  +70.5% +0.018  Dec 29 10:52 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
-  worthwhile.platypus1457  bench      shadow     99     99   59.6   +196.91  +12.0% +0.009  Dec 30 01:16 PM ET
+  worthwhile.platypus1457  bench      shadow    100     99   59.6   +196.91  +12.0% +0.009  Dec 30 05:33 PM ET
 
 roster changes (newest first, last 12):
   Dec 30 03:14 PM ET  DTWD                     bench -> probation: 20 shadow copies at +11.2% after fees
@@ -41,7 +41,7 @@ roster changes (newest first, last 12):
   Dec 21 10:21 PM ET  deebets                  - -> bench: discover: replay +11.3% at $50 flat on 260 bets; 12 feed bets in 14 days at about 58c; shadow only
 
 per leader (all copies, including shadow):
-  worthwhile.platypus1457  n=99  over_limit=88  closed=99  win%= 59.6  pnl=$ +196.91  slip=+0.009  delay=30s
+  worthwhile.platypus1457  n=100 over_limit=89  closed=99  win%= 59.6  pnl=$ +196.91  slip=+0.009  delay=30s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   DTWD                     n=125 over_limit=105 closed=125 win%= 53.6  pnl=$  +69.97  slip=+0.010  delay=34s
   ayaxy                    n=8   over_limit=8   closed=8   win%= 87.5  pnl=$  +44.89  slip=+0.004  delay=31s
@@ -65,6 +65,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  428  Dec 30 05:33 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30PSUUK-UK4           YES     40  0.52  0.51   20.80  0.70    11s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   427  Dec 30 03:29 PM ET  DTWD                   KXNCAAF1HTOTAL-26DEC30PSUUK-31           NO      19  0.54  0.53   10.26  0.34    15s  settled yes  pnl $-10.60  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   426  Dec 30 01:16 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30LOUAUB-AUB7         YES     31  0.68  0.67   21.08  0.48    25s  settled yes  pnl $+9.44  [SHADOW, not in equity: bench (shadow only)]
   425  Dec 30 11:04 AM ET  DTWD                   KXNCAAFSPREAD-26DEC30LOUAUB-AUB15        NO      40  0.52  0.51   20.80  0.70    60s  settled yes  pnl $-21.50  [SHADOW, not in equity: bench (shadow only)]
@@ -114,7 +115,6 @@ trades (newest first, last 50):
   381  Dec 26 07:20 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26MRSHCMU-61           NO      40  0.52  0.51   20.80  0.70    47s  settled yes  pnl $-21.50  [SHADOW, not in equity: bench (shadow only)]
   380  Dec 26 06:27 PM ET  DTWD                   KXNFLTOTAL-26DEC26CININD-67              NO      34  0.61  0.59   20.74  0.57    43s  settled no  pnl $+12.69  [SHADOW, not in equity: bench (shadow only)]
   379  Dec 26 04:15 PM ET  DTWD                   KXNFLGAME-26DEC26CININD-IND              YES    101  0.21  0.20   21.21  1.18     9s  settled no  pnl $-22.39  [SHADOW, not in equity: bench (shadow only)]
-  378  Dec 26 03:21 PM ET  DTWD                   KXNFLSPREAD-26DEC26CININD-CIN8           NO      11  0.47  0.46    5.17  0.20    50s  settled yes  pnl $-5.37  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
      4  already copied this bet (leader adding to position)
