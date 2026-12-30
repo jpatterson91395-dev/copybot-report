@@ -1,8 +1,8 @@
-=== Paper copy report Dec 30 12:59 AM ET ===
+=== Paper copy report Dec 30 01:39 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 350  open: 4  pnl: $+125.94
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 350  open: 3  pnl: $+141.36
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -21,7 +21,7 @@ roster:
   food.stance              bench      shadow      9      9   55.6    -37.09  -19.6% +0.010  Dec 27 06:58 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
-  robbyhess                bench      shadow      3      2  100.0    +29.27  +68.9% +0.018  Dec 29 10:52 PM ET
+  robbyhess                bench      shadow      3      3  100.0    +44.69  +70.5% +0.018  Dec 29 10:52 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
   worthwhile.platypus1457  bench      shadow     98     98   59.2   +187.47  +11.6% +0.009  Dec 29 09:16 PM ET
@@ -45,7 +45,7 @@ per leader (all copies, including shadow):
   DTWD                     n=123 over_limit=103 closed=123 win%= 54.5  pnl=$ +102.07  slip=+0.010  delay=34s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
   ayaxy                    n=8   over_limit=8   closed=8   win%= 87.5  pnl=$  +44.89  slip=+0.004  delay=31s
-  robbyhess                n=3   over_limit=3   closed=2   win%=100.0  pnl=$  +29.27  slip=+0.018  delay=18s
+  robbyhess                n=3   over_limit=3   closed=3   win%=100.0  pnl=$  +44.69  slip=+0.018  delay=18s
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
@@ -65,7 +65,7 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
-  424  Dec 29 10:52 PM ET  robbyhess              KXMVECROSSCATEGORY-S20264CNGP2WKDU3VEEUK-WKU547W6F YES     37  0.57  0.55   20.94  0.64    10s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  424  Dec 29 10:52 PM ET  robbyhess              KXMVECROSSCATEGORY-S20264CNGP2WKDU3VEEUK-WKU547W6F YES     37  0.57  0.55   20.94  0.64    10s  settled yes  pnl $+15.42  [SHADOW, not in equity: bench (shadow only)]
   423  Dec 29 09:16 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC29HOUORE-ORE            YES     28  0.76  0.74   21.28  0.36    43s  settled yes  pnl $+6.36  [SHADOW, not in equity: bench (shadow only)]
   422  Dec 29 09:11 PM ET  DTWD                   KXNCAAFTOTAL-26DEC29HOUORE-60            NO      40  0.53  0.51   21.20  0.70    49s  settled no  pnl $+18.10  [SHADOW, not in equity: bench (shadow only)]
   421  Dec 29 08:48 PM ET  DTWD                   KXNCAAFTOTAL-26DEC29OKSTCLEM-59          NO      34  0.61  0.61   20.74  0.57     9s  settled yes  pnl $-21.31  [SHADOW, not in equity: bench (shadow only)]
