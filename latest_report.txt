@@ -1,4 +1,4 @@
-=== Paper copy report Dec 29 11:27 PM ET ===
+=== Paper copy report Dec 29 11:58 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -117,7 +117,7 @@ trades (newest first, last 50):
   375  Dec 26 02:08 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC26UVANW-UVA             NO      34  0.61  0.60   20.74  0.57     4s  settled no  pnl $+12.69  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-     5  already copied this bet (leader adding to position)
+     4  already copied this bet (leader adding to position)
      2  no liquidity
      2  market moved +0.06 vs leader price
 
@@ -131,4 +131,3 @@ skips (24h, newest first, last 50):
   Dec 29 08:13 PM ET  DTWD                   KXNCAAFSPREAD-26DEC29OKSTCLEM-OKST21     buy:no @0.44      27s  market moved +0.06 vs leader price
   Dec 29 07:22 PM ET  DTWD                   KXNCAAFSPREAD-26DEC29OKSTCLEM-OKST11     buy:no @0.52      53s  already copied this bet (leader adding to position)
   Dec 29 06:39 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC29OKSTCLEM-OKST3      buy:yes @0.59     25s  already copied this bet (leader adding to position)
-  Dec 28 11:45 PM ET  worthwhile.platypus1457 KXNBASPREAD-26DEC28MINDEN-MIN13          buy:no @0.58       7s  already copied this bet (leader adding to position)
