@@ -1,4 +1,4 @@
-=== Paper copy report Dec 30 10:39 PM ET ===
+=== Paper copy report Dec 30 11:10 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -118,7 +118,6 @@ trades (newest first, last 50):
 
 skips (24h) by reason:
     12  already copied this bet (leader adding to position)
-     1  no liquidity
      1  market moved +0.21 vs leader price
 
 skips (24h, newest first, last 50):
@@ -136,4 +135,3 @@ skips (24h, newest first, last 50):
   Dec 30 09:23 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30MIAUTAH-UTAH2       buy:yes @0.39      5s  already copied this bet (leader adding to position)
   Dec 30 07:42 PM ET  worthwhile.platypus1457 KXNCAAF1HSPREAD-26DEC30MIAUTAH-MIA3      buy:yes @0.51     33s  already copied this bet (leader adding to position)
   Dec 30 06:15 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC30PSUUK-PSU             buy:yes @0.44     34s  market moved +0.21 vs leader price
-  Dec 29 10:46 PM ET  robbyhess              KXMVECROSSCATEGORY-S2026UQGRTHN4D7CUS25G-OCWH3FZJL buy:yes @0.57     28s  no liquidity
