@@ -1,8 +1,8 @@
-=== Paper copy report Dec 31 02:05 PM ET ===
+=== Paper copy report Dec 31 02:35 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 365  open: 6  pnl: $+155.93
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 365  open: 5  pnl: $+166.41
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     probation     $11    128    128   53.1    +54.66   +2.3% +0.011  Dec 30 10:29 PM ET
-  SimonBay                 bench      shadow      1      0    0.0     +0.00   +0.0% +0.010  Dec 31 01:23 PM ET
+  SimonBay                 bench      shadow      1      1  100.0    +10.48  +49.4% +0.010  Dec 31 02:34 PM ET
   ayaxy                    bench      shadow      9      9   88.9    +57.58  +29.4% +0.004  Dec 31 01:05 AM ET
   bigtrev                  bench      shadow      1      0    0.0     +0.00   +0.0% +0.010  Dec 31 12:35 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -54,10 +54,10 @@ per leader (all copies, including shadow):
   deebets                  n=13  over_limit=13  closed=13  win%= 69.2  pnl=$  +18.85  slip=+0.012  delay=35s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
+  SimonBay                 n=1   over_limit=1   closed=1   win%=100.0  pnl=$  +10.48  slip=+0.010  delay=5s
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   bigtrev                  n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=34s
-  SimonBay                 n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=5s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
@@ -71,7 +71,7 @@ per leader (all copies, including shadow):
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
   439  Dec 31 02:00 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC31FLANEB-FLA7         YES     41  0.51  0.50   20.91  0.72    48s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  438  Dec 31 01:23 PM ET  SimonBay               KXNCAAFGAME-26DEC31FLANEB-FLA            YES     40  0.53  0.52   21.20  0.70     5s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  438  Dec 31 01:23 PM ET  SimonBay               KXNCAAFGAME-26DEC31FLANEB-FLA            YES     40  0.53  0.52   21.20  0.70     5s  sold (exit 0.82)  pnl $+10.48  [SHADOW, not in equity: bench (shadow only)]
   437  Dec 31 12:35 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026UXGABNS4ZNWSAYIH-NQ24PNV4R YES     59  0.36  0.35   21.00  0.95    34s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   436  Dec 31 12:53 AM ET  ayaxy                  KXITFWMATCH-26DEC30YASZAY-YAS            YES     34  0.61  0.60   20.74  0.57    18s  settled yes  pnl $+12.69  [SHADOW, not in equity: bench (shadow only)]
   435  Dec 30 10:29 PM ET  DTWD                   KXNCAAFTOTAL-26DEC30MIAUTAH-52           NO      23  0.45  0.43   10.35  0.40    53s  settled yes  pnl $-10.75  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
