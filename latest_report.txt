@@ -1,8 +1,8 @@
-=== Paper copy report Dec 30 07:04 PM ET ===
+=== Paper copy report Dec 30 07:34 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 355  open: 4  pnl: $+97.20
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 357  open: 6  pnl: $+97.20
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,10 +14,10 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     probation     $11    125    125   53.6    +69.97   +3.0% +0.010  Dec 30 03:29 PM ET
+  DTWD                     probation     $11    126    125   53.6    +69.97   +3.0% +0.010  Dec 30 07:15 PM ET
   ayaxy                    bench      shadow      8      8   87.5    +44.89  +25.6% +0.004  Dec 26 11:42 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  deebets                  bench      shadow     12     12   66.7     +7.18   +2.9% +0.012  Dec 29 09:25 PM ET
+  deebets                  bench      shadow     13     12   66.7     +7.18   +2.9% +0.012  Dec 30 07:22 PM ET
   food.stance              bench      shadow      9      9   55.6    -37.09  -19.6% +0.010  Dec 27 06:58 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
@@ -43,7 +43,7 @@ roster changes (newest first, last 12):
 per leader (all copies, including shadow):
   worthwhile.platypus1457  n=101 over_limit=90  closed=100 win%= 59.0  pnl=$ +175.41  slip=+0.009  delay=30s
   call.road                n=6   over_limit=0   closed=6   win%= 66.7  pnl=$  +79.93  slip=-0.002  delay=31s
-  DTWD                     n=125 over_limit=105 closed=125 win%= 53.6  pnl=$  +69.97  slip=+0.010  delay=34s
+  DTWD                     n=126 over_limit=106 closed=125 win%= 53.6  pnl=$  +69.97  slip=+0.010  delay=34s
   ayaxy                    n=8   over_limit=8   closed=8   win%= 87.5  pnl=$  +44.89  slip=+0.004  delay=31s
   robbyhess                n=3   over_limit=3   closed=3   win%=100.0  pnl=$  +44.69  slip=+0.018  delay=18s
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
@@ -51,7 +51,7 @@ per leader (all copies, including shadow):
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
-  deebets                  n=12  over_limit=12  closed=12  win%= 66.7  pnl=$   +7.18  slip=+0.012  delay=33s
+  deebets                  n=13  over_limit=13  closed=12  win%= 66.7  pnl=$   +7.18  slip=+0.012  delay=35s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
@@ -65,6 +65,8 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  431  Dec 30 07:22 PM ET  deebets                KXNCAAFSPREAD-26DEC30MIAUTAH-MIA4        NO      33  0.63  0.62   20.79  0.54    62s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  430  Dec 30 07:15 PM ET  DTWD                   KXNCAAFTOTAL-26DEC30MIAUTAH-62           NO      19  0.54  0.53   10.26  0.34    20s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   429  Dec 30 06:15 PM ET  worthwhile.platypus1457 KXNCAAFGAME-26DEC30MIAUTAH-MIA           YES     41  0.51  0.50   20.91  0.72    60s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   428  Dec 30 05:33 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30PSUUK-UK4           YES     40  0.52  0.51   20.80  0.70    11s  settled no  pnl $-21.50  [SHADOW, not in equity: bench (shadow only)]
   427  Dec 30 03:29 PM ET  DTWD                   KXNCAAF1HTOTAL-26DEC30PSUUK-31           NO      19  0.54  0.53   10.26  0.34    15s  settled yes  pnl $-10.60  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
@@ -113,13 +115,11 @@ trades (newest first, last 50):
   384  Dec 26 08:24 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26MRSHCMU-67           NO      66  0.32  0.32   21.12  1.01    33s  settled no  pnl $+43.87  [SHADOW, not in equity: bench (shadow only)]
   383  Dec 26 08:01 PM ET  deebets                KXNFLTOTAL-26DEC26WASMIN-46              NO      33  0.63  0.62   20.79  0.54    54s  settled no  pnl $+11.67  [SHADOW, not in equity: bench (shadow only)]
   382  Dec 26 07:40 PM ET  worthwhile.platypus1457 KXNFLSPREAD-26DEC26WASMIN-MIN7           YES     38  0.56  0.54   21.28  0.66    63s  settled no  pnl $-21.94  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
-  381  Dec 26 07:20 PM ET  DTWD                   KXNCAAFTOTAL-26DEC26MRSHCMU-61           NO      40  0.52  0.51   20.80  0.70    47s  settled yes  pnl $-21.50  [SHADOW, not in equity: bench (shadow only)]
-  380  Dec 26 06:27 PM ET  DTWD                   KXNFLTOTAL-26DEC26CININD-67              NO      34  0.61  0.59   20.74  0.57    43s  settled no  pnl $+12.69  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     3  already copied this bet (leader adding to position)
      2  no liquidity
      2  market moved +0.06 vs leader price
+     2  already copied this bet (leader adding to position)
      1  market moved +0.21 vs leader price
 
 skips (24h, newest first, last 50):
@@ -131,4 +131,3 @@ skips (24h, newest first, last 50):
   Dec 29 09:11 PM ET  DTWD                   KXNCAAFTOTAL-26DEC29HOUORE-60            buy:no @0.51      49s  already copied this bet (leader adding to position)
   Dec 29 08:48 PM ET  DTWD                   KXNCAAFTOTAL-26DEC29OKSTCLEM-59          buy:no @0.61       9s  already copied this bet (leader adding to position)
   Dec 29 08:13 PM ET  DTWD                   KXNCAAFSPREAD-26DEC29OKSTCLEM-OKST21     buy:no @0.44      27s  market moved +0.06 vs leader price
-  Dec 29 07:22 PM ET  DTWD                   KXNCAAFSPREAD-26DEC29OKSTCLEM-OKST11     buy:no @0.52      53s  already copied this bet (leader adding to position)
