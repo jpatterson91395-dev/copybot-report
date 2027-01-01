@@ -1,4 +1,4 @@
-=== Paper copy report Jan 01 04:37 PM ET ===
+=== Paper copy report Jan 01 05:08 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -17,7 +17,7 @@ roster:
   DTWD                     probation     $11    132    132   51.5    +11.24   +0.5% +0.010  Jan 01 03:42 PM ET
   SimonBay                 bench      shadow     14     13   61.5     +1.30   +0.5% +0.010  Jan 01 02:16 PM ET
   ayaxy                    bench      shadow      9      9   88.9    +57.58  +29.4% +0.004  Dec 31 01:05 AM ET
-  bigtrev                  bench      shadow      4      4   25.0    -41.14  -48.9% +0.010  Jan 01 04:23 PM ET
+  bigtrev                  bench      shadow      4      4   25.0    -41.14  -48.9% +0.010  Jan 01 05:07 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
   deebets                  bench      shadow     14     13   69.2    +18.85   +6.9% +0.011  Jan 01 03:41 PM ET
   dry.town                 bench      shadow      2      2  100.0    +36.60  +87.1% +0.025  Dec 31 10:25 PM ET
@@ -123,7 +123,7 @@ trades (newest first, last 50):
   417  Dec 29 06:39 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC29OKSTCLEM-OKST3      YES     35  0.60  0.59   21.00  0.59    25s  settled yes  pnl $+13.41  [SHADOW, not in equity: bench (shadow only)]
 
 skips (24h) by reason:
-     8  no liquidity
+     9  no liquidity
      7  already copied this bet (leader adding to position)
      1  price 0.09 outside band
      1  market moved +0.08 vs leader price
@@ -132,6 +132,7 @@ skips (24h) by reason:
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Jan 01 05:07 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026F2MLUD7N4USBPW2I-EK5CZCZWN buy:yes @0.52     46s  no liquidity
   Jan 01 04:23 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026N6A5XRCDIOQKIY3F-P4ZPRH7IY buy:yes @0.43     39s  no liquidity
   Jan 01 04:04 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026NUASGG4VNTD56O25-CXW6WVODO buy:yes @0.46     60s  no liquidity
   Jan 01 04:01 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-27JAN01BYUUGA-UGA18        buy:no @0.47      15s  already copied this bet (leader adding to position)
