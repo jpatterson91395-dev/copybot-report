@@ -1,4 +1,4 @@
-=== Paper copy report Jan 01 12:46 AM ET ===
+=== Paper copy report Jan 01 01:16 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -125,7 +125,6 @@ trades (newest first, last 50):
 skips (24h) by reason:
      4  no liquidity
      2  market moved -0.53 vs leader price
-     2  market moved +0.20 vs leader price
      2  already copied this bet (leader adding to position)
      1  market moved +0.08 vs leader price
      1  market moved +0.07 vs leader price
@@ -144,5 +143,3 @@ skips (24h, newest first, last 50):
   Dec 31 03:21 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC31FLANEB-FLA2         buy:yes @0.72     61s  market moved -0.53 vs leader price
   Dec 31 03:21 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC31FLANEB-FLA2         buy:yes @0.72     61s  market moved -0.53 vs leader price
   Dec 31 02:00 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC31FLANEB-FLA7         buy:yes @0.50     48s  already copied this bet (leader adding to position)
-  Dec 31 01:05 AM ET  ayaxy                  KXITFWMATCH-26DEC30SEIYAM-YAM            buy:yes @0.52     51s  market moved +0.20 vs leader price
-  Dec 31 01:05 AM ET  ayaxy                  KXITFWMATCH-26DEC30SEIYAM-YAM            buy:yes @0.52     51s  market moved +0.20 vs leader price
