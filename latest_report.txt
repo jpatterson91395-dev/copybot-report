@@ -1,4 +1,4 @@
-=== Paper copy report Jan 01 09:59 AM ET ===
+=== Paper copy report Jan 01 10:30 AM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -14,7 +14,7 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     probation     $11    131    130   52.3    +32.56   +1.4% +0.010  Jan 01 09:20 AM ET
+  DTWD                     probation     $11    131    130   52.3    +32.56   +1.4% +0.010  Jan 01 10:00 AM ET
   SimonBay                 bench      shadow     12     12   58.3     -4.57   -1.8% +0.011  Dec 31 11:38 PM ET
   ayaxy                    bench      shadow      9      9   88.9    +57.58  +29.4% +0.004  Dec 31 01:05 AM ET
   bigtrev                  bench      shadow      4      4   25.0    -41.14  -48.9% +0.010  Dec 31 11:18 PM ET
@@ -126,12 +126,14 @@ skips (24h) by reason:
      4  no liquidity
      3  already copied this bet (leader adding to position)
      2  market moved -0.53 vs leader price
+     1  price 0.09 outside band
      1  market moved +0.08 vs leader price
      1  market moved +0.07 vs leader price
      1  market moved +0.06 vs leader price
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Jan 01 10:00 AM ET  DTWD                   KXMVECROSSCATEGORY-S2026MCXKLGKQLNLOULT6-3IJBBR5U4 buy:yes @0.09     41s  price 0.09 outside band
   Jan 01 08:42 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-27JAN01BYUUGA-UGA18        buy:no @0.51      19s  already copied this bet (leader adding to position)
   Dec 31 11:18 PM ET  bigtrev                KXMVECROSSCATEGORY-S20267ANYQI6BUO2Z7SSC-RAV36YYPQ buy:yes @0.45     20s  no liquidity
   Dec 31 11:14 PM ET  SimonBay               KXNFLGAME-26DEC31BALCIN-CIN              buy:yes @0.76     81s  market moved +0.08 vs leader price
