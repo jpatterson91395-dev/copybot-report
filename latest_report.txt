@@ -1,8 +1,8 @@
-=== Paper copy report Dec 31 06:38 PM ET ===
+=== Paper copy report Dec 31 07:08 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 375  open: 11  pnl: $+129.67
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 375  open: 10  pnl: $+145.55
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -15,7 +15,7 @@ live settings:
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
   DTWD                     probation     $11    129    128   53.1    +54.66   +2.3% +0.010  Dec 31 03:44 PM ET
-  SimonBay                 bench      shadow      5      4   50.0     -4.63   -5.5% +0.010  Dec 31 05:54 PM ET
+  SimonBay                 bench      shadow      5      5   60.0    +11.25  +10.7% +0.010  Dec 31 07:06 PM ET
   ayaxy                    bench      shadow      9      9   88.9    +57.58  +29.4% +0.004  Dec 31 01:05 AM ET
   bigtrev                  bench      shadow      4      0    0.0     +0.00   +0.0% +0.010  Dec 31 06:09 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
@@ -54,11 +54,11 @@ per leader (all copies, including shadow):
   deebets                  n=13  over_limit=13  closed=13  win%= 69.2  pnl=$  +18.85  slip=+0.012  delay=35s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
+  SimonBay                 n=5   over_limit=5   closed=5   win%= 60.0  pnl=$  +11.25  slip=+0.010  delay=36s
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
   dry.town                 n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=15s
   bigtrev                  n=4   over_limit=4   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=26s
-  SimonBay                 n=5   over_limit=5   closed=4   win%= 50.0  pnl=$   -4.63  slip=+0.010  delay=36s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   Scottaholic              n=6   over_limit=6   closed=3   win%= 66.7  pnl=$  -22.36  slip=+0.025  delay=39s
@@ -72,7 +72,7 @@ per leader (all copies, including shadow):
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
   449  Dec 31 06:09 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026DM757RVM2SUMMWLG-UM5ZLZM6D YES     46  0.46  0.45   21.11  0.80     2s  OPEN  [SHADOW, not in equity: bench (shadow only)]
-  448  Dec 31 05:54 PM ET  SimonBay               KXMVECROSSCATEGORY-S2026PA35DACAKU6YFGSK-IUPQIYHKM YES     42  0.50  0.46   20.92  0.74    33s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  448  Dec 31 05:54 PM ET  SimonBay               KXMVECROSSCATEGORY-S2026PA35DACAKU6YFGSK-IUPQIYHKM YES     42  0.50  0.46   20.92  0.74    33s  sold (exit 0.90)  pnl $+15.87  [SHADOW, not in equity: bench (shadow only)]
   447  Dec 31 05:45 PM ET  dry.town               KXNCAAFGAME-26DEC31USCMISS-MISS          YES     40  0.52  0.51   20.80  0.70    15s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   446  Dec 31 05:15 PM ET  SimonBay               KXMVECROSSCATEGORY-S2026PA35DACAKU6YFGSK-W3FGXPVRX YES     57  0.37  0.35   21.15  0.94    59s  sold (exit 0.01)  pnl $-21.56  [SHADOW, not in equity: bench (shadow only)]
   445  Dec 31 04:06 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026E425T22BXB5UDWWN-RPDGJM3UO YES     73  0.29  0.28   21.02  1.05    37s  OPEN  [SHADOW, not in equity: bench (shadow only)]
