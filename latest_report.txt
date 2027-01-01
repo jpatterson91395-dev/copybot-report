@@ -1,8 +1,8 @@
-=== Paper copy report Dec 31 07:39 PM ET ===
+=== Paper copy report Dec 31 08:09 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
-shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 376  open: 9  pnl: $+112.67
+shadow copies (bench leaders and over-limit; recorded to grade leaders, NOT in equity): 378  open: 10  pnl: $+131.17
 
 live settings:
   env=demo  prices_from=prod  LIVE_TRADING=False
@@ -14,13 +14,13 @@ live settings:
 
 roster:
   leader                   tier        stake copies closed   win%       pnl  return   slip  last trade seen
-  DTWD                     probation     $11    130    129   52.7    +43.52   +1.8% +0.010  Dec 31 07:31 PM ET
-  SimonBay                 bench      shadow      5      5   60.0    +11.25  +10.7% +0.010  Dec 31 07:06 PM ET
+  DTWD                     probation     $11    130    129   52.7    +43.52   +1.8% +0.010  Dec 31 08:08 PM ET
+  SimonBay                 bench      shadow      7      5   60.0    +11.25  +10.7% +0.011  Dec 31 08:09 PM ET
   ayaxy                    bench      shadow      9      9   88.9    +57.58  +29.4% +0.004  Dec 31 01:05 AM ET
   bigtrev                  bench      shadow      4      1    0.0    -21.74 -103.2% +0.010  Dec 31 06:09 PM ET
   call.road                bench      shadow      6      6   66.7    +79.93  +30.6% -0.002  Nov 11 02:32 PM ET
-  deebets                  bench      shadow     13     13   69.2    +18.85   +6.9% +0.012  Dec 30 07:22 PM ET
-  dry.town                 bench      shadow      1      0    0.0     +0.00   +0.0% +0.010  Dec 31 05:45 PM ET
+  deebets                  bench      shadow     13     13   69.2    +18.85   +6.9% +0.012  Dec 31 08:09 PM ET
+  dry.town                 bench      shadow      1      1  100.0    +18.50  +88.9% +0.010  Dec 31 05:45 PM ET
   food.stance              bench      shadow      9      9   55.6    -37.09  -19.6% +0.010  Dec 27 06:58 PM ET
   mohak69                  bench      shadow      5      5   60.0     +0.27   +0.2% +0.006  Nov 28 08:20 PM ET
   mooncat                  bench      shadow     13     13   69.2    +16.83   +6.2% +0.014  Dec 06 12:27 AM ET
@@ -52,12 +52,12 @@ per leader (all copies, including shadow):
   jspana99                 n=19  over_limit=19  closed=19  win%= 57.9  pnl=$  +24.11  slip=+0.010  delay=25s
   spot.ship                n=8   over_limit=8   closed=8   win%= 50.0  pnl=$  +20.42  slip=-0.002  delay=15s
   deebets                  n=13  over_limit=13  closed=13  win%= 69.2  pnl=$  +18.85  slip=+0.012  delay=35s
+  dry.town                 n=1   over_limit=1   closed=1   win%=100.0  pnl=$  +18.50  slip=+0.010  delay=15s
   mooncat                  n=13  over_limit=10  closed=13  win%= 69.2  pnl=$  +16.83  slip=+0.014  delay=37s
   universal.marten8622     n=4   over_limit=0   closed=4   win%=100.0  pnl=$  +14.12  slip=+0.009  delay=39s
-  SimonBay                 n=5   over_limit=5   closed=5   win%= 60.0  pnl=$  +11.25  slip=+0.010  delay=36s
+  SimonBay                 n=7   over_limit=7   closed=5   win%= 60.0  pnl=$  +11.25  slip=+0.011  delay=44s
   unknown.address          n=1   over_limit=1   closed=1   win%=100.0  pnl=$   +8.55  slip=+0.000  delay=58s
   mohak69                  n=5   over_limit=5   closed=5   win%= 60.0  pnl=$   +0.27  slip=+0.006  delay=41s
-  dry.town                 n=1   over_limit=1   closed=0   win%=  0.0  pnl=$   +0.00  slip=+0.010  delay=15s
   IceColdT                 n=21  over_limit=21  closed=21  win%= 52.4  pnl=$   -6.79  slip=-0.000  delay=26s
   Tradesman187             n=3   over_limit=3   closed=3   win%= 66.7  pnl=$  -17.88  slip=+0.010  delay=34s
   bigtrev                  n=4   over_limit=4   closed=1   win%=  0.0  pnl=$  -21.74  slip=+0.010  delay=26s
@@ -71,10 +71,12 @@ per leader (all copies, including shadow):
 
 trades (newest first, last 50):
     #  time                leader                 market                                   side   qty  fill   ldr    cost   fee  delay  result
+  452  Dec 31 08:09 PM ET  SimonBay               KXNCAAFGAME-26DEC31BAYMIZZ-MIZZ          YES     31  0.67  0.65   20.77  0.48    91s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  451  Dec 31 08:07 PM ET  SimonBay               KXMVECROSSCATEGORY-S2026ESPL5NQEIXE3D7LH-SCSIBQJNG YES    119  0.18  0.17   21.18  1.22    36s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   450  Dec 31 07:31 PM ET  DTWD                   KXMVECROSSCATEGORY-S20263IMRMWQGYGL2AINZ-REWOUNJXL YES     32  0.33  0.32   10.46  0.50    20s  OPEN  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   449  Dec 31 06:09 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026DM757RVM2SUMMWLG-UM5ZLZM6D YES     46  0.46  0.45   21.11  0.80     2s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   448  Dec 31 05:54 PM ET  SimonBay               KXMVECROSSCATEGORY-S2026PA35DACAKU6YFGSK-IUPQIYHKM YES     42  0.50  0.46   20.92  0.74    33s  sold (exit 0.90)  pnl $+15.87  [SHADOW, not in equity: bench (shadow only)]
-  447  Dec 31 05:45 PM ET  dry.town               KXNCAAFGAME-26DEC31USCMISS-MISS          YES     40  0.52  0.51   20.80  0.70    15s  OPEN  [SHADOW, not in equity: bench (shadow only)]
+  447  Dec 31 05:45 PM ET  dry.town               KXNCAAFGAME-26DEC31USCMISS-MISS          YES     40  0.52  0.51   20.80  0.70    15s  settled yes  pnl $+18.50  [SHADOW, not in equity: bench (shadow only)]
   446  Dec 31 05:15 PM ET  SimonBay               KXMVECROSSCATEGORY-S2026PA35DACAKU6YFGSK-W3FGXPVRX YES     57  0.37  0.35   21.15  0.94    59s  sold (exit 0.01)  pnl $-21.56  [SHADOW, not in equity: bench (shadow only)]
   445  Dec 31 04:06 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026E425T22BXB5UDWWN-RPDGJM3UO YES     73  0.29  0.28   21.02  1.05    37s  OPEN  [SHADOW, not in equity: bench (shadow only)]
   444  Dec 31 03:58 PM ET  SimonBay               KXNCAAFGAME-26DEC31USCMISS-MISS          YES     34  0.62  0.64   21.08  0.57    37s  sold (exit 0.54)  pnl $-3.89  [SHADOW, not in equity: bench (shadow only)]
@@ -119,17 +121,17 @@ trades (newest first, last 50):
   405  Dec 28 05:49 PM ET  DTWD                   KXNCAAFSPREAD-26DEC28DUKEARIZ-ARIZ12     NO      36  0.59  0.58   21.24  0.61    12s  settled no  pnl $+14.15  [SHADOW, not in equity: bench (shadow only)]
   404  Dec 28 10:39 AM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC28ARMYVT-ARMY3        YES     17  0.60  0.60   10.20  0.29    25s  settled yes  pnl $+6.51  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
   403  Dec 27 09:14 PM ET  DTWD                   KXNFLTOTAL-26DEC27JACDAL-63              NO      36  0.59  0.55   21.24  0.61    57s  settled no  pnl $+14.15  [SHADOW, not in equity: bench (shadow only)]
-  402  Dec 27 07:39 PM ET  deebets                KXNFLTOTAL-26DEC27JACDAL-53              YES     33  0.64  0.63   21.12  0.54    16s  settled yes  pnl $+11.34  [SHADOW, not in equity: bench (shadow only)]
-  401  Dec 27 07:35 PM ET  worthwhile.platypus1457 KXNBA1HSPREAD-26DEC27ATLSAS-SAS10        NO      21  0.50  0.51   10.50  0.37    39s  settled yes  pnl $-10.87  [SHADOW, not in equity: DRAWDOWN STOP: equity $852 is 26% below peak $1153]
 
 skips (24h) by reason:
-    13  already copied this bet (leader adding to position)
+    12  already copied this bet (leader adding to position)
+     3  no liquidity
      2  market moved -0.53 vs leader price
      2  market moved +0.20 vs leader price
-     1  no liquidity
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Dec 31 08:09 PM ET  deebets                KXMVECROSSCATEGORY-S2026A2NPYHFYAZZJBGPK-BR5CHQN7X buy:yes @0.39     46s  no liquidity
+  Dec 31 08:08 PM ET  DTWD                   KXMVECROSSCATEGORY-S20264Z6LH47HZKICVGJP-4Z4AREBGF buy:yes @0.27     23s  no liquidity
   Dec 31 04:11 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026P26NDRRRNBVF3GUQ-344ALJKX7 buy:yes @0.33     57s  no liquidity
   Dec 31 03:21 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC31FLANEB-FLA2         buy:yes @0.72     61s  market moved -0.53 vs leader price
   Dec 31 03:21 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC31FLANEB-FLA2         buy:yes @0.72     61s  market moved -0.53 vs leader price
@@ -147,4 +149,3 @@ skips (24h, newest first, last 50):
   Dec 30 09:23 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30MIAUTAH-UTAH2       buy:yes @0.41      5s  already copied this bet (leader adding to position)
   Dec 30 09:23 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30MIAUTAH-UTAH2       buy:yes @0.40      5s  already copied this bet (leader adding to position)
   Dec 30 09:23 PM ET  worthwhile.platypus1457 KXNCAAFSPREAD-26DEC30MIAUTAH-UTAH2       buy:yes @0.39      5s  already copied this bet (leader adding to position)
-  Dec 30 07:42 PM ET  worthwhile.platypus1457 KXNCAAF1HSPREAD-26DEC30MIAUTAH-MIA3      buy:yes @0.51     33s  already copied this bet (leader adding to position)
