@@ -1,4 +1,4 @@
-=== Paper copy report Jan 01 08:13 PM ET ===
+=== Paper copy report Jan 01 08:44 PM ET ===
 equity: $852.43  peak: $1,152.66  drawdown: 26.0%  ** STOPPED **  (bankroll $1,000, core copy $43, day cap $300)
 orders: 74  open: 0 ($0.00 at risk)  realized pnl: $-147.57  fees: $41.10
 day cap used (rolling 24h): $0.00 of $300.00
@@ -27,7 +27,7 @@ roster:
   robbyhess                bench      shadow      3      3  100.0    +44.69  +70.5% +0.018  Dec 29 10:52 PM ET
   spot.ship                bench      shadow      8      8   50.0    +20.42  +11.2% -0.002  Dec 10 11:47 AM ET
   unknown.address          bench      shadow      1      1  100.0     +8.55  +40.7% +0.000  Dec 22 06:33 AM ET
-  worthwhile.platypus1457  bench      shadow    109    107   58.9   +178.63   +9.9% +0.009  Jan 01 07:41 PM ET
+  worthwhile.platypus1457  bench      shadow    109    107   58.9   +178.63   +9.9% +0.009  Jan 01 08:15 PM ET
 
 roster changes (newest first, last 12):
   Dec 30 11:13 PM ET  SimonBay                 - -> bench: discover: replay +10.3% at $50 flat on 365 bets; 44 feed bets in 14 days at about 47c; shadow only
@@ -125,6 +125,7 @@ trades (newest first, last 50):
 skips (24h) by reason:
     10  no liquidity
      8  already copied this bet (leader adding to position)
+     1  price 0.92 outside band
      1  price 0.09 outside band
      1  market moved +0.08 vs leader price
      1  market moved +0.07 vs leader price
@@ -132,6 +133,7 @@ skips (24h) by reason:
 
 skips (24h, newest first, last 50):
   time                leader                 market                                   leader trade      age  reason
+  Jan 01 08:15 PM ET  worthwhile.platypus1457 KXNBASPREAD-27JAN01ORLDET-DET4           buy:yes @0.92     20s  price 0.92 outside band
   Jan 01 07:41 PM ET  worthwhile.platypus1457 KXNBA1HSPREAD-27JAN01ORLDET-DET6         buy:no @0.60      51s  already copied this bet (leader adding to position)
   Jan 01 07:29 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026TRIZVX3J65UH2LAJ-ULQVVYQJL buy:yes @0.49     28s  no liquidity
   Jan 01 07:29 PM ET  bigtrev                KXMVECROSSCATEGORY-S2026TRIZVX3J65UH2LAJ-ULQVVYQJL buy:yes @0.49     28s  no liquidity
